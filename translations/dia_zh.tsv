@@ -46,7 +46,7 @@ Zoom out	缩小
 Zoom to actual size	实际大小
 Developer tools	开发者工具
 Inspect elements	检查元素
-JavaScript console	JavaScript 控制台
+JavaScript console	脚本控制台
 Task manager	任务管理器
 Add extension…	添加扩展…
 Manage extensions…	管理扩展…
@@ -922,7 +922,7 @@ Only when app is active	仅当应用处于活动状态时
 Oops, something went wrong.	哎呀，出了点问题。
 Open Apps settings	打开应用设置
 Open Dia	打开 Dia
-Open JavaScript console	打开 JavaScript 控制台
+Open JavaScript console	打开脚本控制台
 Open a blank page	打开空白页
 Open a calculator	打开计算器
 Open a new page alongside your work	在你的工作旁打开新页面
