@@ -1,0 +1,1603 @@
+History	历史记录
+Bookmarks	书签
+View	视图
+Extensions	扩展程序
+Help	帮助
+Quit Dia	退出 Dia
+Show Bookmarks Bar	显示书签栏
+Automatic Picture-In-Picture	自动画中画
+Javascript	脚本
+Images	图片
+Share	分享
+New tab	新标签页
+Ask anything…	问点什么…
+Add tabs or files	添加标签页或文件
+Make Dia your everyday browser	让 Dia 成为你的日常浏览器
+Try it for a week	试用一周
+Set as default	设为默认
+Pin to taskbar	固定到任务栏
+Better Days Trial	Better Days 试用
+Set as default browser	设为默认浏览器
+Check for updates...	检查更新...
+Check for updates…	检查更新…
+Import from another browser...	从其他浏览器导入...
+Import from another browser…	从其他浏览器导入…
+New window	新窗口
+New incognito window	新建无痕窗口
+Clean up tabs	清理标签页
+Downloads	下载
+Print...	打印...
+Settings...	设置...
+Settings…	设置…
+Sign out	退出登录
+Close window	关闭窗口
+Recently Closed	最近关闭
+Restore window	恢复窗口
+Show history…	显示历史记录…
+Bookmark this page	将本页加入书签
+Manage bookmarks	管理书签
+Bookmarks bar	书签栏
+Show tabs in sidebar	在侧边栏中显示标签页
+Auto-hide tabs	自动隐藏标签页
+On new tab only	仅在新标签页
+Toggle bookmarks bar	切换书签栏
+Zoom in	放大
+Zoom out	缩小
+Zoom to actual size	实际大小
+Developer tools	开发者工具
+Inspect elements	检查元素
+JavaScript console	JavaScript 控制台
+Task manager	任务管理器
+Add extension…	添加扩展…
+Manage extensions…	管理扩展…
+Pin extensions…	固定扩展…
+Search commands…	搜索命令…
+Chat with support	联系客服
+Copy diagnostics	复制诊断信息
+Record performance issue…	记录性能问题…
+About Dia	关于 Dia
+Quit sandbox	退出沙盒
+Recently Visited	最近访问
+New Tab	新标签页
+Start with Dia	开始使用 Dia
+Window (2 tabs)	窗口（2 个标签页）
+Account	账户
+Privacy	隐私
+Profiles	配置文件
+Skills	技能
+Billing	账单
+Shortcuts	快捷键
+Delete account	删除账户
+Set Dia as default	将 Dia 设为默认浏览器
+Dia works best as your default browser	将 Dia 设为默认浏览器体验最佳
+Upgrade account	升级账户
+Manage Atlassian account	管理 Atlassian 账户
+Sync data across devices	跨设备同步数据
+Skills make it easier to repeat frequent tasks. Type / in Chat to use a skill.	技能可让你更轻松地重复常见任务。在聊天中输入 / 即可使用技能。
+Create skill…	创建技能…
+Enable for Work	为 Work 启用
+Morning Brief	晨间简报
+Receive a daily personalized summary	每天接收个性化摘要
+Connected apps	已连接的应用
+Automatically connect my logged-in apps	自动连接我已登录的应用
+Request an app	请求添加应用
+Atlassian apps	Atlassian 应用
+All apps	所有应用
+Windows & Links	窗口与链接
+New windows open with	新窗口打开方式
+Link Rules…	链接规则…
+Create profile…	创建配置文件…
+Content blocking	内容拦截
+Block ads	拦截广告
+Block trackers	拦截跟踪器
+Block cookie banners	拦截 Cookie 横幅
+Advanced settings	高级设置
+Share content data to help improve Dia	分享内容数据以帮助改进 Dia
+Reset all shortcuts	重置所有快捷键
+All Shortcuts	所有快捷键
+Tabs and windows	标签页与窗口
+When shortcut conflicts	快捷键冲突时
+Use website first	优先使用网站快捷键
+Use website and then prompt	先使用网站，然后提示
+Use Dia first	优先使用 Dia
+New tab in group	在组中新建标签页
+Close tab	关闭标签页
+Close all tabs	关闭所有标签页
+Reopen closed tab	重新打开关闭的标签页
+New group with tabs	用标签页新建组
+Next tab	下一个标签页
+Navigation	导航
+Open command bar	打开命令栏
+Previous tab	上一个标签页
+Tab switcher (forward)	标签页切换器（向前）
+Tab switcher (backward)	标签页切换器（向后）
+Pin/unpin tab	固定/取消固定标签页
+Focus chat	聚焦聊天
+Force refresh the page	强制刷新页面
+View plans	查看方案
+Better Days, Free Trial	Better Days 免费试用
+Preserve tabs and windows	保留标签页和窗口
+Close tabs and windows	关闭标签页和窗口
+Updates	更新
+Automatically update Dia	自动更新 Dia
+Warn before closing last tab in a Profile	关闭配置文件中的最后一个标签页前提醒
+Removes tab	移除标签页
+Close button on pinned tabs	固定标签页上的关闭按钮
+Export Data	导出数据
+Export profiles, groups and tabs	导出配置文件、标签组和标签页
+Sounds	声音
+Chat events	聊天事件
+Daily report	每日报告
+Quitting Dia	退出 Dia 时
+Warn before quitting	退出前提醒
+When quitting Dia	退出 Dia 时
+Address Bar	地址栏
+Chat / Search Engine	聊天 / 搜索引擎
+General	通用
+Top Bar	顶部栏
+Sidebar	侧边栏
+Tab layout	标签页布局
+Add new tabs to the top	在顶部添加新标签页
+Window appearance	窗口外观
+Show color in the tab bar	在标签栏显示颜色
+Tab groups	标签组
+Ctrl-clicking links creates tab groups	Ctrl+点击链接时创建标签组
+Alt-shift-click opens tab in group	Alt+Shift+点击在组中打开标签页
+Automatically group tabs for meetings	自动为会议分组标签页
+Add emoji to new tab groups	为新标签组添加表情符号
+Open Peek when clicking links with Shift held	按住 Shift 点击链接时打开快速预览
+Open Peek for links to other sites	为其他网站的链接打开快速预览
+This only applies to Favorites and Chat tabs	仅适用于收藏夹和聊天标签页
+Tab cleanup	标签页清理
+Automatically clean up tabs I haven’t used	自动清理我未使用的标签页
+Other bookmarks	其他书签
+Dia history	Dia 历史记录
+Customize	自定义
+New group	新建组
+New live group	新建实时组
+Pull Requests	拉取请求
+Documents	文档
+Edit Profile…	编辑配置文件…
+Rename…	重命名…
+Profile settings	配置文件设置
+New profile…	新建配置文件…
+Bookmark all tabs	为所有标签页添加书签
+Auto-Hide Tabs	自动隐藏标签页
+Ask a question…	问个问题…
+Open as split	以分屏打开
+New group with tab	用此标签页新建组
+Move to profile	移动到配置文件
+Move to window	移动到窗口
+Change icon…	更改图标…
+Close other tabs	关闭其他标签页
+Close tabs below	关闭下方的标签页
+Search tabs	搜索标签页
+OPEN TABS	已打开的标签页
+Show all	显示全部
+RECENTLY CLOSED	最近关闭
+CHATS & FILES	聊天与文件
+Ad Blockers	广告拦截器
+Trackers	跟踪器
+Cookie Banners	Cookie 横幅
+Regional	地区
+Link Rules	链接规则
+Link Rules work with multiple Profiles. Add another Profile to get started.	链接规则需在多个配置文件下使用。请先添加另一个配置文件。
+Skills > Create skill	技能 > 创建技能
+Create skill	创建技能
+Release Track: Release	发布通道：正式版
+Checking for updates…	正在检查更新…
+Download update	下载更新
+Release Notes:	更新说明：
+Read the latest release notes here!	在此阅读最新更新说明！
+No updates available	暂无可用更新
+Connection is not secure	连接不安全
+Copy link	复制链接
+Block Ads & Trackers	拦截广告与跟踪器
+Site settings	网站设置
+Clear cache	清除缓存
+Clear cookies	清除 Cookie
+Always show full URL path	始终显示完整 URL 路径
+Are you sure you want to quit Dia?	确定要退出 Dia 吗？
+You may lose unsaved work in your tabs.	你可能会丢失标签页中未保存的工作。
+Always quit	始终退出
+Pin your favorite sites	固定你喜爱的网站
+Drag a tab into this area or use the pin icon.	将标签页拖到此区域，或使用固定图标。
+Add your favorite sites	添加你喜爱的网站
+Drag a tab here to add it to Favorites.	将标签页拖到此处，即可添加到收藏。
+Pin tab	固定标签页
+Add as Split with current tab	与当前标签页分屏
+Chat with this tab	与此标签页聊天
+Choose another language	选择其他语言
+Language settings	语言设置
+Log in	登录
+Get started	开始使用
+Welcome to Dia	欢迎使用 Dia
+Welcome to a better work day	欢迎迎接更美好的工作日
+Let Dia work with your apps	让 Dia 与你的应用协作
+Bring your stuff with you	带上你的一切
+Your Atlassian account has been auto-connected	你的 Atlassian 账户已自动连接
+You will use your Atlassian account to sign in to Dia.	你将使用 Atlassian 账户登录 Dia。
+Add Dia to Taskbar	将 Dia 添加到任务栏
+Quick access to Dia whenever you need it	随时快速访问 Dia
+Add Dia to Start Menu	将 Dia 添加到开始菜单
+Open Dia quickly from the Start Menu	从开始菜单快速打开 Dia
+Open Dia at login	登录时打开 Dia
+Automatically open Dia when you sign in	登录时自动打开 Dia
+Set Dia as default browser	将 Dia 设为默认浏览器
+Open links and web pages in Dia by default	默认使用 Dia 打开链接和网页
+Search tabs, history, bookmarks	搜索标签页、历史记录和书签
+Upload file from computer	从电脑上传文件
+All open tabs	所有打开的标签页
+Add a tab or file	添加标签页或文件
+Include in AI history search	包含在 AI 历史记录搜索中
+Connection is secure	连接安全
+Copy as Image	复制为图片
+Download as PDF	下载为 PDF
+Learn more	了解更多
+Updated just now	刚刚更新
+Connect another device…	连接另一台设备…
+Save recovery kit…	保存恢复工具包…
+Pick the theme color and layout that feel right for you.	选择适合你的主题颜色和布局。
+Choose how you would like to view your tabs:	选择你希望查看标签页的方式：
+Block third-party ads and trackers	拦截第三方广告和跟踪器
+You won’t see them. And they won’t see you.	你看不到它们，它们也看不到你。
+Help improve Dia by sharing content data	分享内容数据以帮助改进 Dia
+about our commitment to privacy.	关于我们的隐私承诺。
+What was decided in my meetings last week?	上周的会议都决定了什么？
+What is my most urgent task?	我最紧急的任务是什么？
+What are the top 3 things I should focus on today?	今天我应该专注的三件事是什么？
+What can Dia do with Gmail?	Dia 可以用 Gmail 做什么？
+Create an interactive to do list for my week.	为我的这一周创建一个交互式待办清单。
+What are the biggest open questions across my projects right now?	目前我的各个项目最大的未决问题是什么？
+What emails are waiting for me to respond?	有哪些邮件在等我回复？
+Turn my unread mentions into a prioritized to-do list.	把我未读的提及整理成按优先级排序的待办清单。
+Make me a one-pager on the state of my top project.	为我的首要项目状态做一份一页纸简报。
+Flag anything in my inbox that looks time-sensitive or has a deadline.	标出收件箱中任何看起来时间紧迫或有截止日期的事项。
+Which documents were shared with me this week that need my input?	本周有哪些共享给我的文档需要我提供意见？
+Draft replies to the emails I still owe responses to.	为我还没回复的邮件起草回复。
+Draft talking points for my next 1:1.	为我下一次 1:1 沟通起草谈话要点。
+What should I work on before I log off end of day?	今天下班前我应该完成哪些工作？
+Compile a competitive landscape for the product I’m working on.	为我负责的产品整理一份竞争格局分析。
+What are the newest features in Dia?	Dia 有哪些最新功能？
+Share my action items from my most recent meetings.	分享我最近会议中的行动项。
+What tasks did I plan for today but haven’t started yet?	今天计划了但还没开始的任务有哪些？
+Summarize the docs I’ve been tagged in but haven’t opened.	总结我被提及但还没打开的文档。
+What can Dia do with Google Chat?	Dia 可以用 Google Chat 做什么？
+Am I blocking any decisions for my team?	我是否在阻碍团队的某些决策？
+The Morning Brief	晨间简报
+Copy URL	复制 URL
+Copy URL as Markdown	以 Markdown 复制 URL
+Add to bookmarks…	添加到书签…
+Next profile	下一个配置文件
+Previous profile	上一个配置文件
+Switch to profile 1	切换到配置文件 1
+Switch to	切换到
+Find next	查找下一个
+Find previous	查找上一个
+Open daily brief	打开每日简报
+Open split pane	打开分屏窗格
+Focus next split pane	聚焦下一个分屏窗格
+Focus previous split pane	聚焦上一个分屏窗格
+Expand Peek	展开 Peek 预览
+Expand Peek into new tab	在新标签页中展开 Peek 预览
+Closes content, then removes tab	关闭内容，然后移除标签页
+Add Split with…	添加分屏…
+Prefer chat	优先使用聊天
+Prefer search engine	优先使用搜索引擎
+Page and settings	页面和设置
+Advanced Ad Block Settings	高级广告拦截设置
+Morning Brief needs certain connected apps to run.	晨间简报需要连接某些应用才能运行。
+Couldn’t turn on sync	无法开启同步
+Starting up	正在启动
+Ask a question about this page…	就此页面提问…
+What's your work email?	你的工作邮箱是什么？
+Work email	工作邮箱
+Use another account…	使用其他账户…
+← Use a different email	← 使用其他邮箱
+We've updated our Privacy Policy	我们已更新隐私权政策
+Privacy Policy	隐私权政策
+Save Your Recovery Kit	保存你的恢复工具包
+Other options	其他选项
+Other options…	其他选项…
+Copy file	复制文件
+Create profile	创建配置文件
+Create Profile	创建配置文件
+Profile Name	配置文件名称
+Share data with current profile	与当前配置文件共享数据
+Loading apps…	正在加载应用…
+Start fresh	全新开始
+Check your other device	检查你的其他设备
+Appearance	外观
+Cookies	Cookie
+Language	语言
+Settings	设置
+Passwords	密码
+Notifications	通知
+Password Manager	密码管理器
+Privacy and Security	隐私和安全
+Credit Cards	信用卡
+Clear browsing data…	清除浏览数据…
+Clear browsing data...	清除浏览数据...
+Delete profile…	删除配置文件…
+Delete profile...	删除配置文件...
+Autofill and passwords	自动填充和密码
+Payment methods	支付方式
+Contact info	联系信息
+Identity documents	身份证件
+Search settings	搜索设置
+1 tabs	1 个标签页
+2 tabs	2 个标签页
+3 tabs	3 个标签页
+4 tabs	4 个标签页
+5 tabs	5 个标签页
+6 tabs	6 个标签页
+7 tabs	7 个标签页
+8 tabs	8 个标签页
+9 tabs	9 个标签页
+10 tabs	10 个标签页
+11 tabs	11 个标签页
+12 tabs	12 个标签页
+13 tabs	13 个标签页
+14 tabs	14 个标签页
+15 tabs	15 个标签页
+16 tabs	16 个标签页
+17 tabs	17 个标签页
+18 tabs	18 个标签页
+19 tabs	19 个标签页
+20 tabs	20 个标签页
+21 tabs	21 个标签页
+22 tabs	22 个标签页
+23 tabs	23 个标签页
+24 tabs	24 个标签页
+25 tabs	25 个标签页
+26 tabs	26 个标签页
+27 tabs	27 个标签页
+28 tabs	28 个标签页
+29 tabs	29 个标签页
+30 tabs	30 个标签页
+A Context Builder run is already in progress.	Context Builder 已在运行中。
+A feature is not working well	某个功能不好用
+A key can only be used once.	密钥只能使用一次。
+A new update is pending but not ready	有新更新待处理，尚未就绪
+A quick tour to get you started	快速入门导览
+Accept app connection	接受应用连接
+Accepted meeting alerts	已接受会议提醒
+Access requested	已请求访问
+Access your favorite songs with one click.	一键访问你喜欢的歌曲。
+Accomplishments Synthesis	成就总结
+Account service error	账号服务错误
+Action links:	操作链接：
+Activation redirection is taking longer than expected	激活重定向耗时超出预期
+Active calendars	正在使用的日历
+Actual Arrival:	实际到达：
+Actual Departure:	实际出发：
+Add Extension	添加扩展程序
+Add Footer Comment	添加页脚评论
+Add Inline Comment	添加行内评论
+Add bookmark to folder	将书签添加到文件夹
+Add context to your chats.	为你的聊天添加上下文。
+Add extension	添加扩展程序
+Add extension from extensions menu	从扩展程序菜单添加扩展程序
+Add tab to bookmarks bar	将标签页添加到书签栏
+Add tab to bookmarks folder	将标签页添加到书签文件夹
+Add tabs to bookmarks bar	将标签页添加到书签栏
+Add tabs to bookmarks folder	将标签页添加到书签文件夹
+Add to Bookmarks	添加到书签
+Add to bookmarks	添加到书签
+Add to or remove from Favorites	添加到收藏夹或从收藏夹移除
+Added to calendar	已添加到日历
+Adding to calendar	正在添加到日历
+Adding to your calendar	正在添加到你的日历
+Address bar	地址栏
+Adjust Intensity	调整强度
+All Time	所有时间
+All checks have passed	所有检查均已通过
+Allow Access	允许访问
+Allow the permissions	允许这些权限
+Allow this link?	允许此链接？
+Always allow for this workspace	始终允许此工作区
+An AI service message has no content.	AI 服务消息无内容。
+An open workspace note could not be read	无法读取打开的工作区笔记
+An update is available to install	有更新可安装
+Analyze the sentiment of this content	分析此内容的情感
+Answers from across your apps	来自你各应用的答案
+Another device transfer is in progress	另一台设备传输正在进行
+Another peer transfer is in progress	另一个对等传输正在进行
+Any attached files	任何附件
+App notification	应用通知
+App usage boost:	应用用量提升：
+Application Error:	应用程序错误：
+Application update is available	有应用程序更新可用
+Applied your coding preferences	已应用你的编程偏好
+Apps worked across	使用过的应用
+Artifact content changed during publish	发布期间 Artifact 内容已更改
+Artifact revision cannot be published	Artifact 修订版无法发布
+Artifact share	分享 Artifact
+Artifact storage cap reached	Artifact 存储已达上限
+Artifacts generated	已生成 Artifact
+Ask Dia	问 Dia
+Ask GPT What You Typed	向 GPT 询问你输入的内容
+Ask a question	提问
+Ask a question about this page	就此页面提问
+Ask a question on any page.	在任意页面提问。
+Ask about something you see	询问你看到的内容
+Ask another question	再问一个问题
+Asked a question	已提问
+Asking questions	正在提问
+Assistance requested	已请求协助
+Assistant Conversations	助手对话
+Assistant History	助手历史记录
+Assistant response service unavailable	助手响应服务不可用
+At meeting start	会议开始时
+Attached assistant chat is inaccessible	附加的助手聊天无法访问
+Attached website is inaccessible	附加的网站无法访问
+Auth required	需要身份验证
+Authentication method on app launch:	启动应用时的身份验证方式：
+Authentication required	需要身份验证
+Auto-Update Blockers	自动更新阻碍因素
+Auto-update blockers	自动更新阻碍因素
+Auto-update blockers:	自动更新阻碍因素：
+Auto-update right now:	立即自动更新：
+Automatic artifact presentation	自动呈现 Artifact
+Automatically references your connected tools	自动引用你连接的工具
+Automatically update:	自动更新：
+Available accounts or workspaces	可用的账号或工作区
+Awaiting your approval	等待你的批准
+Back history	后退历史记录
+Back to saved URL	返回已保存的网址
+Better Browser, free plan	Better Browser，免费版
+Better Days, free trial	Better Days，免费试用
+Block list not supported.	不支持阻止列表。
+Blocked by enterprise policy	已被企业政策阻止
+Bookmark editor	书签编辑器
+Bookmark removed	书签已移除
+Bring over your passwords, history and more	导入你的密码、历史记录等
+Bring your logins to Dia	将你的登录信息带到 Dia
+Browse Libraries	浏览库
+Browse SharePoint sites	浏览 SharePoint 站点
+Browse conversations	浏览对话
+Browse your SharePoint sites.	浏览你的 SharePoint 站点。
+Browse your direct messages, group chats, and spaces.	浏览你的私信、群聊和空间。
+Browser Use stopped by the user	Browser Use 已被用户停止
+Browser handback	交还浏览器控制
+Browser page limit reached	已达到浏览器页面上限
+Calendar not found	未找到日历
+Can Dia help across multiple tabs?	Dia 能跨多个标签页帮忙吗？
+Can Dia summarize any page?	Dia 能总结任意页面吗？
+Can I ask questions while reading?	阅读时可以提问吗？
+Can't read this Office file	无法读取此 Office 文件
+Can't read this file as text	无法以文本形式读取此文件
+Cancel performance recording	取消性能录制
+Cancel recording	取消录制
+Cancelled research export	已取消研究导出
+Cannot Add New Pane	无法添加新窗格
+Cannot apply filter	无法应用筛选
+Cannot gain access to cookies file.	无法访问 Cookie 文件。
+Capture full page	截取整页
+Change adblocker list	更改广告拦截列表
+Changes Requested	已请求更改
+Chat History	聊天历史记录
+Chat messages exchanged	已交换的聊天消息
+Chat with any tab	与任意标签页聊天
+Chat with these tabs	与这些标签页聊天
+Chats can't move to another Profile yet.	聊天暂时无法移动到另一个个人资料。
+Chats with Artifacts can't move to another Profile	带 Artifact 的聊天无法移动到另一个个人资料
+Check Search Filters	检查搜索筛选条件
+Check document now	立即检查文档
+Check for archived clippings	检查已归档的剪藏
+Check for biases	检查偏见
+Check spelling while typing	输入时检查拼写
+Check your email to confirm your account.	请查看邮箱以确认你的账号。
+Checked site account	已检查站点账号
+Checking availability	正在检查可用情况
+Checking calendar	正在检查日历
+Checking for Updates	正在检查更新
+Checking for updates	正在检查更新
+Checking for updates in background	正在后台检查更新
+Checks are queued	检查已排队
+Choose Organization	选择组织
+Choose how Dia answers	选择 Dia 的回答方式
+Choose how Dia responds	选择 Dia 的回应方式
+Choose the connected app organization	选择已连接应用的组织
+Choose which organization covers Dia in Billing settings.	选择在账单设置中覆盖 Dia 的组织。
+Clear All Chat History	清除全部聊天历史记录
+Clear all chat history	清除全部聊天历史记录
+Clear all unpinned tabs	清除全部未固定标签页
+Clear requests lead to real actions	明确的请求会导致实际操作
+Click the camera to add a screen capture	点击相机添加屏幕截图
+Click to download update	点击下载更新
+Click to open and keep in project	点击打开并保留在项目中
+Click to remove local override.	点击移除本地覆盖。
+Client update required	需要更新客户端
+Close tabs above	关闭上方标签页
+Close tabs to the left	关闭左侧标签页
+Close tabs to the right	关闭右侧标签页
+Closed meeting reminder	已关闭会议提醒
+Closes Content, Then Removes Tab	关闭内容，然后移除标签页
+Code Sidebar Grouping Feedback	代码侧边栏分组反馈
+Command board usage	命令面板用量
+Communication Tasks	沟通任务
+Compacted conversation	已压缩对话
+Compacting context	正在压缩上下文
+Compacting conversation	正在压缩对话
+Compaction target is archived; unarchive it before compacting.	压缩目标已归档；请先取消归档再压缩。
+Compaction target not found.	未找到压缩目标。
+Comparing what each source says	正在比较各来源的说法
+Complete onboarding and get started on Dia.	完成引导，开始使用 Dia。
+Concise bullet points	简洁的要点
+Conf'26 Schedule: Add all sessions to my calendar	Conf'26 日程：将所有场次添加到我的日历
+Confirm a monthly spend limit	确认每月支出上限
+Confirm disabling auto-reload	确认禁用自动重新加载
+Confirm enabling auto-reload	确认启用自动重新加载
+Confirmation Code	验证码
+Confirmation required	需要确认
+Connect an eligible signed-in Workday organization.	连接一个符合条件且已登录的 Workday 组织。
+Connect another device	连接另一台设备
+Connect recruiting workspace	连接招聘工作区
+Connect your Workday organization	连接你的 Workday 组织
+Connect your organization	连接你的组织
+Connect your tools to get more from Chat	连接你的工具，让聊天发挥更大作用
+Connected Data source is not authenticated	已连接数据来源未通过身份验证
+Connected Data source is not configured	已连接数据来源未配置
+Connected Data source is rate limited	已连接数据来源已被限流
+Connected Data source is unavailable	已连接数据来源不可用
+Connected Data source needs single sign-on	已连接数据来源需要单点登录
+Connecting to Sync	正在连接同步
+Connection check	连接检查
+Connection checker unavailable	连接检查器不可用
+Connection is closed	连接已关闭
+Connection report submission in progress	连接报告提交中
+Connection result	连接结果
+Connection timed out. Please try again.	连接超时，请重试。
+Connection unexpectedly closed.	连接意外关闭。
+Content filter	内容筛选
+Content not available	内容不可用
+Context Builder workspace could not be loaded.	Context Builder 工作区无法加载。
+Context Dependencies Configuration	上下文依赖配置
+Continue a Session	继续会话
+Continue to usage-credit checkout	继续前往用量额度结账
+Conversation Reflection	对话反思
+Convert to Horizontal Split View	转换为水平分屏视图
+Convert to Vertical Split View	转换为垂直分屏视图
+Convert to horizontal split view	转换为水平分屏视图
+Convert to vertical split view	转换为垂直分屏视图
+Copied Build Info	已复制构建信息
+Copied URL as Markdown	已将网址复制为 Markdown
+Copied URLs as Markdown	已将网址复制为 Markdown
+Copied clean links without trackers	已复制无跟踪器的干净链接
+Copied item links	已复制项目链接
+Copied to Clipboard	已复制到剪贴板
+Copy all links as Markdown	将全部链接复制为 Markdown
+Copy link as Markdown	将链接复制为 Markdown
+Could not create bookmark folder.	无法创建书签文件夹。
+Could not fetch team availability	无法获取团队可用情况
+Could not load account settings	无法加载账号设置
+Couldn't import artifact	无法导入 Artifact
+Couldn't save. Please try again.	保存失败，请重试。
+Create Dashboard	创建仪表板
+Create Initiative Label	创建倡议标签
+Create Issue Label	创建议题标签
+Create a Report that optimizes my focus time	创建一份优化我专注时间的报告
+Create a new list	创建新列表
+Create a report.	创建报告。
+Create a study guide	创建学习指南
+Create an outline for me	为我创建大纲
+Create an outline of the topics covered	创建所涉主题的大纲
+Create and edit charts from analytics data	根据分析数据创建和编辑图表
+Create and edit issues and projects	创建和编辑议题与项目
+Create my morning brief.	创建我的晨间简报。
+Create presentations, documents and websites	创建演示文稿、文档和网站
+Create profiles to swipe between contexts.	创建个人资料，在不同上下文间切换。
+Create your Dia account	创建你的 Dia 账号
+Create your Dia account.	创建你的 Dia 账号。
+Creating meeting reminder	正在创建会议提醒
+Currency Conversion:	货币换算：
+Current Password	当前密码
+Custom Prompts:	自定义提示词：
+Cycle History: unavailable	周期历史：不可用
+Data corruption detected	检测到数据损坏
+Decisions and constraints	决策与约束
+Decline app connection	拒绝应用连接
+Declined meeting alerts	已拒绝会议提醒
+Deep dive on this	深入探讨这个
+Defer app connection	稍后处理应用连接
+Define this word	定义这个词
+Delete Account	删除账号
+Delete Coding Session Confirmation	删除编程会话确认
+Delete Scheduled Task?	要删除定时任务吗？
+Delete Session	删除会话
+Delete Status Update	删除状态更新
+Delete clippings	删除剪藏
+Delete my sync data	删除我的同步数据
+Delete scheduled task	删除定时任务
+Delete thread item	删除对话串项目
+Deleted calendar event	已删除日历事件
+Deleting calendar event	正在删除日历事件
+Deny the permissions	拒绝这些权限
+Describe a task and when it should repeat	描述任务及其重复时间
+Describe in your own words	用你自己的话描述
+Describe what looks wrong or what you expected	描述哪里不对或你期望的结果
+Destination toggle	目标切换
+Developer tools are unavailable.	开发者工具不可用。
+Device date and time are incorrect	设备日期和时间不正确
+Device transfer cancelled by peer	对方已取消设备传输
+Device transfer code attempt limit reached	设备传输代码尝试次数已达上限
+Device transfer network error	设备传输网络错误
+Device transfer timed out	设备传输超时
+Dia Recovery Kit	Dia 恢复套件
+Dia acts as you	Dia 代表你行事
+Dia can never read it.	Dia 永远无法读取它。
+Dia can tidy up for you.	Dia 可以帮你整理。
+Dia chat companion	Dia 聊天助手
+Dia conversation	Dia 对话
+Dia is slow	Dia 运行缓慢
+Dia is using too much memory	Dia 占用内存过多
+Dia nudges you before it starts.	Dia 会在开始前提醒你。
+Dia reached the limit for open tabs	Dia 已达到打开标签页的上限
+Dia reached the screenshot limit	Dia 已达到截图上限
+Dia rounds up what happened across your projects.	Dia 会汇总你各项目中发生的事情。
+Dia tools not configured	Dia 工具未配置
+Dia was busy with another action	Dia 正忙于其他操作
+Dictionary is corrupted	词典已损坏
+Discard comments?	放弃评论？
+Disconnect every tool in the auto-connect group	断开自动连接组中的所有工具
+Dismiss Suggestion	忽略建议
+Do quick math without leaving the page	无需离开页面即可快速计算
+Do you really want to delete your account?	确定要删除你的账号吗？
+Document attachment	文档附件
+Document version unavailable	文档版本不可用
+Don't show these alerts	不再显示这些提醒
+Done editing advanced ad blocking settings	完成高级广告拦截设置
+Download Complete:	下载完成：
+Download in progress	正在下载
+Download of update is complete	更新下载完成
+Downloading Update	正在下载更新
+Downloading this artifact	正在下载此成品
+Draft a calendar event	起草日历活动
+Draft a response	起草回复
+Duplicate Current Tab	复制当前标签页
+Duplicate current tab	复制当前标签页
+Duplicate skill name	技能名称重复
+Duration in hours	时长（小时）
+Duration in minutes	时长（分钟）
+Eastern Time	美国东部时间
+Edit Bookmark	编辑书签
+Edit Profiles	编辑配置文件
+Edit bookmark	编辑书签
+Edit pinned page	编辑固定页面
+Edit profiles	编辑配置文件
+Enter Information	输入信息
+Enter Pinned URL	输入固定网址
+Enter Recovery Phrase	输入恢复短语
+Enter a title	输入标题
+Enter fullscreen	进入全屏
+Enter recovery phrase	输入恢复短语
+Enter that code here.	在此输入该代码。
+Enter the code below to get browsing.	输入下面的代码即可开始浏览。
+Episode recording	单集录制
+Episode recording is unavailable.	单集录制不可用。
+Error: Path was not found.	错误：未找到路径。
+Error: Pattern must be a valid regular expression.	错误：模式必须是有效的正则表达式。
+Error: browser context is unavailable.	错误：浏览器上下文不可用。
+Error: request blocked by enterprise policy.	错误：请求已被企业策略阻止。
+Event not found	未找到活动
+Event was already deleted	活动已被删除
+Expand pull request stack	展开拉取请求堆栈
+Explain the changes	解释这些更改
+Explain this content	解释此内容
+Explain this to me like I'm five	用五岁小孩能懂的方式解释给我听
+Export agent server logs	导出代理服务器日志
+Exported agent server logs	已导出代理服务器日志
+Exporting agent server logs	正在导出代理服务器日志
+External link destination no longer exists	外部链接目标已不存在
+External link routing is unavailable	外部链接路由不可用
+External sources	外部来源
+Fetch Rovo Content	获取 Rovo 内容
+Fetched Assets objects	已获取 Assets 对象
+Fetched Rovo content	已获取 Rovo 内容
+Fetching Assets objects	正在获取 Assets 对象
+Fetching Rovo content	正在获取 Rovo 内容
+File too large	文件过大
+File unavailable	文件不可用
+Fill out in input fields on a webpage.	填写网页上的输入字段。
+Find a hotline	查找热线
+Find and Replace	查找和替换
+Find and replace	查找和替换
+Find boards, cards, and recent activity	查找看板、卡片和最近活动
+Find boards, items, and updates	查找看板、项目和更新
+Find designs, folders, and feedback	查找设计、文件夹和反馈
+Find events on your calendar.	查找日历上的活动。
+Find meetings and read notes and summaries	查找会议并阅读笔记和摘要
+Find messages about upcoming deadlines	查找有关即将到期截止日期的消息
+Find tasks and follow project progress	查找任务并跟进项目进度
+Find threads or messages	查找主题串或消息
+Finding related conversations	正在查找相关对话
+Finding related meetings	正在查找相关会议
+Finish importing	完成导入
+Finished task	任务已完成
+Focus content pane	聚焦内容窗格
+Focus your cursor on the Chat text box.	将光标聚焦到聊天文本框。
+Forward history	前进历史记录
+Gathering full picture for better answers	正在收集完整信息以提供更好的回答
+Gathering more context from past chats	正在从过往聊天中收集更多上下文
+Gathering more context from the web	正在从网络收集更多上下文
+Gathering more context from web pages	正在从网页收集更多上下文
+Gathering more context from your artifacts	正在从你的成品中收集更多上下文
+Gathering more context from your calendar	正在从你的日历中收集更多上下文
+Gathering more context from your history	正在从你的历史记录中收集更多上下文
+Gathering more context from your inbox	正在从你的收件箱中收集更多上下文
+Gathering more context from your tabs	正在从你的标签页中收集更多上下文
+Generating brief	正在生成简报
+Get Account Info	获取账号信息
+Get Assets Attributes	获取 Assets 属性
+Get Assets Object Types	获取 Assets 对象类型
+Get Assets Objects	获取 Assets 对象
+Get Change Stories	获取变更故事
+Get Event Properties	获取事件属性
+Get Feedback Comments	获取反馈评论
+Get Feedback Insights	获取反馈洞察
+Get Feedback Mentions	获取反馈提及
+Get Feedback Sources	获取反馈来源
+Get Footer Comments	获取页脚评论
+Get Inline Comments	获取行内评论
+Get Issue Status	获取问题状态
+Get Meeting Assets	获取会议资产
+Get Notifications	获取通知
+Get Object Schema	获取对象架构
+Get Project Context	获取项目上下文
+Get Related Records	获取相关记录
+Get Release Note	获取版本说明
+Get Session Replays	获取会话回放
+Get Status Updates	获取状态更新
+Get Teamwork Graph Context	获取 Teamwork Graph 上下文
+Get Teamwork Graph Object	获取 Teamwork Graph 对象
+Get feedback on the changes before you merge	在合并前获取对更改的反馈
+Get more out of Calendar in Dia	在 Dia 中更好地使用日历
+Get more out of Drive in Dia	在 Dia 中更好地使用 Drive
+Get team availability	获取团队可用时间
+Getting Assets attributes	正在获取 Assets 属性
+Getting Assets object types	正在获取 Assets 对象类型
+Getting Teamwork Graph context	正在获取 Teamwork Graph 上下文
+Getting Teamwork Graph object	正在获取 Teamwork Graph 对象
+Getting user info	正在获取用户信息
+Give Dia the full picture.	让 Dia 了解全貌。
+Give Feedback on Project Grouping	对项目分组提供反馈
+Go Back	返回
+Go to Sidebar Item	转到侧边栏项目
+Go to last sidebar item	转到最后一个侧边栏项目
+Go to sidebar item	转到侧边栏项目
+Got Assets attributes	已获取 Assets 属性
+Got Assets object types	已获取 Assets 对象类型
+Got Teamwork Graph context	已获取 Teamwork Graph 上下文
+Got Teamwork Graph object	已获取 Teamwork Graph 对象
+Great for most tasks	适合大多数任务
+Guest Profile	访客配置文件
+Has media player open	已打开媒体播放器
+Help me rephrase this	帮我换个说法
+Help me work through this to-do.	帮我处理这个待办事项。
+Hey there, Early Bird!	你好，早鸟！
+Highlight the key points or takeaways	突出要点或关键收获
+Hold on while we fetch your data	正在获取你的数据，请稍候
+How long does this recipe take?	这道食谱需要多长时间？
+How often are features released?	功能多久发布一次？
+I already did this	我已经完成了
+I understand this cannot be undone	我明白此操作无法撤销
+Image attachment	图片附件
+Import archived clippings	导入已归档的剪藏
+Import as new profile	作为新配置文件导入
+Import as new profile?	作为新配置文件导入？
+Import from Another Browser	从其他浏览器导入
+Import from another browser	从其他浏览器导入
+Include in AI history search anyway	仍纳入 AI 历史搜索
+Incorrect device transfer code	设备传输代码不正确
+Information requested	已请求信息
+Install Update	安装更新
+Install the matching Dia build and try again.	请安装匹配的 Dia 版本后重试。
+Install update	安装更新
+Instructions for preparing food or drinks.	食物或饮料的制作说明。
+Intent and context	意图与上下文
+Invitation or request update	邀请或请求更新
+Invite to Dia	邀请使用 Dia
+It can:	它可以：
+It looks like you're still in the call.	你似乎还在通话中。
+It opens here when the download finishes.	下载完成后会在此处打开。
+Join next video conference	加入下一场视频会议
+Jot down thoughts as you work	边工作边记下想法
+Keep Window Open	保持窗口打开
+Keep related tabs together.	将相关标签页放在一起。
+Last Completed Cycle:	上次完成周期：
+Last Successful Connection:	上次成功连接：
+Leave Autopilot turned off	保持 Autopilot 关闭
+Leave us feedback	给我们留言反馈
+Link not recognized	无法识别该链接
+List Assets Schemas	列出 Assets 架构
+List Initiative Labels	列出倡议标签
+List Initiatives	列出倡议
+List Issue Labels	列出问题标签
+List Issue Statuses	列出问题状态
+List Project Labels	列出项目标签
+List Recent Records	列出最近记录
+List Release Notes	列出版本说明
+List Release Pipelines	列出发布流水线
+List key insights	列出关键洞察
+List out the custom prompts	列出自定义提示词
+List the user's browser tabs	列出用户的浏览器标签页
+Listed Assets schemas	已列出 Assets 架构
+Listed recent contacts	已列出最近联系人
+Listing Assets schemas	正在列出 Assets 架构
+Live Group Created	已创建实时群组
+Loading events	正在加载活动
+Local search is not available	本地搜索不可用
+Login with SSO to unlock this group	使用 SSO 登录以解锁此群组
+Look for insights	查找洞察
+Look for your first Morning Brief tomorrow morning.	明天早上查看你的第一份晨间简报。
+Looked up	已查询
+Looking for chat? Add credits.	想聊天？添加额度。
+Looking for chat? Upgrade to Better Days.	想聊天？升级到 Better Days。
+Looking up	正在查询
+Loom transcript unavailable	Loom 转录不可用
+Main landing page of a website or application.	网站或应用的主落地页。
+Make Dia your default browser.	将 Dia 设为默认浏览器。
+Make me an EOD	帮我写今日工作总结
+Make this more concise	让这段文字更简洁
+Make this sound friendlier	让这段文字更友好
+Make this sound more formal	让这段文字更正式
+Manage Billing	管理账单
+Manage Extensions	管理扩展程序
+Manage Passwords	管理密码
+Manage billing	管理账单
+Meeting Recording	会议录制
+Mention tabs to add context	提及标签页以添加上下文
+Message Dia to work with your connected apps.	给 Dia 发消息，让它处理你已连接的应用。
+Monthly billing cadence	每月计费周期
+Morning Briefs generated	已生成晨间简报
+Move Chats to Another Profile?	将聊天移到其他配置文件？
+Move To	移动到
+Move current item to Favorites.	将当前项目移到收藏夹。
+Move tabs to profile	将标签页移到配置文件
+Move to	移动到
+Move to bookmark bar	移到书签栏
+Moving Chats to another Profile is disabled	将聊天移到其他配置文件功能已禁用
+My reason has nothing to do with AI	我的原因与 AI 无关
+Navigate What You Typed	导航到你输入的内容
+Needs Single Sign-On	需要单点登录
+Network error	网络错误
+Network unavailable	网络不可用
+Never miss a meeting	不再错过会议
+New folder name	新文件夹名称
+New scheduled work	新建定时任务
+New space was created in the background.	已在后台创建新空间。
+New tabs open in group	在分组中打开新标签页
+New task	新建任务
+No HTML files found in Sheets export	表格导出中未找到 HTML 文件
+No PR number available.	没有可用的 PR 编号。
+No PR title available.	没有可用的 PR 标题。
+No URLs provided	未提供网址
+No author username available.	没有可用的作者用户名。
+No caption tracks found	未找到字幕轨道
+No document sources enabled	未启用文档来源
+No eligible tabs to group	没有可分组的标签页
+No enabled people sources are available.	没有可用的人员来源。
+No error detected	未检测到错误
+No find in page result.	页面查找无结果。
+No groupable tabs	没有可分组的标签页
+No incognito windows	没有无痕窗口
+No known profiles	没有已知的用户资料
+No link rules yet	暂无链接规则
+No messages found	未找到消息
+No more events today	今天没有更多日程
+No name or email	无姓名或邮箱
+No owner available.	没有可用的所有者。
+No path provided	未提供路径
+No pull request sources enabled	未启用拉取请求来源
+No readable embedded data in the Morning Brief	晨间简报中没有可读的嵌入数据
+No recent contacts found	未找到最近联系人
+No recovery phrase available for PDF export	没有可用于 PDF 导出的恢复短语
+No repo name available.	没有可用的仓库名称。
+No results found	未找到结果
+No rules, just tracking.	没有规则，只是跟踪。
+No scheduled tasks yet.	暂无定时任务。
+No sources in this brief	本简报无来源
+No speech detected	未检测到语音
+No updates available to install	没有可安装的更新
+No video highlight available	没有可用的视频亮点
+No web content available	没有可用的网页内容
+Not Now	暂不
+Not about my work	与我的工作无关
+Not authenticated	未通过身份验证
+Not now	暂不
+Not signed in	未登录
+Not supported in a browser extension window	不支持在浏览器扩展窗口中使用
+Not syncing	未在同步
+Not yet implemented	尚未实现
+Note without a visible title	无可见标题的笔记
+Notepad load unavailable	记事本加载不可用
+Office document download too large	Office 文档下载过大
+Office document exceeds the uncompressed size limit	Office 文档超出解压大小限制
+On the new device, open Settings	在新设备上打开“设置”
+One day until usage resets.	距用量重置还有 1 天。
+One hour until usage resets.	距用量重置还有 1 小时。
+One minute before	提前 1 分钟
+Only when app is active	仅当应用处于活动状态时
+Oops, something went wrong.	哎呀，出了点问题。
+Open Apps settings	打开应用设置
+Open Dia	打开 Dia
+Open JavaScript console	打开 JavaScript 控制台
+Open a blank page	打开空白页
+Open a calculator	打开计算器
+Open a new page alongside your work	在你的工作旁打开新页面
+Open every tab in a remote window.	在远程窗口中打开所有标签页。
+Open in new window	在新窗口中打开
+Open links, read or close tabs.	打开链接、读取或关闭标签页。
+Open or close Dia	打开或关闭 Dia
+Open picture-in-picture when switching apps	切换应用时打开画中画
+Open source credits	开源致谢
+Open split view tab	打开分屏标签页
+Open the given URLs in new browser tabs	在新浏览器标签页中打开给定网址
+Open the provider sign-in flow	打开服务商登录流程
+Open unresolved comments from a pull request preview	打开拉取请求预览中未解决的评论
+Organizing Projects	正在整理项目
+Other Options	其他选项
+Outline steps to draft an email with Dia	列出用 Dia 起草邮件的步骤
+Outline the hacks with timestamps	列出带时间戳的技巧
+PDF content not available	PDF 内容不可用
+PDF export could not be completed	无法完成 PDF 导出
+PDF file could not be downloaded or read	无法下载或读取 PDF 文件
+PDF file is too large	PDF 文件过大
+PDF file too large	PDF 文件过大
+PR Review Request	PR 审查请求
+Page Up	向上翻页
+Parsing error	解析错误
+Paste and match style	粘贴并匹配样式
+Paste the 24 words below	在下方粘贴这 24 个词
+Path was not found.	未找到路径。
+Pause playback in the audio mini-player	暂停音频迷你播放器中的播放
+Peek expand	展开预览
+Pending Work:	待处理工作：
+Perform Menu Action	执行菜单操作
+Physical Memory:	物理内存：
+Picking out key details	正在提取要点
+Picking out the useful parts	正在提取有用内容
+Pin Extensions	固定扩展程序
+Pin extensions	固定扩展程序
+Pinned Morning Brief in the top bar	顶部栏中已固定的晨间简报
+Pinned Tab Groups:	已固定标签组：
+Pinned Tabs Outside Groups:	分组外的已固定标签页：
+Plain text is empty.	纯文本为空。
+Play Previous Track	播放上一首
+Please check back soon to continue your conversation.	请稍后再来继续对话。
+Please enter your password below to re-enable sync.	请在下方输入密码以重新启用同步。
+Please enter your password to keep syncing.	请输入密码以继续同步。
+Please keep in mind that:	请注意：
+Please sign in to keep syncing.	请登录以继续同步。
+Please try again later.	请稍后再试。
+Please update Dia to continue.	请更新 Dia 以继续。
+Preparing Update	正在准备更新
+Preparing report	正在准备报告
+Preparing the command bar	正在准备命令栏
+Preparing the downloaded update for installation.	正在准备安装已下载的更新。
+Preparing to send audio for transcription	正在准备发送音频进行转录
+Preparing update	正在准备更新
+Preparing your profile	正在准备你的用户资料
+Prioritize these surfaces when gathering context	收集上下文时优先考虑这些界面
+Privacy Ad Blocker	隐私广告拦截器
+Proceed and switch back to the stable build	继续并切换回稳定版
+Proceed and switch to the release candidate build	继续并切换到候选发布版
+Process Architecture:	进程架构：
+Process Emulated:	进程模拟：
+Process Uptime:	进程运行时间：
+Processing Batch:	正在处理批次：
+Processor Count:	处理器数量：
+Production or Developer Edition	生产版或开发者版
+Proofread this for me	帮我校对一下
+Proposed instructions	建议的指令
+Provider authorization	服务商授权
+Proxy error	代理错误
+Pull Requests live data disabled	拉取请求实时数据已禁用
+Putting it together	正在整合
+Query Experiment	查询实验
+Quiz Me	考考我
+Quiz me	考考我
+Rate Limit Exceeded	已超出速率限制
+Rate limit exceeded	已超出速率限制
+Raw Thread Content	原始对话内容
+Read CRM records and activity	读取 CRM 记录和动态
+Read boards and items	读取看板和条目
+Read boards, comments, and notifications	读取看板、评论和通知
+Read events and check team availability	读取日程并查看团队可用性
+Read my calendar	读取我的日历
+Read profiles, messages, and updates	读取用户资料、消息和更新
+Read pull requests, issues, and repositories	读取拉取请求、议题和仓库
+Read questions before you answer	回答前先阅读问题
+Read tasks, Docs, chat, and more	读取任务、文档、聊天等
+Readiness State:	就绪状态：
+Reading artifact	正在读取 Artifact
+Reading research bundle	正在读取研究包
+Reading through conversations	正在通读对话
+Reading through what turned up	正在通读查到的内容
+Reading your calendar	正在读取你的日历
+Ready to quit for the new update.	已准备好退出以安装新更新。
+Ready to switch back to Dia	已准备好切换回 Dia
+Recent State Change	最近状态变更
+Recent tabs on a remote device.	远程设备上的最近标签页。
+Recent workspace chat with no title	最近的无标题工作区聊天
+Recently cleaned	最近清理
+Recently closed	最近关闭
+Recently closed groups	最近关闭的分组
+Record performance issue	记录性能问题
+Recorded pages the browser loaded	浏览器加载过的页面记录
+Recovery phrase must be exactly 24 words.	恢复短语必须正好为 24 个词。
+Recovery phrase unavailable for device transfer	恢复短语无法用于设备转移
+Recurrence scope not supported	不支持此重复范围
+References and evidence	参考资料与证据
+Regional Ad Blockers	区域广告拦截器
+Related stories:	相关报道：
+Release Candidate	候选发布版
+Reload and continue	重新加载并继续
+Remote Browser Use input was not delivered	远程浏览器操作输入未送达
+Remote agent cancelled	远程智能体已取消
+Remote agent disconnected	远程智能体已断开连接
+Remote agent interrupted	远程智能体已中断
+Remote agent moderation policy error	远程智能体审核策略错误
+Remote agent not available	远程智能体不可用
+Remote agent not connected	远程智能体未连接
+Remote agent permission check denied	远程智能体权限检查被拒绝
+Remote agent resource limit exceeded	远程智能体已超出资源限制
+Remote agent safety violation	远程智能体安全违规
+Remove custom icon	移除自定义图标
+Remove from group	从分组中移除
+Remove from split view	从分屏中移除
+Rename Current Tab	重命名当前标签页
+Reopen closed window	重新打开已关闭的窗口
+Replace Pinned Tab with the Current Site	用当前网站替换已固定标签页
+Replace pinned URL with current	用当前网址替换已固定网址
+Reply to an email	回复邮件
+Report a connection problem	报告连接问题
+Report sent. Thanks	报告已发送，谢谢
+Request blocked for suspicious activity	请求因可疑活动被阻止
+Request canceled	请求已取消
+Request timed out	请求超时
+Request was malformed	请求格式错误
+Requested too soon	请求过于频繁
+Research Bundle	研究包
+Research: no sources	研究：无来源
+Reset pinned tab	重置已固定标签页
+Reset to Pinned Panes	重置为已固定窗格
+Reset user identity	重置用户身份
+Resource access error	资源访问错误
+Resource access unavailable	资源访问不可用
+Resource type not allowed	不允许的资源类型
+Responded to invitation	已回复邀请
+Responding to an invitation	正在回复邀请
+Responding to invitation	正在回复邀请
+Response address	回复地址
+Response complete	回复完成
+Response error	回复出错
+Response exceeds the requested size limit	回复超出请求的大小限制
+Restore Initiative Label	恢复倡议标签
+Restore Issue Label	恢复议题标签
+Restore Project Label	恢复项目标签
+Retire Initiative Label	停用倡议标签
+Retire Issue Label	停用议题标签
+Retire Project Label	停用项目标签
+Retry with personalization	使用个性化重试
+Retry without attachment	不带附件重试
+Retry without personalization	不使用个性化重试
+Return to pinned URL	返回已固定网址
+Reveal All Folders	显示所有文件夹
+Review code faster with Dia	用 Dia 更快地审查代码
+Review this code	审查这段代码
+Review this pull request	审查这个拉取请求
+Rich Text Format	富文本格式
+Richer and more accurate responses	更丰富、更准确的回复
+Run All	全部运行
+Run All completed	全部运行已完成
+Run Now	立即运行
+Run completed successfully	运行成功完成
+Run now	立即运行
+Running shared research	正在进行共享研究
+SSO authentication required	需要 SSO 身份验证
+Safety violation	安全违规
+Save Chart Edits	保存图表编辑
+Save Initiative Label	保存倡议标签
+Save Issue Label	保存议题标签
+Save Project Label	保存项目标签
+Save Recovery Kit	保存恢复工具包
+Save Release Note	保存发布说明
+Save Scheduled Task?	保存定时任务？
+Save Status Update	保存状态更新
+Save recovery kit	保存恢复工具包
+Saved as Dia Artifact	已保存为 Dia Artifact
+Saving feedback	正在保存反馈
+Scale this recipe in half	把这份食谱减半
+Scanning your connected tools	正在扫描已连接的工具
+Schedule focus time	安排专注时间
+Scheduled Arrival:	计划到达：
+Scheduled Departure:	计划出发：
+Scheduled task data corrupt	定时任务数据已损坏
+Scheduled task has no instructions	定时任务没有指令
+Scheduled task interval too short	定时任务间隔过短
+Scheduled task limit reached	已达到定时任务上限
+Scheduled task not found	未找到定时任务
+Scheduled task quota exhausted.	定时任务配额已用完。
+Scheduled task time in the past	定时任务时间已过去
+Scheduled tasks unavailable	定时任务不可用
+Search Bookmarks	搜索书签
+Search Catalog Entities	搜索目录实体
+Search Dashboards	搜索仪表板
+Search Design System	搜索设计系统
+Search Documentation	搜索文档
+Search Incidents	搜索事件
+Search Notebooks	搜索笔记本
+Search RUM Events	搜索 RUM 事件
+Search What You Typed	搜索你输入的内容
+Search accounts, contacts, and opportunities	搜索账户、联系人和商机
+Search and browse files	搜索和浏览文件
+Search and create designs, slides and FigJams	搜索和创建设计、幻灯片与 FigJam
+Search and read files	搜索和读取文件
+Search and read pages	搜索和读取页面
+Search bookmarks	搜索书签
+Search candidates, jobs, and notifications	搜索候选人、职位和通知
+Search cards and boards	搜索卡片和看板
+Search commands	搜索命令
+Search conversations and saved text files	搜索对话和已保存的文本文件
+Search designs and files	搜索设计和文件
+Search emails and read full threads	搜索邮件并阅读完整对话串
+Search files and browse shared folders	搜索文件并浏览共享文件夹
+Search files and read their contents	搜索文件并读取其内容
+Search for files, or browse folder contents.	搜索文件，或浏览文件夹内容。
+Search for pages, or read page contents.	搜索页面，或读取页面内容。
+Search logs, metrics, traces, and monitors	搜索日志、指标、跟踪和监控
+Search meetings, recordings, and notes	搜索会议、录制和笔记
+Search messages and read conversations	搜索消息并阅读对话
+Search messages, channels, and threads	搜索消息、频道和对话串
+Search operation cancelled	搜索操作已取消
+Search people, hiring, and work processes	搜索人员、招聘和工作流程
+Search records and review activity	搜索记录并查看动态
+Search sites, documents, and pages	搜索网站、文档和页面
+Search tasks and projects	搜索任务和项目
+Search videos, transcripts, and comments	搜索视频、转录和评论
+Search your activity, channels, or direct messages.	搜索你的动态、频道或私信。
+Search your inbox.	搜索你的收件箱。
+Search, create, and edit pages and databases	搜索、创建和编辑页面与数据库
+Searched file contents	已搜索文件内容
+Searching artifacts	正在搜索 Artifact
+Searching file contents	正在搜索文件内容
+Searching for files	正在搜索文件
+Searching research bundle	正在搜索研究包
+Searching the web for you	正在为你搜索网络
+Select the profiles you want to import.	选择要导入的用户资料。
+Selected account	已选账户
+Selected text on page	页面上选中的文本
+Send your first message.	发送你的第一条消息。
+Server data reset required	需要重置服务器数据
+Server error	服务器错误
+Server returned an HTTP error	服务器返回了 HTTP 错误
+Server returned an empty transcript	服务器返回了空转录
+Service Environment:	服务环境：
+Session completed but no artifact URL was received	会话已完成，但未收到 Artifact 网址
+Session completed but the artifact was never finalized	会话已完成，但 Artifact 从未完成
+Session expired	会话已过期
+Session revocation	会话撤销
+Session status:	会话状态：
+Sessions data unavailable	会话数据不可用
+Set Dia tasks to run on repeat	设置 Dia 任务重复运行
+Set meeting alert time	设置会议提醒时间
+Share Dia with a friend	与朋友分享 Dia
+SharePoint blocked by enterprise policy	SharePoint 已被企业策略阻止
+SharePoint rate limit exceeded	SharePoint 已超出速率限制
+Shared with you	与你共享
+Sheets export too large	表格导出过大
+Shifted to Balanced	已切换为均衡
+Shifted to Default	已切换为默认
+Shifted to Quick	已切换为快速
+Short, simple statements	简短、简单的陈述
+Shortcuts for complex tasks	复杂任务的快捷方式
+Show calendar preview	显示日历预览
+Show in Explorer	在资源管理器中显示
+Show me the transcript	给我看转录文本
+Show me timestamps of important moments	显示重要时刻的时间戳
+Show more bookmark folders	显示更多书签文件夹
+Show next meeting alert	显示下一次会议提醒
+Show tabs in sidebar?	在侧边栏中显示标签页？
+Show tabs to clean up	显示可清理的标签页
+Show time to next meeting	显示距下一次会议的时间
+Sign back in to Bitbucket	重新登录 Bitbucket
+Sign back in to GitLab	重新登录 GitLab
+Sign in	登录
+Sign in to Bitbucket	登录 Bitbucket
+Sign in to GitLab	登录 GitLab
+Sign up	注册
+Signed out of Bitbucket	已退出 Bitbucket
+Signed out of GitLab	已退出 GitLab
+Signing out of restricted site	正在退出受限网站
+Site blocked by its workspace restriction	网站已被其工作区限制阻止
+Site menu	网站菜单
+Site wants to open	网站想要打开
+Skill names cannot contain newlines.	技能名称不能包含换行符。
+Some checks haven't completed yet	部分检查尚未完成
+Someone mentioned you	有人提到了你
+Something else	其他
+Something went wrong installing a new update.	安装新更新时出错。
+Something's not working.	出了点问题。
+Sorry, you ran out of invites.	抱歉，你的邀请已用完。
+Source image not available	源图片不可用
+Source not configured	未配置来源
+Speech recognition unauthorized	未授权语音识别
+Start playback in the audio mini-player	在音频迷你播放器中开始播放
+Start your day caught up	以最新动态开启一天
+Started At:	开始于：
+Stay logged in to your sites	保持登录你的网站
+Stop Sharing Issue	停止共享议题
+Stop loading this page	停止加载此页
+Stopped duplicating a tab group	已停止复制标签组
+Suggest improvements	提出改进建议
+Summarize important updates	总结重要更新
+Summarize the latest project updates as a slideshow.	将最新项目更新总结为幻灯片。
+Summarize this email thread	总结此邮件对话
+Summarize this meeting	总结此次会议
+Summarize upcoming meetings	总结即将举行的会议
+Summarize video and list timestamps of key points	总结视频并列出要点时间戳
+Switch to profile 2	切换到个人资料 2
+Switch to profile 3	切换到个人资料 3
+Switch to profile 4	切换到个人资料 4
+Switch to profile 5	切换到个人资料 5
+Switch to profile 6	切换到个人资料 6
+Switch to profile 7	切换到个人资料 7
+Switch to profile 8	切换到个人资料 8
+Switch to profile 9	切换到个人资料 9
+Sync can't connect. Check your internet connection.	同步无法连接。请检查网络连接。
+Sync encountered an unexpected error.	同步遇到意外错误。
+Sync request timed out. Check your internet connection.	同步请求超时。请检查网络连接。
+Sync server is temporarily unavailable.	同步服务器暂时不可用。
+System Profile	系统个人资料
+Tab group is empty	标签组为空
+Table of Contents	目录
+Tabs chatted with	聊过的标签页
+Take Over	接管
+Task ran	任务已运行
+Task suggestions	任务建议
+Team Review Requests	团队审查请求
+Text file attachment	文本文件附件
+The AI service rejected this request.	AI 服务拒绝了此请求。
+The AI service response ended before completion.	AI 服务响应在完成前已结束。
+The feature doesn't run in this profile	此功能不在此个人资料中运行
+The list changes could not be verified.	无法验证列表更改。
+The model response reached its output limit.	模型响应已达到输出上限。
+The model response was blocked by content filtering.	模型响应已被内容过滤阻止。
+The network changed during the request.	请求期间网络发生了变化。
+The other device cancelled the transfer.	对方设备已取消传输。
+The page changed before Dia could act	页面在 Dia 操作前已发生变化
+The request could not be processed.	无法处理此请求。
+The request exceeds the model context window.	请求超出了模型上下文窗口。
+Thinking deeply	深度思考中
+This action cannot be undone.	此操作无法撤销。
+This artifact will be permanently deleted.	此作品将被永久删除。
+This attachment is unavailable on this device.	此附件在此设备上不可用。
+This content is unavailable on this device.	此内容在此设备上不可用。
+This is a tab group	这是一个标签组
+This request is blocked by your organization's policies.	此请求已被你的组织政策阻止。
+This request took too long.	此请求耗时过长。
+This site is unavailable to AI history search.	此网站无法用于 AI 历史搜索。
+This tab needs to reload	此标签页需要重新加载
+Three minutes before	提前三分钟
+To exit full screen, press escape.	按 Esc 退出全屏。
+To exit fullscreen, press Escape	按 Escape 退出全屏
+To exit fullscreen, press and hold Escape	按住 Escape 退出全屏
+Toggle Microphone	切换麦克风
+Toggle display page title in URL bar	在地址栏中显示页面标题
+Too many requests	请求过多
+Tool is disabled	工具已禁用
+Top Results	顶部结果
+Transition Issue	转换议题
+Trouble connecting to Bitbucket	连接 Bitbucket 时出现问题
+Trouble connecting to GitLab	连接 GitLab 时出现问题
+Try again to continue using Dia.	请重试以继续使用 Dia。
+Try asking	试着问
+Turn Off Connected Data	关闭已连接数据
+Turn Off Connected Data?	关闭已连接数据？
+Turn Off Workboard	关闭工作板
+Turn Off the Code Reviewer?	关闭代码审查员？
+Turn On	开启
+Turn off auto-reload	关闭自动重新加载
+Turn off auto-reload?	关闭自动重新加载？
+Turn on	开启
+Turn on Autopilot for all profiles	为所有个人资料开启 Autopilot
+Turn on Autopilot?	开启 Autopilot？
+Unable to add files to the workspace	无法将文件添加到工作区
+Unable to add some files to the workspace	无法将部分文件添加到工作区
+Unable to add tabs to tab group	无法将标签页添加到标签组
+Unable to close tabs	无法关闭标签页
+Unable to create scheduled task	无法创建计划任务
+Unable to create tab group	无法创建标签组
+Unable to delete scheduled task	无法删除计划任务
+Unable to duplicate a tab	无法复制标签页
+Unable to install update	无法安装更新
+Unable to load image	无法加载图片
+Unable to load recent chats	无法加载最近聊天
+Unable to load scheduled tasks	无法加载计划任务
+Unable to load tasks	无法加载任务
+Unable to process attachment	无法处理附件
+Unable to process image	无法处理图片
+Unable to run scheduled task	无法运行计划任务
+Unable to save scheduled task	无法保存计划任务
+Unable to ungroup tab group	无法取消标签组分组
+Unavailable attachment in a synced chat	同步聊天中的附件不可用
+Unavailable content in a synced chat	同步聊天中的内容不可用
+Unexpected error	意外错误
+Unlimited monthly spend-limit option	无限制月度消费限额选项
+Unlock meeting reminders	解锁会议提醒
+Unlock your first morning brief.	解锁你的第一份晨间简报。
+Unresolved matters	未解决事项
+Untitled assistant	未命名助手
+Untitled list title	未命名列表
+Untitled section	未命名部分
+Update Data Source	更新数据源
+Update Notification	更新通知
+Update available	有可用更新
+Update check in progress	正在检查更新
+Update in progress. Hang tight!	正在更新，请稍候！
+Update saved password?	更新已保存的密码？
+Update tab title	更新标签页标题
+Update when not in use	不使用时更新
+Updated calendar event	已更新日历活动
+Updating blocklists...	正在更新阻止列表…
+Updating calendar event	正在更新日历活动
+Updating your calendar	正在更新你的日历
+Upgrade to Better Days to skip usage limits.	升级到 Better Days 以跳过用量限制。
+Usage limit reached	已达到用量限制
+Use a different email	使用其他邮箱
+Use a text block for easy sharing	使用文本块以便分享
+Use another account	使用其他账号
+Use another workspace	使用其他工作区
+Use other apps?	使用其他应用？
+Use your organization	使用你的组织
+Uses advanced reasoning	使用高级推理
+Verify It	验证
+Verify it	验证
+Version not supported	不支持此版本
+Video highlights	视频亮点
+View merge requests on GitLab	在 GitLab 上查看合并请求
+View pull requests on Bitbucket	在 Bitbucket 上查看拉取请求
+Waiting for password	等待密码
+Waiting for your reply	等待你的回复
+Warn before closing	关闭前警告
+We're having a temporary outage	我们暂时出现故障
+We're having trouble connecting to Documents	连接 Documents 时出现问题
+We're having trouble loading Chats	加载聊天时出现问题
+What Dia can access	Dia 可以访问什么
+What Dia did for you	Dia 为你做了什么
+What are synonyms for this?	这个词的同义词是什么？
+What can Dia actually read?	Dia 实际能读取什么？
+What do you want to do?	你想做什么？
+What should I learn next?	我接下来应该学什么？
+What should I take away from this story?	我应该从这篇文章中获得什么？
+What should be grouped or shown differently?	哪些应该分组或以不同方式显示？
+What's this article about?	这篇文章讲什么？
+Will Dia learn my style over time?	Dia 会随着时间学习我的风格吗？
+Will quit and install update now.	将立即退出并安装更新。
+Workstream Tasks	工作流任务
+Workspace address	工作区地址
+Workspace blocked by organization policy	工作区已被组织政策阻止
+Workspace not allowed	不允许使用该工作区
+Written in your style	以你的风格撰写
+Wrong or out of date	错误或已过时
+You already have an active subscription.	你已有有效订阅。
+You are using credits. Autopay is on.	你正在使用额度。自动付款已开启。
+You have lots of usage left!	你还有很多用量！
+You no longer have access to your organization	你已无权访问你的组织
+You now have access to Dia	你现在可以使用 Dia
+You've reached your usage limit for this period.	你已达到本期用量限制。
+Your Chat limit has been reached.	你已达到聊天限制。
+Your Data: Dia vs. Third-party apps	你的数据：Dia 与第三方应用
+Your Inbox as context	将你的收件箱作为上下文
+Your Organization Pays for Dia	你的组织为 Dia 付费
+Your Trial Guide	你的试用指南
+Your calendar as context	将你的日历作为上下文
+Your channels as context	将你的频道作为上下文
+Your connection to this site is not private.	你与此网站的连接不私密。
+Your connection to this site is private.	你与此网站的连接是私密的。
+Your current version is no longer supported.	你当前的版本已不再受支持。
+Your help is needed!	需要你的帮助！
+Your list is here	你的列表在这里
+Your morning brief is here	你的晨间简报在这里
+Your sign-in is confirmed.	你的登录已确认。
+Add column	添加列
+Add row	添加行
+Browser activity	浏览器活动
+Browser previews	浏览器预览
+Calculation history	计算历史
+Cancel (Esc)	取消 (Esc)
+Choose history dates	选择历史记录日期
+Clear date filter	清除日期筛选
+Copy as image	复制为图片
+Copy as text	复制为文本
+Copy as text options	复制为文本选项
+Copy table as	将表格复制为
+Delete your account and data	删除你的账号和数据
+Dia Sync	Dia 同步
+Dia Sync is already off on this device. You can continue with the steps below.	Dia 同步已在此设备上关闭。你可以继续以下步骤。
+Dia Sync is off	Dia 同步已关闭
+Dia chat	Dia 聊天
+Edit message	编辑消息
+Elapsed time	已用时间
+Error actions	错误操作
+History selection	历史记录选择
+Message text	消息文本
+Needs improvement	需要改进
+Next month	下个月
+Note formatting	笔记格式
+Open as Note	作为笔记打开
+Play from here	从此处播放
+Preference change	偏好设置更改
+Previous month	上个月
+Quote preview	引用预览
+Repeat on any other devices that you want to remove Dia from.	在你想移除 Dia 的其他设备上重复此操作。
+Resize calculator	调整计算器大小
+Response activity	响应活动
+Row label	行标签
+Scheduled tasks overview	计划任务概览
+Search history	搜索历史记录
+Select all visible history items	选择所有可见的历史记录项
+Selection actions	选择操作
+Send (Enter)	发送 (Enter)
+Share Feedback	分享反馈
+Toggle message expansion	展开/折叠消息
+Use expression	使用表达式
+View all scheduled tasks	查看所有计划任务
+Advanced	高级
+Chat	聊天
+Delete skill…	删除技能…
+Details	详情
+Email	邮箱
+Empty	空
+Mute Site	静音此网站
+Name	名称
+New folder…	新建文件夹…
+Off	关闭
+On	开启
+Reply	回复
+Summarize	总结
+Sync	同步
+Tabs	标签页
+Accessibility	无障碍
+Performance	性能
+Languages	语言
+Search engine	搜索引擎
+Default browser	默认浏览器
+On startup	启动时
+System	系统
+Safety check	安全检查
+Reset settings	重置设置
+About	关于
+Dia regularly checks to make sure your browser has the safest settings. We'll let you know if anything needs your review.	Dia 会定期检查，确保你的浏览器使用最安全的设置。如有需要你确认的事项，我们会通知你。
+Apps	应用
+Connect	连接
+Profile	配置文件
+Security	安全
+Update	更新
+Data	数据
+Permissions	权限
+Storage	存储
+Usage	用量
+Version	版本
+Connected	已连接
+Manage	管理
+Import	导入
+Export	导出
+Disconnect	断开连接
+Instructions	指令
+Suggestions	建议
+Favorites	收藏夹
+Personal	个人
+Workspace	工作区
+Library	资料库
+Recent	最近
+Groups	标签组
+Members	成员
+Owner	所有者
+Role	角色
+Plan	方案
+Trial	试用
+Upgrade	升级
+Plans	方案
+Sound	声音
+Theme	主题
+Toolbar	工具栏
+Window	窗口
+Menu	菜单
+Folder	文件夹
+Folders	文件夹
+Site	网站
+Sites	网站
+Task	任务
+Tasks	任务
+Note	笔记
+Notes	笔记
+Meeting	会议
+Meetings	会议
+Schedule	日程
+Reminder	提醒
+Avatar	头像
+Icon	图标
+Color	颜色
+Font	字体
+Emoji	表情符号
+Cache	缓存
+Block	拦截
+Allow	允许
+Guest	访客
+Home	主页
+List	列表
+Table	表格
+Checklist	清单
+Calculator	计算器
+Feedback	反馈
+Preview	预览
+Automatic	自动
+Always	始终
+Never	从不
+Status	状态
+Date	日期
+Address	地址
+Group	标签组
+Team	团队
+Morning	上午
+Today	今天
+Yesterday	昨天
+Tomorrow	明天
+Syncs your Profiles, Bookmarks, Pinned Tabs, Groups, and Settings across devices. All data is end‑to‑end encrypted.	跨设备同步你的配置文件、书签、固定标签页、标签组和设置。所有数据均经过端到端加密。
+Profiles help keep your browsing organized. Keep each profile’s history, logins, cookies, and extensions separate, or toggle sharing to use the same data across selected profiles.	配置文件可帮助你整理浏览内容。让每个配置文件的历史记录、登录信息、Cookie 和扩展保持独立，或开启共享以便在所选配置文件之间使用相同数据。
+When on, Dia may collect and use content data, like your chats and searches, to help improve Dia. It isn’t tied to your profile, and product and feature analytics data is collected regardless of this setting.	开启后，Dia 可能会收集并使用内容数据（例如你的聊天和搜索），以帮助改进 Dia。这些数据与你的配置文件无关，且无论此设置如何，都会收集产品和功能分析数据。
+Peek is a way to preview a link without opening a new tab. It’s perfect for quickly looking at a link from an email, news article, or chat thread.	快速预览可让你无需打开新标签页即可预览链接。非常适合快速查看来自邮件、新闻文章或聊天会话中的链接。
+Version 1.12.1.3 (0000) Chromium Engine Version 159.0.8154.113	版本 1.12.1.3 (0000) Chromium 内核版本 159.0.8154.113
+Copyright © 2026 The Browser Company. All rights reserved.	版权所有 © 2026 The Browser Company。保留所有权利。
+Chromium Engine Version 159.0.8154.113	Chromium 内核版本 159.0.8154.113
+Version 1.12.1 (3)	版本 1.12.1 (3)
+Please only connect accounts you fully trust. Dia can access what you see and work with connected apps on your behalf.	请仅连接你完全信任的账户。Dia 可以访问你看到的内容，并代表你使用已连接的应用。
+Pick a browser and everything comes with you. Tabs, passwords, bookmarks, extensions. All of it, in one step.	选择浏览器，所有内容一并迁移：标签页、密码、书签、扩展程序，一步到位。
+✓ Connected	✓ 已连接
+Lets Dia search your visits to this site when it looks through your browsing history.	让 Dia 在查看你的浏览历史时搜索你对该网站的访问记录。
+Unlike regular tabs, pinned apps never close. They'll be ready every time you open Dia.	与普通标签页不同，固定的应用永远不会关闭。每次打开 Dia 时它们都会准备就绪。
+Make me an EOD “catch me up” report of what I need to get back to, in priority order.	帮我生成一份下班前的“进度同步”报告，按优先级列出我需要跟进的事项。
+12 hours	12 小时
+24 hours	24 小时
+3 days	3 天
+7 days	7 天
+✓  Connected	✓ 已连接
+← Back	← 返回
+Dia Sync stores your bookmarks, pinned tabs, and profiles on our servers so they stay up to date across devices. Your data is end-to-end encrypted—Dia can never read it.  To use Dia Sync, please review and agree to our updated Privacy Policy.	Dia 同步会将你的书签、固定标签页和配置文件存储在我们的服务器上，以便在各设备间保持同步。你的数据经过端到端加密，Dia 永远无法读取。要使用 Dia 同步，请查看并同意我们更新后的隐私权政策。
+Your Recovery Kit contains all you need to recover your data should you lose access to this device.	恢复工具包包含在你无法访问此设备时恢复数据所需的全部内容。
+Profiles separate your logins, cookies, passwords, extensions, credit cards, history and chat data.	配置文件会分隔你的登录信息、Cookie、密码、扩展程序、信用卡、历史记录和聊天数据。
+In Dia on any other device already syncing with your account, open Settings → Account. Under Sync, select Connect Another Device… to see the 6-character code.  Enter that code here.	在已与你的账户同步的任何其他设备上打开 Dia，进入“设置”→“账户”。在“同步”下选择“连接另一台设备…”以查看 6 位验证码。在此处输入该验证码。
+Could not import Link Rules from Arc	无法从 Arc 导入链接规则
+Imported Link Rules from Arc	已从 Arc 导入链接规则
+Pinned Tabs from Arc	来自 Arc 的已固定标签页
+We see you're using Arc	我们注意到你正在使用 Arc
+Dia Sync is off on this device. You chose to keep your synced data on our servers.	Dia 同步已在此设备上关闭。你选择将同步数据保留在我们的服务器上。
+If your work or school manages your account, ask your organization admin for assistance.	如果你的工作单位或学校管理你的账号，请向组织管理员寻求帮助。
+Connect Slack, Gmail and more so Dia can use them to create reports, docs and presentations.	连接 Slack、Gmail 等应用，让 Dia 可以用它们创建报告、文档和演示文稿。
+Connect Slack to unlock your Morning Brief.	连接 Slack 以解锁你的晨间简报。
+Your Atlassian account is connected	你的 Atlassian 账号已连接
+Your Atlassian account is auto-connected	你的 Atlassian 账号已自动连接
+Atlassian account preferences	Atlassian 账号偏好设置
+When you connect a tool, Dia can access and process data from it — like messages, documents, and calendar events. This is governed by Dia’s %@ and %@.	连接工具后，Dia 可以访问并处理其中的数据——例如消息、文档和日历事件。此行为受 Dia 的 %@ 和 %@ 约束。
+Terms of Service	服务条款
+Review this content. Create a thoughtful comment or reply to this content.	查看此内容。为此内容撰写一条用心的评论或回复。
+Review this content. Create a thoughtful comment or reply to this conversation.	查看此内容。为此对话撰写一条用心的评论或回复。
+Please provide a clear, concise summary of the attached content.	请为所附内容提供清晰、简洁的摘要。
+Please provide a clear, concise summary of the attached content	请为所附内容提供清晰、简洁的摘要
+Mention Tabs	提及标签页
+Type @ to mention a tab	输入 @ 提及标签页
+Hide chat	隐藏聊天
+Helpful	有帮助
+Copied	已复制
+Copy query	复制查询
+Formatting or UI issue	格式或界面问题
+JavaScript	脚本
+You and Google	我与谷歌
+Open Link in Split View	在分屏视图中打开链接
+Open link in split view	在分屏视图中打开链接
+Open in Split View	在分屏视图中打开
+Add to Dia	添加到 Dia
+Add to Chrome	添加到 Chrome

@@ -1,0 +1,17 @@
+# 本地备份与生成物，永不入库
+backups/
+*.bak
+*.bak-*/
+*.failed-*/
+*.new-*/
+Dia-ZH/
+dia_zh_miss.log
+last-backup.txt
+acl.txt
+# 二进制与官方文件，永不入库
+*.dll
+*.exe
+*.pak
+*.xbf
+*.msix
+*.appx

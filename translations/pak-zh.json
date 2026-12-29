@@ -1,0 +1,3916 @@
+{
+ "sourceVersion": "1.12.1.3",
+ "count": 782,
+ "resources": [
+  {
+   "id": 377,
+   "en": "Discover great apps, games, extensions and themes for $AppName$.",
+   "zh": "发现适用于 $AppName$ 的优质应用、游戏、扩展程序和主题。"
+  },
+  {
+   "id": 390,
+   "en": "Make $AppName$ faster",
+   "zh": "让 $AppName$ 更快"
+  },
+  {
+   "id": 398,
+   "en": "default",
+   "zh": "默认"
+  },
+  {
+   "id": 438,
+   "en": "Customize and control $AppName$",
+   "zh": "自定义和控制 $AppName$"
+  },
+  {
+   "id": 508,
+   "en": "Customize $AppName$",
+   "zh": "自定义 $AppName$"
+  },
+  {
+   "id": 597,
+   "en": "this module",
+   "zh": "此模块"
+  },
+  {
+   "id": 600,
+   "en": "Super Duper Module",
+   "zh": "超级无敌模块"
+  },
+  {
+   "id": 800,
+   "en": "Relaunch $AppName$?",
+   "zh": "重新启动 $AppName$？"
+  },
+  {
+   "id": 801,
+   "en": "About $AppName$",
+   "zh": "关于 $AppName$"
+  },
+  {
+   "id": 802,
+   "en": "Get help with $AppName$",
+   "zh": "获取有关 $AppName$ 的帮助"
+  },
+  {
+   "id": 803,
+   "en": "Updating $AppName$",
+   "zh": "正在更新 $AppName$"
+  },
+  {
+   "id": 804,
+   "en": "Updating $AppName$ ($1)",
+   "zh": "正在更新 $AppName$（$1）"
+  },
+  {
+   "id": 805,
+   "en": "Nearly up to date! Relaunch $AppName$ to finish updating.",
+   "zh": "即将更新完成！重新启动 $AppName$ 以完成更新。"
+  },
+  {
+   "id": 806,
+   "en": "$AppName$ is up to date",
+   "zh": "$AppName$ 已是最新版本"
+  },
+  {
+   "id": 809,
+   "en": "To check if your passwords are safe from data breaches and other security issues, <a target='_blank' href='$1'>sign in to Chromium</a>.",
+   "zh": "要检查您的密码是否因数据泄露和其他安全问题而不安全，请<a target='_blank' href='$1'>登录 Chromium</a>。"
+  },
+  {
+   "id": 810,
+   "en": "Later, $AppName$ can ask if you want to use saved info to autofill forms for you",
+   "zh": "之后，$AppName$ 可以询问您是否要使用已保存的信息为您自动填充表单"
+  },
+  {
+   "id": 811,
+   "en": "$AppName$ is your default browser",
+   "zh": "$AppName$ 是您的默认浏览器"
+  },
+  {
+   "id": 812,
+   "en": "Make $AppName$ the default browser",
+   "zh": "将 $AppName$ 设为默认浏览器"
+  },
+  {
+   "id": 813,
+   "en": "Make $AppName$ the default browser and pin to the taskbar",
+   "zh": "将 $AppName$ 设为默认浏览器并固定到任务栏"
+  },
+  {
+   "id": 814,
+   "en": "You can use $AppName$ anytime you click links in messages, documents, and other apps. It will also be pinned to your taskbar.",
+   "zh": "点击消息、文档和其他应用中的链接时，您可以随时使用 $AppName$。它还会固定到您的任务栏。"
+  },
+  {
+   "id": 815,
+   "en": "$AppName$ cannot determine or set the default browser",
+   "zh": "$AppName$ 无法确定或设置默认浏览器"
+  },
+  {
+   "id": 816,
+   "en": "This is a secondary installation of $AppName$, and cannot be made your default browser.",
+   "zh": "这是 $AppName$ 的次要安装，无法设为您的默认浏览器。"
+  },
+  {
+   "id": 817,
+   "en": "$AppName$ preloads pages you're likely to visit, so that they load more quickly when you visit them",
+   "zh": "$AppName$ 会预加载您可能会访问的网页，以便您访问时加载得更快"
+  },
+  {
+   "id": 818,
+   "en": "$AppName$ preloads even more pages that you're likely to visit, so that they load more quickly when you visit them",
+   "zh": "$AppName$ 会预加载更多您可能会访问的网页，以便您访问时加载得更快"
+  },
+  {
+   "id": 819,
+   "en": "When a site asks to privately preload links on their page, $AppName$ uses Google servers. This hides your identity from the preloaded site, but Google learns what sites get preloaded.",
+   "zh": "当网站要求私密预加载其页面上的链接时，$AppName$ 会使用 Google 服务器。这会向预加载的网站隐藏您的身份，但 Google 会了解哪些网站被预加载。"
+  },
+  {
+   "id": 820,
+   "en": "If you allow cookies, $AppName$ may use them when preloading",
+   "zh": "如果您允许 Cookie，$AppName$ 在预加载时可能会使用它们"
+  },
+  {
+   "id": 821,
+   "en": "To fix spelling errors, $AppName$ sends the text you type in text fields to Google",
+   "zh": "为了更正拼写错误，$AppName$ 会将您在文本字段中输入的文本发送给 Google"
+  },
+  {
+   "id": 822,
+   "en": "To apply your changes, relaunch $AppName$",
+   "zh": "要应用您的更改，请重新启动 $AppName$"
+  },
+  {
+   "id": 823,
+   "en": "Allow $AppName$ sign-in",
+   "zh": "允许登录 $AppName$"
+  },
+  {
+   "id": 824,
+   "en": "By turning this off, you can sign in to Google sites like Gmail without signing in to $AppName$",
+   "zh": "关闭此项后，您可以登录 Gmail 等 Google 网站，而无需登录 $AppName$"
+  },
+  {
+   "id": 825,
+   "en": "Shows prompts to sign in to $AppName$",
+   "zh": "显示登录 $AppName$ 的提示"
+  },
+  {
+   "id": 826,
+   "en": "Open PDFs in $AppName$",
+   "zh": "在 $AppName$ 中打开 PDF"
+  },
+  {
+   "id": 827,
+   "en": "To use your camera, give $AppName$ access in <a href=\"#\" id=\"openSystemSettingsLink\" >system settings</a>",
+   "zh": "要使用您的摄像头，请在<a href=\"#\" id=\"openSystemSettingsLink\" >系统设置</a>中授予 $AppName$ 访问权限"
+  },
+  {
+   "id": 828,
+   "en": "To use your microphone, give $AppName$ access in <a href=\"#\" id=\"openSystemSettingsLink\" >system settings</a>",
+   "zh": "要使用您的麦克风，请在<a href=\"#\" id=\"openSystemSettingsLink\" >系统设置</a>中授予 $AppName$ 访问权限"
+  },
+  {
+   "id": 829,
+   "en": "To use your location, give $AppName$ access in <a href=\"#\" id=\"openSystemSettingsLink\" >system settings</a>",
+   "zh": "要使用您的位置信息，请在<a href=\"#\" id=\"openSystemSettingsLink\" >系统设置</a>中授予 $AppName$ 访问权限"
+  },
+  {
+   "id": 830,
+   "en": "To use your camera on these sites, give $AppName$ access in <a href=\"#\" id=\"openSystemSettingsLink\" >system settings</a>",
+   "zh": "要在这些网站上使用您的摄像头，请在<a href=\"#\" id=\"openSystemSettingsLink\" >系统设置</a>中授予 $AppName$ 访问权限"
+  },
+  {
+   "id": 831,
+   "en": "To use your location on these sites, give $AppName$ access in <a href=\"#\" id=\"openSystemSettingsLink\" >system settings</a>",
+   "zh": "要在这些网站上使用您的位置信息，请在<a href=\"#\" id=\"openSystemSettingsLink\" >系统设置</a>中授予 $AppName$ 访问权限"
+  },
+  {
+   "id": 832,
+   "en": "To use your microphone on these sites, give $AppName$ access in <a href=\"#\" id=\"openSystemSettingsLink\" >system settings</a>",
+   "zh": "要在这些网站上使用您的麦克风，请在<a href=\"#\" id=\"openSystemSettingsLink\" >系统设置</a>中授予 $AppName$ 访问权限"
+  },
+  {
+   "id": 833,
+   "en": "Sites will probably work as expected. You'll be signed out of most sites when you close all $AppName$ windows, except your Google Account if you're signed in to $AppName$.",
+   "zh": "网站很可能会按预期运行。当您关闭所有 $AppName$ 窗口时，您将退出大多数网站，但如果您已登录 $AppName$，则不会退出您的 Google 帐号。"
+  },
+  {
+   "id": 834,
+   "en": "Always delete site data from your device when you close $AppName$",
+   "zh": "关闭 $AppName$ 时始终从您的设备中删除网站数据"
+  },
+  {
+   "id": 835,
+   "en": "Review key privacy and security controls in $AppName$",
+   "zh": "查看 $AppName$ 中的主要隐私和安全控制措施"
+  },
+  {
+   "id": 836,
+   "en": "Checks URLs with a list of unsafe sites stored in $AppName$",
+   "zh": "使用存储在 $AppName$ 中的不安全网站列表检查网址"
+  },
+  {
+   "id": 837,
+   "en": "If a site tries to steal your password, or when you download a harmful file, $AppName$ may also send URLs, including bits of page content, to Safe Browsing",
+   "zh": "如果网站试图窃取您的密码，或者您下载了有害文件，$AppName$ 还可能会将网址（包括部分页面内容）发送到“安全浏览”"
+  },
+  {
+   "id": 838,
+   "en": "Choose whether to include $AppName$ history for more personalized experiences in Google services",
+   "zh": "选择是否将 $AppName$ 历史记录纳入 Google 服务，以获得更个性化的体验"
+  },
+  {
+   "id": 839,
+   "en": "If you also save your bookmarks in your Google Account, you can track product prices in $AppName$ and get notified when the price drops",
+   "zh": "如果您还将书签保存在 Google 帐号中，就可以在 $AppName$ 中跟踪产品价格，并在价格下降时收到通知"
+  },
+  {
+   "id": 840,
+   "en": "If you also share $AppName$ usage reports, those reports include the URLs you visit",
+   "zh": "如果您还分享 $AppName$ 使用情况报告，这些报告将包含您访问的网址"
+  },
+  {
+   "id": 841,
+   "en": "To protect your data, let $AppName$ remove permissions from sites you haven't visited recently. Doesn't stop notifications.",
+   "zh": "为保护您的数据，请让 $AppName$ 移除您最近未访问过的网站的权限。这不会阻止通知。"
+  },
+  {
+   "id": 842,
+   "en": "To protect your data, let $AppName$ remove permissions from sites you haven't visited recently.",
+   "zh": "为保护您的数据，请让 $AppName$ 移除您最近未访问过的网站的权限。"
+  },
+  {
+   "id": 843,
+   "en": "Keeps you safe on $AppName$ and may be used to improve your security in other Google apps when you are signed in",
+   "zh": "让您在 $AppName$ 上保持安全；当您登录时，还可能用于提升您在其他 Google 应用中的安全性"
+  },
+  {
+   "id": 844,
+   "en": "Checks URLs with a list of unsafe sites stored in $AppName$. If a site tries to steal your password, or when you download a harmful file, $AppName$ may also send URLs, including bits of page content, to Safe Browsing.",
+   "zh": "使用存储在 $AppName$ 中的不安全网站列表检查网址。如果网站试图窃取您的密码，或者您下载了有害文件，$AppName$ 还可能会将网址（包括部分页面内容）发送到“安全浏览”。"
+  },
+  {
+   "id": 845,
+   "en": "Warns you about dangerous sites, even ones Google didn't know about before, by analyzing more data from sites than standard protection. You can choose to skip $AppName$ warnings.",
+   "zh": "通过分析比标准保护更多的网站数据，警告您危险网站，即使是 Google 此前未知的网站。您可以选择跳过 $AppName$ 警告。"
+  },
+  {
+   "id": 846,
+   "en": "Learn more about <a href=\"#\" id=\"enhancedProtectionLearnMoreLink\" on-click=\"onEnhancedProtectionLearnMoreClick_\">how Chromium keeps your data private</a>",
+   "zh": "详细了解<a href=\"#\" id=\"enhancedProtectionLearnMoreLink\" on-click=\"onEnhancedProtectionLearnMoreClick_\">Chromium 如何保护您的数据隐私</a>"
+  },
+  {
+   "id": 847,
+   "en": "Make it harder for people with access to your internet traffic to see which sites you visit. $AppName$ uses a secure connection to look up a site's IP address in the DNS (Domain Name System).",
+   "zh": "让能够访问您互联网流量的人更难看到您访问的网站。$AppName$ 使用安全连接在 DNS（域名系统）中查找网站的 IP 地址。"
+  },
+  {
+   "id": 848,
+   "en": "This will delete 1 item from this device. To retrieve your data later, sign in to $AppName$ as $1.",
+   "zh": "这将从此设备删除 1 项数据。要稍后取回您的数据，请以 $1 的身份登录 $AppName$。"
+  },
+  {
+   "id": 849,
+   "en": "This will delete $1 items from this device. To retrieve your data later, sign in to Chromium as $2.",
+   "zh": "这将从此设备删除 $1 项数据。要稍后取回您的数据，请以 $2 的身份登录 Chromium。"
+  },
+  {
+   "id": 850,
+   "en": "This will delete your browsing data from this device. To retrieve your data later, sign in to $AppName$ as $1.",
+   "zh": "这将从此设备删除您的浏览数据。要稍后取回您的数据，请以 $1 的身份登录 $AppName$。"
+  },
+  {
+   "id": 851,
+   "en": "Customize your $AppName$ profile",
+   "zh": "自定义您的 $AppName$ 个人资料"
+  },
+  {
+   "id": 852,
+   "en": "Name your $AppName$ profile",
+   "zh": "为您的 $AppName$ 个人资料命名"
+  },
+  {
+   "id": 853,
+   "en": "Sync and personalize $AppName$ across your devices",
+   "zh": "在您的所有设备上同步并个性化 $AppName$"
+  },
+  {
+   "id": 854,
+   "en": "To get your passwords and more on all your devices, sign in to $AppName$",
+   "zh": "要在所有设备上获取密码等内容，请登录 $AppName$"
+  },
+  {
+   "id": 855,
+   "en": "To get your passwords, bookmarks, and more on all your devices, sign in to $AppName$",
+   "zh": "要在所有设备上获取密码、书签等内容，请登录 $AppName$"
+  },
+  {
+   "id": 856,
+   "en": "Your $AppName$",
+   "zh": "您的 $AppName$"
+  },
+  {
+   "id": 858,
+   "en": "Sign in to $AppName$ when you sign in to other Google services",
+   "zh": "登录其他 Google 服务时登录 $AppName$"
+  },
+  {
+   "id": 859,
+   "en": "When signing into Google services like Gmail or Youtube with $1, you can automatically sign in to Chromium with the same account",
+   "zh": "使用 $1 登录 Gmail 或 Youtube 等 Google 服务时，您可以使用同一帐号自动登录 Chromium"
+  },
+  {
+   "id": 860,
+   "en": "Make $AppName$ your own",
+   "zh": "打造属于您的 $AppName$"
+  },
+  {
+   "id": 861,
+   "en": "For added security, $AppName$ will encrypt your data.",
+   "zh": "为了加强安全性，$AppName$ 会加密您的数据。"
+  },
+  {
+   "id": 863,
+   "en": "When you type in the address bar or search box, $AppName$ sends what you type to your default search engine to get better suggestions. This is off in Incognito.",
+   "zh": "当您在地址栏或搜索框中输入内容时，$AppName$ 会将您输入的内容发送给您的默认搜索引擎，以获取更准确的建议。此功能在无痕模式下处于关闭状态。"
+  },
+  {
+   "id": 864,
+   "en": "When you type in the address bar or search box, $AppName$ sends what you type to your organization's search, AI, and agent tools to get suggestions.",
+   "zh": "当您在地址栏或搜索框中输入内容时，$AppName$ 会将您输入的内容发送给您所在组织的搜索、AI 和智能体工具，以获取建议。"
+  },
+  {
+   "id": 865,
+   "en": "To get personalization, include $AppName$ in Web & App Activity",
+   "zh": "要获得个性化体验，请将 $AppName$ 纳入“网络与应用活动记录”"
+  },
+  {
+   "id": 866,
+   "en": "To get personalization and other features, include $AppName$ in Web & App Activity and linked Google services",
+   "zh": "要获得个性化体验和其他功能，请将 $AppName$ 纳入“网络与应用活动记录”和关联的 Google 服务"
+  },
+  {
+   "id": 867,
+   "en": "Link $AppName$ and other Google services for personalization and other purposes",
+   "zh": "将 $AppName$ 与其他 Google 服务关联，以实现个性化等目的"
+  },
+  {
+   "id": 869,
+   "en": "To use and save $AppName$ data in your Google Account, verify it's you",
+   "zh": "要在您的 Google 帐号中使用和保存 $AppName$ 数据，请验证您的身份"
+  },
+  {
+   "id": 870,
+   "en": "To use and save $AppName$ data in your Google Account, update $AppName$",
+   "zh": "要在您的 Google 帐号中使用和保存 $AppName$ 数据，请更新 $AppName$"
+  },
+  {
+   "id": 871,
+   "en": "Verify it's you to use and save $AppName$ data in your account, $1",
+   "zh": "验证您的身份，以在您的帐号 $1 中使用和保存 $AppName$ 数据"
+  },
+  {
+   "id": 872,
+   "en": "Enter your passphrase to use and save $AppName$ data in your account, $1",
+   "zh": "输入您的密码短语，以在您的帐号 $1 中使用和保存 $AppName$ 数据"
+  },
+  {
+   "id": 873,
+   "en": "Sign out of $AppName$",
+   "zh": "退出 $AppName$"
+  },
+  {
+   "id": 874,
+   "en": "$AppName$ data in your account",
+   "zh": "您帐号中的 $AppName$ 数据"
+  },
+  {
+   "id": 875,
+   "en": "Use your <a href=\"$1\" target=\"_blank\">own passphrase</a> to encrypt all the Chromium data in your Google Account. Payment methods and addresses from Google Pay won’t be encrypted. Browsing history from Chromium won’t sync.",
+   "zh": "使用您的<a href=\"$1\" target=\"_blank\">专属密码短语</a>加密您 Google 帐号中的所有 Chromium 数据。来自 Google Pay 的付款方式和地址不会被加密。Chromium 的浏览历史记录不会同步。"
+  },
+  {
+   "id": 876,
+   "en": "Only someone with your passphrase can read your encrypted data. The passphrase is not sent to or stored by Google. If you forget your passphrase or want to change this setting, you’ll need to <a href=\"$1\" target=\"_blank\">delete the Chromium data in your account</a>.",
+   "zh": "只有知道您的密码短语的人才能读取您的加密数据。密码短语不会发送给 Google，也不会由 Google 存储。如果您忘记了密码短语或想更改此设置，则需要<a href=\"$1\" target=\"_blank\">删除您帐号中的 Chromium 数据</a>。"
+  },
+  {
+   "id": 877,
+   "en": "If you forgot your passphrase or want to change this setting, <a href=\"$1\" target=\"_blank\">delete the Chromium data in your account</a>",
+   "zh": "如果您忘记了密码短语或想更改此设置，请<a href=\"$1\" target=\"_blank\">删除您帐号中的 Chromium 数据</a>"
+  },
+  {
+   "id": 878,
+   "en": "$AppName$ frees up memory from inactive tabs. This gives active tabs and other apps more computer resources and keeps $AppName$ fast. Your inactive tabs automatically become active again when you go back to them.",
+   "zh": "$AppName$ 会释放非活动标签页占用的内存。这会为活动标签页和其他应用提供更多计算机资源，并让 $AppName$ 保持快速运行。当您返回非活动标签页时，它们会自动重新变为活动状态。"
+  },
+  {
+   "id": 879,
+   "en": "$AppName$ conserves battery power by limiting background activity and visual effects, such as smooth scrolling and video frame rates.",
+   "zh": "$AppName$ 通过限制后台活动和视觉效果（例如平滑滚动和视频帧率）来节省电池电量。"
+  },
+  {
+   "id": 880,
+   "en": "$AppName$ preloads pages which makes browsing and searching faster.",
+   "zh": "$AppName$ 会预加载网页，使浏览和搜索更快。"
+  },
+  {
+   "id": 881,
+   "en": "This language is used to display menus, settings, alerts, and other text in $AppName$",
+   "zh": "此语言用于显示 $AppName$ 中的菜单、设置、提醒和其他文本"
+  },
+  {
+   "id": 882,
+   "en": "Display $AppName$ in this language",
+   "zh": "以此语言显示 $AppName$"
+  },
+  {
+   "id": 883,
+   "en": "Continue running background apps when $AppName$ is closed",
+   "zh": "关闭 $AppName$ 后继续运行后台应用"
+  },
+  {
+   "id": 884,
+   "en": "Isolate $AppName$ from other apps",
+   "zh": "将 $AppName$ 与其他应用隔离"
+  },
+  {
+   "id": 885,
+   "en": "Protects $AppName$'s memory from other applications on your computer.",
+   "zh": "保护 $AppName$ 的内存免受计算机上其他应用的影响。"
+  },
+  {
+   "id": 886,
+   "en": "Help make $AppName$ better by reporting the <a is=\"action-link\" target=\"_blank\">current settings</a>",
+   "zh": "通过报告<a is=\"action-link\" target=\"_blank\">当前设置</a>，帮助改进 $AppName$"
+  },
+  {
+   "id": 887,
+   "en": "$AppName$ regularly checks to make sure your browser has the safest settings. We'll let you know if anything needs your review.",
+   "zh": "$AppName$ 会定期检查，确保浏览器使用最安全的设置。如需你确认，我们会通知你。                  "
+  },
+  {
+   "id": 888,
+   "en": "$AppName$ found some safety recommendations for your review",
+   "zh": "$AppName$ 发现了一些安全建议，供您查看"
+  },
+  {
+   "id": 889,
+   "en": "$AppName$ will let you know if anything needs your review",
+   "zh": "如果有任何内容需要您查看，$AppName$ 会通知您"
+  },
+  {
+   "id": 890,
+   "en": "$AppName$ update",
+   "zh": "$AppName$ 更新"
+  },
+  {
+   "id": 892,
+   "en": "$AppName$ can check your passwords when you save them",
+   "zh": "$AppName$ 可在您保存密码时检查密码"
+  },
+  {
+   "id": 893,
+   "en": "Learn how $AppName$ keeps you safe",
+   "zh": "了解 $AppName$ 如何保护您的安全"
+  },
+  {
+   "id": 894,
+   "en": "$AppName$'s safety tools",
+   "zh": "$AppName$ 的安全工具"
+  },
+  {
+   "id": 895,
+   "en": "With <a href=\"$1\" target=\"_blank\">tools from Chromium</a>, you can browse safely and stay in control",
+   "zh": "借助<a href=\"$1\" target=\"_blank\">Chromium 提供的工具</a>，您可以安全浏览并保持掌控"
+  },
+  {
+   "id": 896,
+   "en": "$AppName$ Incognito",
+   "zh": "$AppName$ 无痕模式"
+  },
+  {
+   "id": 897,
+   "en": "<a href=\"$1\" target=\"_blank\">Chromium warns you</a> about unsafe sites and downloads",
+   "zh": "<a href=\"$1\" target=\"_blank\">Chromium 会向您发出警告</a>，提醒您不安全的网站和下载内容"
+  },
+  {
+   "id": 898,
+   "en": "$AppName$ is out of date",
+   "zh": "$AppName$ 已过期"
+  },
+  {
+   "id": 900,
+   "en": "Go to About $AppName$ page",
+   "zh": "前往“关于 $AppName$”页面"
+  },
+  {
+   "id": 901,
+   "en": "Relaunch $AppName$",
+   "zh": "重新启动 $AppName$"
+  },
+  {
+   "id": 902,
+   "en": "You haven't visited recently. $AppName$ removed $1.",
+   "zh": "您最近未访问该网站。$AppName$ 已移除 $1。"
+  },
+  {
+   "id": 903,
+   "en": "You haven't visited recently. $AppName$ removed $1, $2.",
+   "zh": "您最近未访问该网站。$AppName$ 已移除 $1、$2。"
+  },
+  {
+   "id": 904,
+   "en": "You haven't visited recently. $AppName$ removed $1, $2, $3.",
+   "zh": "您最近未访问该网站。$AppName$ 已移除 $1、$2、$3。"
+  },
+  {
+   "id": 905,
+   "en": "You haven't visited recently. $AppName$ removed $1, $2, and $3 more.",
+   "zh": "您最近未访问该网站。$AppName$ 已移除 $1、$2 以及另外 $3 项。"
+  },
+  {
+   "id": 906,
+   "en": "Dangerous site. $AppName$ removed notifications.",
+   "zh": "危险网站。$AppName$ 已移除通知。"
+  },
+  {
+   "id": 907,
+   "en": "$AppName$ upgrades insecure connections to HTTPS automatically when possible",
+   "zh": "$AppName$ 会在可能时自动将不安全连接升级为 HTTPS"
+  },
+  {
+   "id": 908,
+   "en": "$AppName$ will try to upgrade navigations to HTTPS",
+   "zh": "$AppName$ 会尝试将导航升级为 HTTPS"
+  },
+  {
+   "id": 909,
+   "en": "$AppName$ will warn you before loading any site using an insecure connection",
+   "zh": "$AppName$ 会在使用不安全连接加载任何网站之前向您发出警告"
+  },
+  {
+   "id": 910,
+   "en": "When browsing in Incognito mode, $AppName$ will warn you before loading a site using an insecure connection",
+   "zh": "在无痕模式下浏览时，$AppName$ 会在使用不安全连接加载网站之前向您发出警告"
+  },
+  {
+   "id": 911,
+   "en": "When HTTPS isn't available, $AppName$ will use an insecure connection without warning you",
+   "zh": "当 HTTPS 不可用时，$AppName$ 会在不发出警告的情况下使用不安全连接"
+  },
+  {
+   "id": 912,
+   "en": "Skills in $AppName$",
+   "zh": "$AppName$ 中的 Skills"
+  },
+  {
+   "id": 913,
+   "en": "Enable Skills in $AppName$",
+   "zh": "在 $AppName$ 中启用 Skills"
+  },
+  {
+   "id": 914,
+   "en": "Use them alongside other Gemini features in $AppName$",
+   "zh": "将它们与 $AppName$ 中的其他 Gemini 功能一起使用"
+  },
+  {
+   "id": 923,
+   "en": "$AppName$ is a web browser that runs webpages and applications with lightning speed. It's fast, stable, and easy to use. Browse the web more safely with malware and phishing protection built into $AppName$.",
+   "zh": "$AppName$ 是一款以闪电般速度运行网页和应用的网络浏览器。它快速、稳定且易于使用。借助 $AppName$ 内置的恶意软件和网络钓鱼防护，更安全地浏览网络。"
+  },
+  {
+   "id": 924,
+   "en": "Welcome to $AppName$; new browser window opened",
+   "zh": "欢迎使用 $AppName$；新的浏览器窗口已打开"
+  },
+  {
+   "id": 936,
+   "en": "Task Manager - $AppName$",
+   "zh": "任务管理器 - $AppName$"
+  },
+  {
+   "id": 938,
+   "en": "Search for any process from the list.",
+   "zh": "搜索列表中的任意进程。"
+  },
+  {
+   "id": 939,
+   "en": "Clear search",
+   "zh": "清除搜索"
+  },
+  {
+   "id": 940,
+   "en": "Ends the highlighted task.",
+   "zh": "结束突出显示的任务。"
+  },
+  {
+   "id": 941,
+   "en": "Task(s) ended.",
+   "zh": "任务已结束。"
+  },
+  {
+   "id": 942,
+   "en": "Failed to end task(s).",
+   "zh": "无法结束任务。"
+  },
+  {
+   "id": 943,
+   "en": "Tabs & extensions",
+   "zh": "标签页和扩展程序"
+  },
+  {
+   "id": 945,
+   "en": "Browser",
+   "zh": "浏览器"
+  },
+  {
+   "id": 946,
+   "en": "All tasks",
+   "zh": "所有任务"
+  },
+  {
+   "id": 948,
+   "en": "Cannot start $AppName$ because something went wrong when opening your profile. Try to restart $AppName$.",
+   "zh": "由于打开您的个人资料时出现问题，无法启动 $AppName$。请尝试重新启动 $AppName$。"
+  },
+  {
+   "id": 949,
+   "en": "This action will:\n        <br><br>\n          • Reset some $AppName$ settings and $AppName$ shortcuts\n          <br>\n          • Disable extensions\n          <br>\n          • Delete cookies and other temporary site data\n          <br><br>\n          Bookmarks, history, and saved passwords won't be affected.",
+   "zh": "此操作将：\\\n        <br><br>\\\n          • 重置部分 $AppName$ 设置和 $AppName$ 快捷方式\\\n          <br>\\\n          • 停用扩展程序\\\n          <br>\\\n          • 删除 Cookie 和其他临时网站数据\\\n          <br><br>\\\n          书签、历史记录和已保存的密码不会受影响。"
+  },
+  {
+   "id": 955,
+   "en": "Copyright {0,date,y} The Browser Company. All rights reserved.",
+   "zh": "版权所有 {0,date,y} The Browser Company。保留所有权利。"
+  },
+  {
+   "id": 961,
+   "en": "$AppName$ may not function correctly because it is no longer supported on Windows XP or Windows Vista",
+   "zh": "由于 $AppName$ 不再支持 Windows XP 或 Windows Vista，它可能无法正常运行"
+  },
+  {
+   "id": 962,
+   "en": "To get future $AppName$ updates, you'll need Windows 10 or later. This computer is using Windows 7.",
+   "zh": "要获取 $AppName$ 的未来更新，您需要 Windows 10 或更高版本。此计算机正在使用 Windows 7。"
+  },
+  {
+   "id": 963,
+   "en": "To get future $AppName$ updates, you'll need Windows 10 or later. This computer is using Windows 8.",
+   "zh": "要获取 $AppName$ 的未来更新，您需要 Windows 10 或更高版本。此计算机正在使用 Windows 8。"
+  },
+  {
+   "id": 964,
+   "en": "To get future $AppName$ updates, you'll need Windows 10 or later. This computer is using Windows 8.1.",
+   "zh": "要获取 $AppName$ 的未来更新，您需要 Windows 10 或更高版本。此计算机正在使用 Windows 8.1。"
+  },
+  {
+   "id": 967,
+   "en": "$AppName$ is unresponsive. Relaunch now?",
+   "zh": "$AppName$ 无响应。立即重新启动吗？"
+  },
+  {
+   "id": 968,
+   "en": "Make sure you are signed in to $AppName$ on your $1 and then try sending again.",
+   "zh": "请确保您已在 $1 上登录 $AppName$，然后重试发送。"
+  },
+  {
+   "id": 969,
+   "en": "Please close all $AppName$ windows and try again.",
+   "zh": "请关闭所有 $AppName$ 窗口，然后重试。"
+  },
+  {
+   "id": 973,
+   "en": "$AppName$ is no longer your default browser. Make $AppName$ the default browser?",
+   "zh": "$AppName$ 不再是您的默认浏览器。要将 $AppName$ 设为默认浏览器吗？"
+  },
+  {
+   "id": 974,
+   "en": "Set $AppName$ as your default browser",
+   "zh": "将 $AppName$ 设为默认浏览器"
+  },
+  {
+   "id": 975,
+   "en": "Use $AppName$ recommended browser settings",
+   "zh": "使用 $AppName$ 推荐的浏览器设置"
+  },
+  {
+   "id": 977,
+   "en": "Get easy access to the features you know, love, and trust by setting $AppName$ as your default browser.",
+   "zh": "将 $AppName$ 设为默认浏览器，轻松使用您熟悉、喜爱和信赖的功能。"
+  },
+  {
+   "id": 978,
+   "en": "Click <strong>Yes</strong> in the Windows notification to pin $AppName$ to your taskbar for quick access.",
+   "zh": "点击 Windows 通知中的<strong>是</strong>，将 $AppName$ 固定到任务栏以便快速访问。"
+  },
+  {
+   "id": 980,
+   "en": "Let $AppName$ run in the background",
+   "zh": "让 $AppName$ 在后台运行"
+  },
+  {
+   "id": 981,
+   "en": "Disable $AppName$ running in background for apps",
+   "zh": "停用 $AppName$ 为应用在后台运行"
+  },
+  {
+   "id": 982,
+   "en": "$AppName$ cannot read and write to its data directory:\n\n$1",
+   "zh": "$AppName$ 无法读写其数据目录：\\\n\\\n$1"
+  },
+  {
+   "id": 984,
+   "en": "Your profile can not be used because it is from a newer version of $AppName$.\n\nSome features may be unavailable. Please specify a different profile directory or use a newer version of $AppName$.",
+   "zh": "您的个人资料无法使用，因为它来自更新版本的 $AppName$。\\\n\\\n某些功能可能不可用。请指定其他个人资料目录，或使用更新版本的 $AppName$。"
+  },
+  {
+   "id": 985,
+   "en": "Your preferences can not be read.\n\nSome features may be unavailable and changes to preferences won't be saved.",
+   "zh": "无法读取您的偏好设置。\\\n\\\n某些功能可能不可用，对偏好设置的更改将不会保存。"
+  },
+  {
+   "id": 986,
+   "en": "Your preferences file is corrupt or invalid.\n\n$AppName$ is unable to recover your settings.",
+   "zh": "您的偏好设置文件已损坏或无效。\\\n\\\n$AppName$ 无法恢复您的设置。"
+  },
+  {
+   "id": 993,
+   "en": "$AppName$ is trying to show passwords. Type your Windows password to allow this.",
+   "zh": "$AppName$ 正试图显示密码。输入您的 Windows 密码以允许此操作。"
+  },
+  {
+   "id": 994,
+   "en": "$AppName$ is trying to copy passwords. Type your Windows password to allow this.",
+   "zh": "$AppName$ 正试图复制密码。输入您的 Windows 密码以允许此操作。"
+  },
+  {
+   "id": 995,
+   "en": "$AppName$ is trying to edit passwords. Type your Windows password to allow this.",
+   "zh": "$AppName$ 正试图编辑密码。输入您的 Windows 密码以允许此操作。"
+  },
+  {
+   "id": 996,
+   "en": "$AppName$ wants to export your passwords. Type your Windows password to allow this.",
+   "zh": "$AppName$ 想要导出您的密码。输入您的 Windows 密码以允许此操作。"
+  },
+  {
+   "id": 997,
+   "en": "$AppName$ wants to delete your Password Manager data. Type your Windows password to allow this.",
+   "zh": "$AppName$ 想要删除您的密码管理器数据。输入您的 Windows 密码以允许此操作。"
+  },
+  {
+   "id": 998,
+   "en": "$AppName$ is trying to replace existing passwords. Type your Windows password to allow this.",
+   "zh": "$AppName$ 正试图替换现有密码。输入您的 Windows 密码以允许此操作。"
+  },
+  {
+   "id": 999,
+   "en": "This computer already has a more recent version of $AppName$. If the software is not working, please uninstall $AppName$ and try again.",
+   "zh": "此计算机上已安装更新版本的 $AppName$。如果软件无法正常运行，请卸载 $AppName$ 并重试。"
+  },
+  {
+   "id": 1000,
+   "en": "Installation failed due to unspecified error. If $AppName$ is currently running, please close it and try again.",
+   "zh": "安装失败，原因不明。如果 $AppName$ 正在运行，请将其关闭并重试。"
+  },
+  {
+   "id": 1001,
+   "en": "Can not install the same $AppName$ version that is currently running. Please close $AppName$ and try again.",
+   "zh": "无法安装当前正在运行的同一 $AppName$ 版本。请关闭 $AppName$ 并重试。"
+  },
+  {
+   "id": 1002,
+   "en": "$AppName$ requires Windows 10 or higher.",
+   "zh": "$AppName$ 需要 Windows 10 或更高版本。"
+  },
+  {
+   "id": 1003,
+   "en": "An operating system error occurred during installation. Please download $AppName$ again.",
+   "zh": "安装过程中出现操作系统错误。请重新下载 $AppName$。"
+  },
+  {
+   "id": 1004,
+   "en": "Another operation on $AppName$ is in progress. Please try again later.",
+   "zh": "$AppName$ 的另一项操作正在进行中。请稍后重试。"
+  },
+  {
+   "id": 1005,
+   "en": "The installer couldn't create a temporary directory. Please check for free disk space and permission to install software.",
+   "zh": "安装程序无法创建临时目录。请检查可用磁盘空间和安装软件的权限。"
+  },
+  {
+   "id": 1006,
+   "en": "The installer failed to uncompress archive. Please download $AppName$ again.",
+   "zh": "安装程序无法解压缩存档。请重新下载 $AppName$。"
+  },
+  {
+   "id": 1007,
+   "en": "The installer archive is corrupted or invalid. Please download $AppName$ again.",
+   "zh": "安装程序存档已损坏或无效。请重新下载 $AppName$。"
+  },
+  {
+   "id": 1008,
+   "en": "You do not have appropriate rights for system-level install. Try running the installer again as Administrator.",
+   "zh": "您没有进行系统级安装的适当权限。请尝试以管理员身份重新运行安装程序。"
+  },
+  {
+   "id": 1009,
+   "en": "$AppName$ is already installed for all users on your computer.",
+   "zh": "$AppName$ 已为计算机上的所有用户安装。"
+  },
+  {
+   "id": 1010,
+   "en": "Provides elevated privileges for $1.",
+   "zh": "为 $1 提供提升的权限。"
+  },
+  {
+   "id": 1011,
+   "en": "Provides system tracing services for $1. If this service is disabled, performance traces created by the browser will not include system-wide events such as context switch and ready thread events.",
+   "zh": "为 $1 提供系统跟踪服务。如果停用此服务，浏览器创建的性能跟踪将不包含上下文切换和就绪线程事件等系统级事件。"
+  },
+  {
+   "id": 1012,
+   "en": "Import Passwords To $AppName$",
+   "zh": "将密码导入 $AppName$"
+  },
+  {
+   "id": 1013,
+   "en": "Export Passwords From $AppName$",
+   "zh": "从 $AppName$ 导出密码"
+  },
+  {
+   "id": 1014,
+   "en": "Access the Internet",
+   "zh": "访问互联网"
+  },
+  {
+   "id": 1017,
+   "en": "Pin $AppName$ to your taskbar to get to it quickly anytime",
+   "zh": "将 $AppName$ 固定到任务栏，以便随时快速打开"
+  },
+  {
+   "id": 1018,
+   "en": "Pin $AppName$",
+   "zh": "固定 $AppName$"
+  },
+  {
+   "id": 1021,
+   "en": "$AppName$ isn't your default browser",
+   "zh": "$AppName$ 不是您的默认浏览器"
+  },
+  {
+   "id": 1022,
+   "en": "Set $AppName$ as your default browser and pin it to your taskbar",
+   "zh": "将 $AppName$ 设为默认浏览器并将其固定到任务栏"
+  },
+  {
+   "id": 1024,
+   "en": "Keep your passwords, bookmarks, and history perfectly synced across devices. Easily access the features you know and love by updating your default browser to $AppName$.",
+   "zh": "让您的密码、书签和历史记录在各设备间完美同步。将默认浏览器更新为 $AppName$，轻松使用您熟悉和喜爱的功能。"
+  },
+  {
+   "id": 1026,
+   "en": "Keep your passwords, bookmarks, and history perfectly synced across devices. Easily access the features you know and love by updating your default browser to $AppName$. $AppName$ will be pinned to your taskbar for quick access.",
+   "zh": "让您的密码、书签和历史记录在各设备间完美同步。将默认浏览器更新为 $AppName$，轻松使用您熟悉和喜爱的功能。$AppName$ 将固定到您的任务栏，以便快速访问。"
+  },
+  {
+   "id": 1028,
+   "en": "Get easy access to the features you know, love, and trust by setting $AppName$ as your default browser. $AppName$ will be pinned to your taskbar for quick access.",
+   "zh": "将 $AppName$ 设为默认浏览器，轻松使用您熟悉、喜爱和信赖的功能。$AppName$ 将固定到您的任务栏，以便快速访问。"
+  },
+  {
+   "id": 1031,
+   "en": "1. Click $1 below\n2. Click $2 in your Windows settings\n3. Click $3 in the Windows notification to pin $AppName$ to your taskbar for quick access",
+   "zh": "1. 点击下方的 $1\\\n2. 点击 Windows 设置中的 $2\\\n3. 点击 Windows 通知中的 $3，将 $AppName$ 固定到任务栏以便快速访问"
+  },
+  {
+   "id": 1032,
+   "en": "Set $AppName$ as your default PDF viewer",
+   "zh": "将 $AppName$ 设为默认 PDF 查看器"
+  },
+  {
+   "id": 1033,
+   "en": "Extensions, apps, and themes from unknown sources can harm your device. $AppName$ recommends only installing them from the $1",
+   "zh": "来自未知来源的扩展程序、应用和主题可能会损害您的设备。$AppName$ 建议仅从 $1 安装它们"
+  },
+  {
+   "id": 1034,
+   "en": "Learn why $AppName$ blocks some downloads",
+   "zh": "了解 $AppName$ 为何会阻止某些下载"
+  },
+  {
+   "id": 1035,
+   "en": "This file may be dangerous$1Chromium can check this download for you if you provide the password. Info about the file gets sent to Google Safe Browsing, but the file content and password stay on your device.",
+   "zh": "此文件可能存在危险$1如果您提供密码，Chromium 可以为您检查此下载。有关文件的信息会发送到 Google 安全浏览，但文件内容和密码会保留在您的设备上。"
+  },
+  {
+   "id": 1036,
+   "en": "Adding to $AppName$…",
+   "zh": "正在添加到 $AppName$…"
+  },
+  {
+   "id": 1037,
+   "en": "$1 may be dangerous, so Chromium has blocked it.",
+   "zh": "$1 可能存在危险，因此 Chromium 已将其阻止。"
+  },
+  {
+   "id": 1038,
+   "en": "This file is dangerous, so $AppName$ has blocked it.",
+   "zh": "此文件存在危险，因此 $AppName$ 已将其阻止。"
+  },
+  {
+   "id": 1039,
+   "en": "$1 is dangerous, so Chromium has blocked it.",
+   "zh": "$1 存在危险，因此 Chromium 已将其阻止。"
+  },
+  {
+   "id": 1041,
+   "en": "$AppName$ blocked this download because the file type isn't commonly downloaded and it may be dangerous",
+   "zh": "$AppName$ 已阻止此下载，因为该文件类型不常被下载，且可能存在危险"
+  },
+  {
+   "id": 1042,
+   "en": "$AppName$ blocked this download because the file is dangerous",
+   "zh": "$AppName$ 已阻止此下载，因为该文件存在危险"
+  },
+  {
+   "id": 1043,
+   "en": "$AppName$ blocked this download because the file can harm your personal and social network accounts",
+   "zh": "$AppName$ 已阻止此下载，因为该文件可能会损害您的个人帐户和社交网络帐户"
+  },
+  {
+   "id": 1044,
+   "en": "$AppName$ blocked this download because the file isn't commonly downloaded and it may be dangerous",
+   "zh": "$AppName$ 已阻止此下载，因为该文件不常被下载，且可能存在危险"
+  },
+  {
+   "id": 1045,
+   "en": "$AppName$ blocked this download because the archive file includes other files that may hide malware",
+   "zh": "$AppName$ 已阻止此下载，因为该存档文件包含其他可能隐藏恶意软件的文件"
+  },
+  {
+   "id": 1046,
+   "en": "$AppName$ blocked this download because the file is deceptive and may make unexpected changes to your device",
+   "zh": "$AppName$ 已阻止此下载，因为该文件具有欺骗性，可能会对您的设备进行意外更改"
+  },
+  {
+   "id": 1047,
+   "en": "$AppName$ blocked this download because the site isn't using a secure connection and the file may have been tampered with",
+   "zh": "$AppName$ 已阻止此下载，因为该网站未使用安全连接，文件可能已被篡改"
+  },
+  {
+   "id": 1048,
+   "en": "$AppName$ blocked this download because you turned Safe Browsing off and the file can't be verified",
+   "zh": "$AppName$ 已阻止此下载，因为您已关闭“安全浏览”，无法验证该文件"
+  },
+  {
+   "id": 1049,
+   "en": "Learn why $AppName$ blocks some files",
+   "zh": "了解 $AppName$ 为何会阻止某些文件"
+  },
+  {
+   "id": 1050,
+   "en": "Learn why $AppName$ blocks some files, opens in new tab",
+   "zh": "了解 $AppName$ 为何会阻止某些文件，在新标签页中打开"
+  },
+  {
+   "id": 1051,
+   "en": "Exit $AppName$ anyway?",
+   "zh": "仍要退出 $AppName$ 吗？"
+  },
+  {
+   "id": 1053,
+   "en": "Google API keys are missing. Some functionality of $AppName$ will be disabled.",
+   "zh": "缺少 Google API 密钥。$AppName$ 的部分功能将被停用。"
+  },
+  {
+   "id": 1054,
+   "en": "$1 has been added to Chromium",
+   "zh": "$1 已添加到 Chromium"
+  },
+  {
+   "id": 1056,
+   "en": "$AppName$ found that \"$1\" contains malware",
+   "zh": "$AppName$ 发现“$1”包含恶意软件"
+  },
+  {
+   "id": 1057,
+   "en": "$AppName$ found that these items contain malware:",
+   "zh": "$AppName$ 发现以下项目包含恶意软件："
+  },
+  {
+   "id": 1058,
+   "en": "$AppName$ recommends that you remove it. <a href=\"$1\" aria-description=\"$2\" target=\"_blank\">Learn more about supported extensions</a>",
+   "zh": "$AppName$ 建议您将其移除。<a href=\"$1\" aria-description=\"$2\" target=\"_blank\">详细了解受支持的扩展程序</a>"
+  },
+  {
+   "id": 1059,
+   "en": "{NUM_EXTENSIONS, plural,\n            =1 {$AppName$ recommends that you remove it. <a href=\"$1\" aria-description=\"$2\" target=\"_blank\">Learn more about supported extensions</a>}\n            other {$AppName$ recommends that you remove them. <a href=\"$1\" aria-description=\"$2\" target=\"_blank\">Learn more about supported extensions</a>}\n          }",
+   "zh": "{NUM_EXTENSIONS, plural,\\\n            =1 {$AppName$ 建议您将其移除。<a href=\"$1\" aria-description=\"$2\" target=\"_blank\">详细了解受支持的扩展程序</a>}\\\n            other {$AppName$ 建议您将它们移除。<a href=\"$1\" aria-description=\"$2\" target=\"_blank\">详细了解受支持的扩展程序</a>}\\\n          }"
+  },
+  {
+   "id": 1060,
+   "en": "Remove $1 from Chromium",
+   "zh": "从 Chromium 中移除 $1"
+  },
+  {
+   "id": 1063,
+   "en": "This extension contains malware and is unsafe. Remove it from $AppName$ so it can no longer see and change your data on sites you visit, including your personal info.",
+   "zh": "此扩展程序包含恶意软件，不安全。请将其从 $AppName$ 中移除，以免它继续查看和更改您所访问网站上的数据（包括您的个人信息）。"
+  },
+  {
+   "id": 1064,
+   "en": "This extension violates the Chrome Web Store policy, and might be unsafe. Remove it from $AppName$ so it can no longer see and change your data on sites you visit, including your personal info.",
+   "zh": "此扩展程序违反了 Chrome 应用商店政策，可能不安全。请将其从 $AppName$ 中移除，以免它继续查看和更改您所访问网站上的数据（包括您的个人信息）。"
+  },
+  {
+   "id": 1065,
+   "en": "This extension was unpublished by its developer, and might be unsafe. Remove it from $AppName$ so it can no longer see and change your data on sites you visit, including your personal info.",
+   "zh": "此扩展程序已被其开发者取消发布，可能不安全。请将其从 $AppName$ 中移除，以免它继续查看和更改您所访问网站上的数据（包括您的个人信息）。"
+  },
+  {
+   "id": 1066,
+   "en": "$AppName$ recommends you review this extension",
+   "zh": "$AppName$ 建议您检查此扩展程序"
+  },
+  {
+   "id": 1067,
+   "en": "$AppName$ can't verify where this extension comes from, and it might be unsafe. Remove it from $AppName$ so it can no longer see and change your data on sites you visit, including personal info.",
+   "zh": "$AppName$ 无法验证此扩展程序的来源，它可能不安全。请将其从 $AppName$ 中移除，以免它继续查看和更改您所访问网站上的数据（包括个人信息）。"
+  },
+  {
+   "id": 1068,
+   "en": "On • $AppName$ can't verify where this extension comes from",
+   "zh": "已开启 • $AppName$ 无法验证此扩展程序的来源"
+  },
+  {
+   "id": 1069,
+   "en": "Off • $AppName$ can't verify where this extension comes from",
+   "zh": "已关闭 • $AppName$ 无法验证此扩展程序的来源"
+  },
+  {
+   "id": 1070,
+   "en": "This extension hasn't published privacy practices, such as how it collects and uses data. $AppName$ recommends that you remove it.",
+   "zh": "此扩展程序尚未发布隐私惯例（例如如何收集和使用数据）。$AppName$ 建议您将其移除。"
+  },
+  {
+   "id": 1071,
+   "en": "{NUM_EXTENSIONS, plural,\n     =1 {$AppName$ recommends that you remove it}\n     other {$AppName$ recommends that you remove them}}",
+   "zh": "{NUM_EXTENSIONS, plural,\\\n     =1 {$AppName$ 建议您将其移除}\\\n     other {$AppName$ 建议您将它们移除}}"
+  },
+  {
+   "id": 1072,
+   "en": "Allow extension to show access requests in the $AppName$ toolbar",
+   "zh": "允许扩展程序在 $AppName$ 工具栏中显示访问请求"
+  },
+  {
+   "id": 1073,
+   "en": "Warning: $AppName$ cannot prevent extensions from recording your browsing history. To disable this extension in Incognito mode, unselect this option.",
+   "zh": "警告：$AppName$ 无法阻止扩展程序记录您的浏览历史记录。要在无痕模式下停用此扩展程序，请取消选中此选项。"
+  },
+  {
+   "id": 1074,
+   "en": "Warning: $AppName$ cannot prevent extensions from recording your browsing history. To disable this extension in Isolated mode, unselect this option.",
+   "zh": "警告：$AppName$ 无法阻止扩展程序记录您的浏览历史记录。要在隔离模式下停用此扩展程序，请取消选中此选项。"
+  },
+  {
+   "id": 1075,
+   "en": "Remove from $AppName$",
+   "zh": "从 $AppName$ 中移除"
+  },
+  {
+   "id": 1076,
+   "en": "In $AppName$",
+   "zh": "在 $AppName$ 中"
+  },
+  {
+   "id": 1077,
+   "en": "Changes to this setting will be applied once $AppName$ restarts.",
+   "zh": "此设置的更改将在 $AppName$ 重新启动后生效。"
+  },
+  {
+   "id": 1080,
+   "en": "Customize and control $AppName$. Update is available.",
+   "zh": "自定义并控制 $AppName$。有可用更新。"
+  },
+  {
+   "id": 1081,
+   "en": "Customize and control $AppName$. Something needs your attention - click for details.",
+   "zh": "自定义并控制 $AppName$。有事项需要您注意 - 点击查看详情。"
+  },
+  {
+   "id": 1082,
+   "en": "&Open in $AppName$",
+   "zh": "在 $AppName$ 中打开(&O)"
+  },
+  {
+   "id": 1083,
+   "en": "About &$AppName$",
+   "zh": "关于 $AppName$(&A)"
+  },
+  {
+   "id": 1084,
+   "en": "Relaunch to update &$AppName$",
+   "zh": "重新启动以更新 $AppName$(&A)"
+  },
+  {
+   "id": 1088,
+   "en": "C&ustomize your $AppName$",
+   "zh": "自定义您的 $AppName$(&U)"
+  },
+  {
+   "id": 1089,
+   "en": "Other $AppName$ profiles",
+   "zh": "其他 $AppName$ 个人资料"
+  },
+  {
+   "id": 1090,
+   "en": "&Manage $AppName$ profiles",
+   "zh": "管理 $AppName$ 个人资料(&M)"
+  },
+  {
+   "id": 1091,
+   "en": "P&assword Manager",
+   "zh": "密码管理器(&A)"
+  },
+  {
+   "id": 1094,
+   "en": "You were signed in to $AppName$ as $1. Please use the same account to sign in again.",
+   "zh": "您曾以 $1 身份登录 $AppName$。请使用同一帐号重新登录。"
+  },
+  {
+   "id": 1095,
+   "en": "Someone previously signed in to $AppName$ on this computer as $1. Please create a new Chromium user to keep your information separate.",
+   "zh": "此计算机上之前有人以 $1 身份登录 $AppName$。请新建一个 Chromium 用户，以将您的信息分开保存。"
+  },
+  {
+   "id": 1097,
+   "en": "Continue where you left off: $AppName$ restores your tabs every time you restart. To turn this off, go to",
+   "zh": "从上次停下的地方继续：$AppName$ 每次重新启动时都会恢复您的标签页。如需关闭此功能，请前往"
+  },
+  {
+   "id": 1098,
+   "en": "Continue where you left off: $AppName$ can restore your tabs every time you restart. To turn this on, go to",
+   "zh": "从上次停下的地方继续：$AppName$ 可以在每次重新启动时恢复您的标签页。如需开启此功能，请前往"
+  },
+  {
+   "id": 1099,
+   "en": "Settings.",
+   "zh": "设置。"
+  },
+  {
+   "id": 1100,
+   "en": "Your organization requires you to sign into $AppName$",
+   "zh": "您的组织要求您登录 $AppName$"
+  },
+  {
+   "id": 1101,
+   "en": "Sign in to $AppName$ to ask AI mode about your tabs. You'll also get your passwords and more on all your devices.",
+   "zh": "登录 $AppName$，即可就您的标签页向 AI 模式提问。您还可以在所有设备上使用密码等内容。"
+  },
+  {
+   "id": 1102,
+   "en": "Sign in to $AppName$?",
+   "zh": "要登录 $AppName$ 吗？"
+  },
+  {
+   "id": 1106,
+   "en": "Your organization, $1, requires you to sign into Chromium",
+   "zh": "您的组织 $1 要求您登录 Chromium"
+  },
+  {
+   "id": 1108,
+   "en": "Your organization manages $AppName$",
+   "zh": "您的组织管理着 $AppName$"
+  },
+  {
+   "id": 1109,
+   "en": "$1 manages Chromium",
+   "zh": "$1 管理着 Chromium"
+  },
+  {
+   "id": 1110,
+   "en": "Multiple organizations manage $AppName$",
+   "zh": "多个组织管理着 $AppName$"
+  },
+  {
+   "id": 1111,
+   "en": "To continue, sign in to $AppName$ as $1. This makes sure that you've got your organization's policies.",
+   "zh": "如需继续，请以 $1 身份登录 $AppName$。这样可确保您已应用组织的政策。"
+  },
+  {
+   "id": 1112,
+   "en": "The extension \"$1\" wants you to sign in to Chromium",
+   "zh": "扩展程序“$1”希望您登录 Chromium"
+  },
+  {
+   "id": 1113,
+   "en": "To use this extension as $1, sign in to Chromium.",
+   "zh": "如需以 $1 身份使用此扩展程序，请登录 Chromium。"
+  },
+  {
+   "id": 1114,
+   "en": "An extension wants you to sign in to $AppName$",
+   "zh": "某个扩展程序希望您登录 $AppName$"
+  },
+  {
+   "id": 1115,
+   "en": "Your system administrator has configured $AppName$ to open an alternative browser to access $1.",
+   "zh": "您的系统管理员已将 $AppName$ 配置为打开其他浏览器来访问 $1。"
+  },
+  {
+   "id": 1116,
+   "en": "Your system administrator has configured $AppName$ to open $2 to access $1.",
+   "zh": "您的系统管理员已将 $AppName$ 配置为打开 $2 来访问 $1。"
+  },
+  {
+   "id": 1117,
+   "en": "Make $AppName$ Yours",
+   "zh": "让 $AppName$ 成为您的专属浏览器"
+  },
+  {
+   "id": 1119,
+   "en": "Reset to Default $AppName$",
+   "zh": "重置为默认 $AppName$"
+  },
+  {
+   "id": 1120,
+   "en": "Customize $AppName$ to give your browser a new look",
+   "zh": "自定义 $AppName$，让浏览器焕然一新"
+  },
+  {
+   "id": 1123,
+   "en": "Customize $AppName$ to give it a new look",
+   "zh": "自定义 $AppName$，让它焕然一新"
+  },
+  {
+   "id": 1124,
+   "en": "Click the Customize $AppName$ button on the New Tab Page to give $AppName$ a new look",
+   "zh": "点击新标签页上的“自定义 $AppName$”按钮，让 $AppName$ 焕然一新"
+  },
+  {
+   "id": 1125,
+   "en": "Deepen your search by adding multiple tabs, files, and tools",
+   "zh": "添加多个标签页、文件和工具，深入搜索"
+  },
+  {
+   "id": 1126,
+   "en": "Deepen your search by adding multiple tabs, files, and tools using the \"Add a tab and more\" button.",
+   "zh": "使用“添加标签页等”按钮添加多个标签页、文件和工具，深入搜索。"
+  },
+  {
+   "id": 1127,
+   "en": "$1 was previously using Chromium",
+   "zh": "$1 之前使用的是 Chromium"
+  },
+  {
+   "id": 1130,
+   "en": "Use $AppName$ without an account",
+   "zh": "不使用帐号使用 $AppName$"
+  },
+  {
+   "id": 1131,
+   "en": "Sign in to $AppName$ in a new profile?",
+   "zh": "要在新的个人资料中登录 $AppName$ 吗？"
+  },
+  {
+   "id": 1132,
+   "en": "Switch to existing $AppName$ profile?",
+   "zh": "要切换到现有的 $AppName$ 个人资料吗？"
+  },
+  {
+   "id": 1133,
+   "en": "You're already signed in as $1 in another Chromium profile",
+   "zh": "您已在另一个 Chromium 个人资料中以 $1 身份登录"
+  },
+  {
+   "id": 1134,
+   "en": "To stay safer online with your parent’s choices, switch to your $AppName$ profile where you’re already signed in as $1",
+   "zh": "为遵循家长的选择、更安全地上网，请切换到您已以 $1 身份登录的 $AppName$ 个人资料"
+  },
+  {
+   "id": 1136,
+   "en": "$1 is already signed in.  To keep your browsing separate, sign in to Chromium in your own profile as $2.",
+   "zh": "$1 已登录。为将浏览内容分开保存，请在您自己的个人资料中以 $2 身份登录 Chromium。"
+  },
+  {
+   "id": 1138,
+   "en": "To stay safer online with your parent’s choices, sign in to $AppName$",
+   "zh": "为遵循家长的选择、更安全地上网，请登录 $AppName$"
+  },
+  {
+   "id": 1139,
+   "en": "While you're signed in, you can use your passwords and more from your Google Account in $AppName$. You can change this anytime in settings.",
+   "zh": "登录后，您可以在 $AppName$ 中使用 Google 帐号中的密码等内容。您可以随时在设置中更改此设置。"
+  },
+  {
+   "id": 1140,
+   "en": "While you're signed in, you can use your passwords and more from your Google Account in $AppName$. $1 can change your Google services settings.",
+   "zh": "登录后，您可以在 $AppName$ 中使用 Google 帐号中的密码等内容。$1 可以更改您的 Google 服务设置。"
+  },
+  {
+   "id": 1141,
+   "en": "Sign out of $AppName$?",
+   "zh": "要退出 $AppName$ 吗？"
+  },
+  {
+   "id": 1143,
+   "en": "Your passwords and other $AppName$ data that you saved in your Google Account will be removed from this device. To use them again in $AppName$, sign back in.",
+   "zh": "您保存在 Google 帐号中的密码和其他 $AppName$ 数据将从此设备中移除。如需再次在 $AppName$ 中使用它们，请重新登录。"
+  },
+  {
+   "id": 1144,
+   "en": "$AppName$ needs to verify it’s you before some data can be saved in your Google Account and used on all your devices. If you sign out now, this data will be deleted.",
+   "zh": "$AppName$ 需要验证您的身份，之后才能将部分数据保存在您的 Google 帐号中并在所有设备上使用。如果您现在退出，这些数据将被删除。"
+  },
+  {
+   "id": 1145,
+   "en": "Some of your $AppName$ data hasn't been saved in your Google Account yet. Try waiting a few minutes before signing out. If you sign out now, this data will be deleted.",
+   "zh": "您的部分 $AppName$ 数据尚未保存到 Google 帐号中。请稍等几分钟再退出。如果您现在退出，这些数据将被删除。"
+  },
+  {
+   "id": 1152,
+   "en": "To get your passwords and more on all your devices, sign in to $AppName$. This password will be saved in your Google Account after you sign in.",
+   "zh": "如需在所有设备上使用密码等内容，请登录 $AppName$。登录后，此密码将保存在您的 Google 帐号中。"
+  },
+  {
+   "id": 1153,
+   "en": "To get your addresses and more on all your devices, sign in to $AppName$. This address will be saved in your Google Account after you sign in.",
+   "zh": "如需在所有设备上使用地址等内容，请登录 $AppName$。登录后，此地址将保存在您的 Google 帐号中。"
+  },
+  {
+   "id": 1154,
+   "en": "Customize your new $AppName$ profile",
+   "zh": "自定义您的新 $AppName$ 个人资料"
+  },
+  {
+   "id": 1160,
+   "en": "Sign in to $AppName$",
+   "zh": "登录 $AppName$"
+  },
+  {
+   "id": 1169,
+   "en": "$AppName$ Apps",
+   "zh": "$AppName$ 应用"
+  },
+  {
+   "id": 1174,
+   "en": "$AppName$ is using your camera and microphone.",
+   "zh": "$AppName$ 正在使用您的摄像头和麦克风。"
+  },
+  {
+   "id": 1175,
+   "en": "$AppName$ is using your microphone.",
+   "zh": "$AppName$ 正在使用您的麦克风。"
+  },
+  {
+   "id": 1176,
+   "en": "$AppName$ is using your camera.",
+   "zh": "$AppName$ 正在使用您的摄像头。"
+  },
+  {
+   "id": 1177,
+   "en": "{NUM_DEVICES, plural,\n              =0 {1 HID device was being accessed by one or more $AppName$ extensions}\n              =1 {1 HID device is being accessed by one or more $AppName$ extensions}\n            other {# HID devices are being accessed by one or more $AppName$ extensions}}",
+   "zh": "{NUM_DEVICES, plural,\\\n              =0 {1 个 HID 设备曾被一个或多个 $AppName$ 扩展程序访问}\\\n              =1 {1 个 HID 设备正被一个或多个 $AppName$ 扩展程序访问}\\\n            other {# 个 HID 设备正被一个或多个 $AppName$ 扩展程序访问}}"
+  },
+  {
+   "id": 1178,
+   "en": "{NUM_DEVICES, plural,\n              =0 {1 USB device was being accessed by one or more $AppName$ extensions}\n              =1 {1 USB device is being accessed by one or more $AppName$ extensions}\n            other {# USB devices are being accessed by one or more $AppName$ extensions}}",
+   "zh": "{NUM_DEVICES, plural,\\\n              =0 {1 个 USB 设备曾被一个或多个 $AppName$ 扩展程序访问}\\\n              =1 {1 个 USB 设备正被一个或多个 $AppName$ 扩展程序访问}\\\n            other {# 个 USB 设备正被一个或多个 $AppName$ 扩展程序访问}}"
+  },
+  {
+   "id": 1193,
+   "en": "Add a shortcut to Password Manager",
+   "zh": "为密码管理器添加快捷方式"
+  },
+  {
+   "id": 1194,
+   "en": " It also controls what page is shown when you start $AppName$. ",
+   "zh": " 它还会控制启动 $AppName$ 时显示的页面。 "
+  },
+  {
+   "id": 1195,
+   "en": " It also controls what page is shown when you start $AppName$ or search from the Omnibox. ",
+   "zh": " 它还会控制启动 $AppName$ 或从多功能框搜索时显示的页面。 "
+  },
+  {
+   "id": 1196,
+   "en": "To search a specific $AppName$ feature or extension, type its shortcut in the address bar, followed by your selected keyboard key",
+   "zh": "如需搜索特定的 $AppName$ 功能或扩展程序，请在地址栏中输入其快捷方式，然后按您所选的键盘按键"
+  },
+  {
+   "id": 1197,
+   "en": "Some $AppName$ features and extensions come with shortcuts. You can choose to turn them back on.",
+   "zh": "某些 $AppName$ 功能和扩展程序自带快捷方式。您可以选择重新开启它们。"
+  },
+  {
+   "id": 1202,
+   "en": "Inbound rule for $AppName$ to allow mDNS traffic.",
+   "zh": "允许 $AppName$ mDNS 流量的入站规则。"
+  },
+  {
+   "id": 1206,
+   "en": "If an image doesn’t have a useful description, $AppName$ will try to provide one for you. To create descriptions, images are sent to Google. You can turn this off in settings at any time.",
+   "zh": "如果图片没有有用的说明，$AppName$ 会尝试为您提供说明。为生成说明，图片会被发送到 Google。您可以随时在设置中关闭此功能。"
+  },
+  {
+   "id": 1207,
+   "en": "If an image doesn’t have a useful description, $AppName$ will try to provide one for you. To create descriptions, images are sent to Google.",
+   "zh": "如果图片没有有用的说明，$AppName$ 会尝试为您提供说明。为生成说明，图片会被发送到 Google。"
+  },
+  {
+   "id": 1208,
+   "en": "This uses the same spell checker that's used in Google search. Text you type in the browser is sent to Google. You can always change this behavior in settings.",
+   "zh": "这使用的是 Google 搜索所用的同一拼写检查工具。您在浏览器中输入的文本会被发送到 Google。您可以随时在设置中更改此行为。"
+  },
+  {
+   "id": 1209,
+   "en": "Open link in new $AppName$ &tab",
+   "zh": "在新的 $AppName$ 标签页中打开链接(&T)"
+  },
+  {
+   "id": 1210,
+   "en": "Open link in $AppName$ inco&gnito window",
+   "zh": "在 $AppName$ 无痕窗口中打开链接(&G)"
+  },
+  {
+   "id": 1211,
+   "en": "Open link in $AppName$ Inco&gnito window",
+   "zh": "在 $AppName$ 无痕窗口中打开链接(&G)"
+  },
+  {
+   "id": 1215,
+   "en": "{COUNT, plural,\n          =0 {A new update for $AppName$ is available and will be applied as soon as you relaunch.}\n          =1 {A new update for $AppName$ is available and will be applied as soon as you relaunch. Your Incognito window won't reopen.}\n          other {A new update for $AppName$ is available and will be applied as soon as you relaunch. Your # Incognito windows won't reopen.}}",
+   "zh": "{COUNT, plural,\\\n          =0 {$AppName$ 有新更新可用，重新启动后即会应用。}\\\n          =1 {$AppName$ 有新更新可用，重新启动后即会应用。您的无痕窗口不会重新打开。}\\\n          other {$AppName$ 有新更新可用，重新启动后即会应用。您的 # 个无痕窗口不会重新打开。}}"
+  },
+  {
+   "id": 1216,
+   "en": "{COUNT, plural,\n          =1 {A new update for $AppName$ is available and will be applied as soon as you relaunch. Your Isolated window won't reopen.}\n          other {A new update for $AppName$ is available and will be applied as soon as you relaunch. Your # Isolated windows won't reopen.}}",
+   "zh": "{COUNT, plural,\\\n          =1 {$AppName$ 有新更新可用，重新启动后即会应用。您的隔离窗口不会重新打开。}\\\n          other {$AppName$ 有新更新可用，重新启动后即会应用。您的 # 个隔离窗口不会重新打开。}}"
+  },
+  {
+   "id": 1217,
+   "en": "{COUNT, plural,\n          =1 {A new update for $AppName$ is available and will be applied as soon as you relaunch. There is Incognito or Isolated window open. It won't reopen after you relaunch.}\n          other {A new update for $AppName$ is available and will be applied as soon as you relaunch. There are # Incognito and Isolated windows open across profiles. They won't reopen after you relaunch.}}",
+   "zh": "{COUNT, plural,\\\n          =1 {$AppName$ 有新更新可用，重新启动后即会应用。目前有一个无痕或隔离窗口处于打开状态，重新启动后它不会重新打开。}\\\n          other {$AppName$ 有新更新可用，重新启动后即会应用。各个个人资料中共有 # 个无痕和隔离窗口处于打开状态，重新启动后它们不会重新打开。}}"
+  },
+  {
+   "id": 1227,
+   "en": "Update $AppName$",
+   "zh": "更新 $AppName$"
+  },
+  {
+   "id": 1231,
+   "en": "Update $AppName$ to keeping using the $AppName$ data in your Google Account, $1",
+   "zh": "更新 $AppName$，以继续使用 Google 帐号 $1 中的 $AppName$ 数据"
+  },
+  {
+   "id": 1240,
+   "en": "$AppName$ Tab",
+   "zh": "$AppName$ 标签页"
+  },
+  {
+   "id": 1263,
+   "en": "$AppName$ history",
+   "zh": "$AppName$ 历史记录"
+  },
+  {
+   "id": 1268,
+   "en": "Copy",
+   "zh": "复制"
+  },
+  {
+   "id": 1269,
+   "en": "Copy text",
+   "zh": "复制文本"
+  },
+  {
+   "id": 1270,
+   "en": "Text copied",
+   "zh": "已复制文本"
+  },
+  {
+   "id": 1271,
+   "en": "Image copied",
+   "zh": "已复制图片"
+  },
+  {
+   "id": 1272,
+   "en": "Share your thoughts",
+   "zh": "分享您的想法"
+  },
+  {
+   "id": 1273,
+   "en": "Are these results useful?",
+   "zh": "这些结果有用吗？"
+  },
+  {
+   "id": 1274,
+   "en": "Send feedback",
+   "zh": "发送反馈"
+  },
+  {
+   "id": 1275,
+   "en": "Close feedback dialog",
+   "zh": "关闭反馈对话框"
+  },
+  {
+   "id": 1276,
+   "en": "More options",
+   "zh": "更多选项"
+  },
+  {
+   "id": 1277,
+   "en": "My Activity",
+   "zh": "我的活动记录"
+  },
+  {
+   "id": 1278,
+   "en": "Can't find content in page",
+   "zh": "无法在页面中找到内容"
+  },
+  {
+   "id": 1279,
+   "en": "Dismiss",
+   "zh": "关闭"
+  },
+  {
+   "id": 1280,
+   "en": "Translate",
+   "zh": "翻译"
+  },
+  {
+   "id": 1281,
+   "en": "Select text",
+   "zh": "选择文本"
+  },
+  {
+   "id": 1282,
+   "en": "Copy as image",
+   "zh": "复制为图片"
+  },
+  {
+   "id": 1283,
+   "en": "Save as image",
+   "zh": "保存为图片"
+  },
+  {
+   "id": 1286,
+   "en": "Select anything to search with Image Search",
+   "zh": "选择任意内容，使用图片搜索进行搜索"
+  },
+  {
+   "id": 1288,
+   "en": "Select any text or image to search with Image Search",
+   "zh": "选择任意文本或图片，使用图片搜索进行搜索"
+  },
+  {
+   "id": 1289,
+   "en": "Select text with Image Search",
+   "zh": "使用图片搜索选择文本"
+  },
+  {
+   "id": 1290,
+   "en": "Image Search is not available. Try again later.",
+   "zh": "图片搜索暂不可用。请稍后重试。"
+  },
+  {
+   "id": 1291,
+   "en": "Exit",
+   "zh": "退出"
+  },
+  {
+   "id": 1292,
+   "en": "Drag to search",
+   "zh": "拖动以搜索"
+  },
+  {
+   "id": 1293,
+   "en": "Select text to search",
+   "zh": "选择文本以搜索"
+  },
+  {
+   "id": 1294,
+   "en": "Click to search",
+   "zh": "点击以搜索"
+  },
+  {
+   "id": 1295,
+   "en": "Click to exit Image Search",
+   "zh": "点击退出图片搜索"
+  },
+  {
+   "id": 1297,
+   "en": "Translate screen",
+   "zh": "翻译屏幕"
+  },
+  {
+   "id": 1298,
+   "en": "Translate from",
+   "zh": "从以下语言翻译"
+  },
+  {
+   "id": 1299,
+   "en": "Translate to",
+   "zh": "翻译为"
+  },
+  {
+   "id": 1300,
+   "en": "Recent languages",
+   "zh": "最近使用的语言"
+  },
+  {
+   "id": 1301,
+   "en": "All languages",
+   "zh": "所有语言"
+  },
+  {
+   "id": 1303,
+   "en": "Detect language",
+   "zh": "检测语言"
+  },
+  {
+   "id": 1305,
+   "en": "Send feedback for search with Lens",
+   "zh": "发送有关使用 Lens 搜索的反馈"
+  },
+  {
+   "id": 1306,
+   "en": "Image Search",
+   "zh": "图片搜索"
+  },
+  {
+   "id": 1307,
+   "en": "Close translate screen",
+   "zh": "关闭翻译屏幕"
+  },
+  {
+   "id": 1308,
+   "en": "Language picker",
+   "zh": "语言选择器"
+  },
+  {
+   "id": 1309,
+   "en": "Original language: $1",
+   "zh": "原始语言：$1"
+  },
+  {
+   "id": 1310,
+   "en": "Translated language: $1",
+   "zh": "译文语言：$1"
+  },
+  {
+   "id": 1311,
+   "en": "Search language list",
+   "zh": "搜索语言列表"
+  },
+  {
+   "id": 1312,
+   "en": "top left corner of search area: left $1%, top $2%",
+   "zh": "搜索区域左上角：左侧 $1%，顶部 $2%"
+  },
+  {
+   "id": 1313,
+   "en": "top right corner of search area: right $1%, top $2%",
+   "zh": "搜索区域右上角：右侧 $1%，顶部 $2%"
+  },
+  {
+   "id": 1314,
+   "en": "bottom right corner of search area: right $1%, bottom $2%",
+   "zh": "搜索区域右下角：右侧 $1%，底部 $2%"
+  },
+  {
+   "id": 1315,
+   "en": "bottom left corner of search area: left $1%, bottom $2%",
+   "zh": "搜索区域左下角：左侧 $1%，底部 $2%"
+  },
+  {
+   "id": 1316,
+   "en": "Search this screenshot",
+   "zh": "搜索此屏幕截图"
+  },
+  {
+   "id": 1324,
+   "en": "Something went wrong",
+   "zh": "出了点问题"
+  },
+  {
+   "id": 1325,
+   "en": "Couldn't load this panel, try again",
+   "zh": "无法加载此面板，请重试"
+  },
+  {
+   "id": 1326,
+   "en": "This page is protected",
+   "zh": "此页面受保护"
+  },
+  {
+   "id": 1327,
+   "en": "Protected pages can't be read. Try a different page.",
+   "zh": "受保护的页面无法读取。请尝试其他页面。"
+  },
+  {
+   "id": 1330,
+   "en": "When you use Image Search, the page title, URL, and content, including PDFs, are sent to the server. $1",
+   "zh": "使用图片搜索时，页面标题、网址和内容（包括 PDF）会被发送到服务器。$1"
+  },
+  {
+   "id": 1331,
+   "en": "When you open Image Search, the page title, URL, and content, including PDFs, will automatically be sent to the server. $1",
+   "zh": "打开图片搜索时，页面标题、网址和内容（包括 PDF）将自动发送到服务器。$1"
+  },
+  {
+   "id": 1332,
+   "en": "Identify things or places and copy or translate text. When you use Image Search, a screenshot of the page is sent to the server. $1",
+   "zh": "识别事物或地点，并复制或翻译文本。使用图片搜索时，页面屏幕截图会被发送到服务器。$1"
+  },
+  {
+   "id": 1334,
+   "en": "Search anything on this page",
+   "zh": "搜索此页面上的任意内容"
+  },
+  {
+   "id": 1335,
+   "en": "Got it",
+   "zh": "知道了"
+  },
+  {
+   "id": 1336,
+   "en": "Remind me later",
+   "zh": "稍后提醒我"
+  },
+  {
+   "id": 1337,
+   "en": "Always show Image Search shortcut",
+   "zh": "始终显示图片搜索快捷方式"
+  },
+  {
+   "id": 1341,
+   "en": "Ask a follow up",
+   "zh": "提出后续问题"
+  },
+  {
+   "id": 1343,
+   "en": "Select anything on page",
+   "zh": "选择页面上的任意内容"
+  },
+  {
+   "id": 1346,
+   "en": "Go to $AppName$ notification settings",
+   "zh": "前往 $AppName$ 通知设置"
+  },
+  {
+   "id": 1347,
+   "en": "{0, plural,\n              =0 {A $AppName$ update is available}\n              =1 {A $AppName$ update is available}\n              other {A $AppName$ update has been available for # days}}",
+   "zh": "{0, plural,\\\n              =0 {有 $AppName$ 更新可用}\\\n              =1 {有 $AppName$ 更新可用}\\\n              other {$AppName$ 更新已可用 # 天}}"
+  },
+  {
+   "id": 1348,
+   "en": "{COUNT, plural,\n              =0 {Your administrator asks that you relaunch $AppName$ to apply this update}\n              =1 {Your administrator asks that you relaunch $AppName$ to apply this update. Your Incognito window won't reopen.}\n              other {Your administrator asks that you relaunch $AppName$ to apply this update. Your # Incognito windows won't reopen.}}",
+   "zh": "{COUNT, plural,\\\n              =0 {您的管理员要求您重新启动 $AppName$ 以应用此更新}\\\n              =1 {您的管理员要求您重新启动 $AppName$ 以应用此更新。您的无痕窗口不会重新打开。}\\\n              other {您的管理员要求您重新启动 $AppName$ 以应用此更新。您的 # 个无痕窗口不会重新打开。}}"
+  },
+  {
+   "id": 1349,
+   "en": "{COUNT, plural,\n              =1 {Your administrator asks that you relaunch $AppName$ to apply this update. Your Isolated window won't reopen.}\n              other {Your administrator asks that you relaunch $AppName$ to apply this update. Your # Isolated windows won't reopen.}}",
+   "zh": "{COUNT, plural,\\\n              =1 {您的管理员要求您重新启动 $AppName$ 以应用此更新。您的隔离窗口不会重新打开。}\\\n              other {您的管理员要求您重新启动 $AppName$ 以应用此更新。您的 # 个隔离窗口不会重新打开。}}"
+  },
+  {
+   "id": 1350,
+   "en": "{COUNT, plural,\n              =1 {Your administrator asks that you relaunch $AppName$ to apply this update. There is Incognito or Isolated window open. It won't reopen after you relaunch.}\n              other {Your administrator asks that you relaunch $AppName$ to apply this update. There are # Incognito and Isolated windows open across profiles. They won't reopen after you relaunch.}}",
+   "zh": "{COUNT, plural,\\\n              =1 {您的管理员要求您重新启动 $AppName$ 以应用此更新。目前有一个无痕或隔离窗口处于打开状态，重新启动后它不会重新打开。}\\\n              other {您的管理员要求您重新启动 $AppName$ 以应用此更新。各个个人资料中共有 # 个无痕和隔离窗口处于打开状态，重新启动后它们不会重新打开。}}"
+  },
+  {
+   "id": 1351,
+   "en": "$AppName$ wants to update",
+   "zh": "$AppName$ 需要更新"
+  },
+  {
+   "id": 1352,
+   "en": "An $1 is pending. To keep your browsing safe, $AppName$ will update the next time you're inactive for $2.",
+   "zh": "有一项 $1 待处理。为确保浏览安全，$AppName$ 将在您下次闲置 $2 时更新。"
+  },
+  {
+   "id": 1353,
+   "en": "{0, plural,\n              =1 {Relaunch $AppName$ within a day}\n              other {Relaunch $AppName$ within # days}}",
+   "zh": "{0, plural,\\\n              =1 {请在一天内重新启动 $AppName$}\\\n              other {请在 # 天内重新启动 $AppName$}}"
+  },
+  {
+   "id": 1354,
+   "en": "{0, plural,\n              =1 {$AppName$ will relaunch in an hour}\n              other {$AppName$ will relaunch in # hours}}",
+   "zh": "{0, plural,\\\n              =1 {$AppName$ 将在一小时后重新启动}\\\n              other {$AppName$ 将在 # 小时后重新启动}}"
+  },
+  {
+   "id": 1355,
+   "en": "{0, plural,\n              =1 {$AppName$ will relaunch in 1 minute}\n              other {$AppName$ will relaunch in # minutes}}",
+   "zh": "{0, plural,\\\n              =1 {$AppName$ 将在 1 分钟后重新启动}\\\n              other {$AppName$ 将在 # 分钟后重新启动}}"
+  },
+  {
+   "id": 1356,
+   "en": "{0, plural,\n              =0 {$AppName$ will relaunch now}\n              =1 {$AppName$ will relaunch in 1 second}\n              other {$AppName$ will relaunch in # seconds}}",
+   "zh": "{0, plural,\\\n              =0 {$AppName$ 将立即重新启动}\\\n              =1 {$AppName$ 将在 1 秒后重新启动}\\\n              other {$AppName$ 将在 # 秒后重新启动}}"
+  },
+  {
+   "id": 1357,
+   "en": "{COUNT, plural,\n              =0 {Your administrator requires that you relaunch $AppName$ to apply an update}\n              =1 {Your administrator requires that you relaunch $AppName$ to apply an update. Your Incognito window won't reopen.}\n              other {Your administrator requires that you relaunch $AppName$ to apply an update. Your # Incognito windows won't reopen.}}",
+   "zh": "{COUNT, plural,\\\n              =0 {您的管理员要求您重新启动 $AppName$ 以应用更新}\\\n              =1 {您的管理员要求您重新启动 $AppName$ 以应用更新。您的无痕窗口不会重新打开。}\\\n              other {您的管理员要求您重新启动 $AppName$ 以应用更新。您的 # 个无痕窗口不会重新打开。}}"
+  },
+  {
+   "id": 1358,
+   "en": "{COUNT, plural,\n              =1 {Your administrator requires that you relaunch $AppName$ to apply an update. Your Isolated window won't reopen.}\n              other {Your administrator requires that you relaunch $AppName$ to apply an update. Your # Isolated windows won't reopen.}}",
+   "zh": "{COUNT, plural,\\\n              =1 {您的管理员要求您重新启动 $AppName$ 以应用更新。您的隔离窗口不会重新打开。}\\\n              other {您的管理员要求您重新启动 $AppName$ 以应用更新。您的 # 个隔离窗口不会重新打开。}}"
+  },
+  {
+   "id": 1359,
+   "en": "{COUNT, plural,\n              =1 {Your administrator requires that you relaunch $AppName$ to apply an update. There is Incognito or Isolated window open. It won't reopen after you relaunch.}\n              other {Your administrator requires that you relaunch $AppName$ to apply an update. There are # Incognito and Isolated windows open across profiles. They won't reopen after you relaunch.}}",
+   "zh": "{COUNT, plural,\\\n              =1 {您的管理员要求您重新启动 $AppName$ 以应用更新。目前有一个无痕或隔离窗口处于打开状态，重新启动后它不会重新打开。}\\\n              other {您的管理员要求您重新启动 $AppName$ 以应用更新。各个个人资料中共有 # 个无痕和隔离窗口处于打开状态，重新启动后它们不会重新打开。}}"
+  },
+  {
+   "id": 1360,
+   "en": "{COUNT, plural,\n              =0 {Advanced Protection requires that you relaunch $AppName$ to apply an update}\n              =1 {Advanced Protection requires that you relaunch $AppName$ to apply an update. Your Incognito window won't reopen.}\n              other {Advanced Protection requires that you relaunch $AppName$ to apply an update. Your # Incognito windows won't reopen.}}",
+   "zh": "{COUNT, plural,\\\n              =0 {高级保护功能要求您重新启动 $AppName$ 以应用更新}\\\n              =1 {高级保护功能要求您重新启动 $AppName$ 以应用更新。您的无痕窗口不会重新打开。}\\\n              other {高级保护功能要求您重新启动 $AppName$ 以应用更新。您的 # 个无痕窗口不会重新打开。}}"
+  },
+  {
+   "id": 1361,
+   "en": "{COUNT, plural,\n              =1 {Advanced Protection requires that you relaunch $AppName$ to apply an update. Your Isolated window won't reopen.}\n              other {Advanced Protection requires that you relaunch $AppName$ to apply an update. Your # Isolated windows won't reopen.}}",
+   "zh": "{COUNT, plural,\\\n              =1 {高级保护功能要求您重新启动 $AppName$ 以应用更新。您的隔离窗口不会重新打开。}\\\n              other {高级保护功能要求您重新启动 $AppName$ 以应用更新。您的 # 个隔离窗口不会重新打开。}}"
+  },
+  {
+   "id": 1362,
+   "en": "{COUNT, plural,\n              =1 {Advanced Protection requires that you relaunch $AppName$ to apply an update. There is Incognito or Isolated window open. It won't reopen after you relaunch.}\n              other {Advanced Protection requires that you relaunch $AppName$ to apply an update. There are # Incognito and Isolated windows open across profiles. They won't reopen after you relaunch.}}",
+   "zh": "{COUNT, plural,\\\n              =1 {高级保护功能要求您重新启动 $AppName$ 以应用更新。目前有一个无痕或隔离窗口处于打开状态，重新启动后它不会重新打开。}\\\n              other {高级保护功能要求您重新启动 $AppName$ 以应用更新。各个个人资料中共有 # 个无痕和隔离窗口处于打开状态，重新启动后它们不会重新打开。}}"
+  },
+  {
+   "id": 1363,
+   "en": "Launching $AppName$…",
+   "zh": "正在启动 $AppName$…"
+  },
+  {
+   "id": 1364,
+   "en": "Couldn't launch $AppName$. Try again.",
+   "zh": "无法启动 $AppName$。请重试。"
+  },
+  {
+   "id": 1366,
+   "en": "Share a $AppName$ tab",
+   "zh": "分享 $AppName$ 标签页"
+  },
+  {
+   "id": 1381,
+   "en": "Your organization can see and manage browsing data, such as your bookmarks, history, and passwords. It can't see browsing data in other $AppName$ profiles",
+   "zh": "您的组织可以查看和管理浏览数据，例如您的书签、历史记录和密码。它无法查看其他 $AppName$ 个人资料中的浏览数据"
+  },
+  {
+   "id": 1382,
+   "en": "Welcome to $AppName$ profiles",
+   "zh": "欢迎使用 $AppName$ 个人资料"
+  },
+  {
+   "id": 1383,
+   "en": "Who's using $AppName$?",
+   "zh": "谁在使用 $AppName$？"
+  },
+  {
+   "id": 1384,
+   "en": "With $AppName$ profiles, you can separate all your $AppName$ stuff. Create profiles for friends and family, or split between work and fun.",
+   "zh": "使用 $AppName$ 个人资料，您可以将所有 $AppName$ 内容分开保存。为朋友和家人创建个人资料，或将工作与娱乐分开。"
+  },
+  {
+   "id": 1385,
+   "en": "Set up your new $AppName$ profile",
+   "zh": "设置您的新 $AppName$ 个人资料"
+  },
+  {
+   "id": 1389,
+   "en": "A $AppName$ profile with this account already exists on this device",
+   "zh": "此设备上已存在使用此帐号的 $AppName$ 个人资料"
+  },
+  {
+   "id": 1390,
+   "en": "To use this profile with Glic, open $AppName$ and sign in",
+   "zh": "如需将此个人资料与 Glic 一起使用，请打开 $AppName$ 并登录"
+  },
+  {
+   "id": 1393,
+   "en": "Use $AppName$ by default and get it pinned",
+   "zh": "默认使用 $AppName$ 并将其固定"
+  },
+  {
+   "id": 1394,
+   "en": "Use $AppName$ anytime you click links in messages, documents, and other apps",
+   "zh": "每当您点击消息、文档和其他应用中的链接时，都使用 $AppName$"
+  },
+  {
+   "id": 1395,
+   "en": "Open links in $AppName$ from any app. Plus for easy access, it gets pinned to your taskbar.",
+   "zh": "从任何应用在 $AppName$ 中打开链接。此外，为方便访问，它会被固定到您的任务栏。"
+  },
+  {
+   "id": 1396,
+   "en": "$AppName$ logo inside a computer screen.",
+   "zh": "计算机屏幕内的 $AppName$ 标志。"
+  },
+  {
+   "id": 1400,
+   "en": "Set $AppName$ as default and pin it to taskbar",
+   "zh": "将 $AppName$ 设为默认浏览器并固定到任务栏"
+  },
+  {
+   "id": 1401,
+   "en": "Open links in $AppName$ from any app and keep the browser accessible on your taskbar",
+   "zh": "从任何应用在 $AppName$ 中打开链接，并让浏览器在任务栏上随时可用"
+  },
+  {
+   "id": 1402,
+   "en": "You can switch between $AppName$ profiles here",
+   "zh": "您可以在此处切换 $AppName$ 个人资料"
+  },
+  {
+   "id": 1403,
+   "en": "$1 can switch between Chromium profiles",
+   "zh": "$1 可以切换 Chromium 个人资料"
+  },
+  {
+   "id": 1404,
+   "en": "You can switch to see passwords from another $AppName$ profile",
+   "zh": "您可以切换以查看另一个 $AppName$ 个人资料中的密码"
+  },
+  {
+   "id": 1407,
+   "en": "You usually block notifications. To let this site notify you, click here.",
+   "zh": "您通常会屏蔽通知。如需允许此网站向您发送通知，请点击此处。"
+  },
+  {
+   "id": 1408,
+   "en": "You usually block notifications. To let this site notify you, click the notification icon on the right corner of your location bar.",
+   "zh": "您通常会屏蔽通知。如需允许此网站向您发送通知，请点击地址栏右上角的通知图标。"
+  },
+  {
+   "id": 1410,
+   "en": "$AppName$ needs Bluetooth access to explore \n Bluetooth devices. $1",
+   "zh": "$AppName$ 需要蓝牙访问权限才能探索 \\\n 蓝牙设备。$1"
+  },
+  {
+   "id": 1411,
+   "en": "Get $AppName$'s strongest security",
+   "zh": "获取 $AppName$ 的最强安全保护"
+  },
+  {
+   "id": 1416,
+   "en": "Launch $AppName$ when Windows starts",
+   "zh": "Windows 启动时启动 $AppName$"
+  },
+  {
+   "id": 1417,
+   "en": "Launch $AppName$ automatically to begin browsing instantly.",
+   "zh": "自动启动 $AppName$，立即开始浏览。"
+  },
+  {
+   "id": 1418,
+   "en": "Begin browsing instantly: $AppName$ can now launch when Windows starts.",
+   "zh": "立即开始浏览：$AppName$ 现在可以在 Windows 启动时启动。"
+  },
+  {
+   "id": 1419,
+   "en": "$AppName$ now launches when Windows starts so you can begin browsing instantly. You can turn this off in settings.",
+   "zh": "$AppName$ 现在会在 Windows 启动时启动，以便您立即开始浏览。您可以在设置中关闭此功能。"
+  },
+  {
+   "id": 1420,
+   "en": "Speeds up sites with $AppName$'s V8 engine but makes $AppName$ slightly less resistant to attacks. This setting is on.",
+   "zh": "使用 $AppName$ 的 V8 引擎可加快网站速度，但会使 $AppName$ 抵御攻击的能力略有下降。此设置已开启。"
+  },
+  {
+   "id": 1421,
+   "en": "Speeds up sites with $AppName$'s V8 engine but makes $AppName$ slightly less resistant to attacks. This setting is off.",
+   "zh": "使用 $AppName$ 的 V8 引擎可加快网站速度，但会使 $AppName$ 抵御攻击的能力略有下降。此设置已关闭。"
+  },
+  {
+   "id": 1422,
+   "en": "Speeds up sites with $AppName$'s V8 engine but makes $AppName$ slightly less resistant to attacks",
+   "zh": "使用 $AppName$ 的 V8 引擎可加快网站速度，但会使 $AppName$ 抵御攻击的能力略有下降"
+  },
+  {
+   "id": 1423,
+   "en": "$AppName$ runs faster and features that use JavaScript should work as designed",
+   "zh": "$AppName$ 运行速度更快，使用 JavaScript 的功能应能按预期工作"
+  },
+  {
+   "id": 1424,
+   "en": "Reduces performance but makes $AppName$ more resistant to attacks",
+   "zh": "性能会降低，但 $AppName$ 更能抵御攻击"
+  },
+  {
+   "id": 1490,
+   "en": "While this tab was inactive, memory was freed up to keep $AppName$ fast. You can choose to always exclude this site from being inactive.",
+   "zh": "此标签页处于非活动状态时，已释放内存以保持 $AppName$ 流畅运行。您可以选择始终将此网站排除在非活动状态之外。"
+  },
+  {
+   "id": 1491,
+   "en": "These tabs are using extra resources. To improve your performance, let $AppName$ make them inactive.",
+   "zh": "这些标签页正在占用额外资源。为提升性能，请让 $AppName$ 将它们设为非活动状态。"
+  },
+  {
+   "id": 1492,
+   "en": "This tab is using extra resources. To improve your performance, let $AppName$ make it inactive.",
+   "zh": "此标签页正在占用额外资源。为提升性能，请让 $AppName$ 将它设为非活动状态。"
+  },
+  {
+   "id": 1493,
+   "en": "{NUM_TABS, plural,\n            =1 {$AppName$ recommends pausing the tab slowing your browser}\n            other {$AppName$ recommends pausing the tabs slowing your browser}}",
+   "zh": "{NUM_TABS, plural,\\\n            =1 {$AppName$ 建议暂停导致浏览器变慢的标签页}\\\n            other {$AppName$ 建议暂停导致浏览器变慢的标签页}}"
+  },
+  {
+   "id": 1494,
+   "en": "To delete browsing data from this device only, while keeping it in your Google Account, <a href=\"#\" target=\"_blank\">sign out of Chromium</a>.",
+   "zh": "如需仅删除此设备上的浏览数据，同时保留 Google 账号中的数据，请<a href=\"#\" target=\"_blank\">退出 Chromium</a>。"
+  },
+  {
+   "id": 1497,
+   "en": "Cleared $AppName$ data",
+   "zh": "已清除 $AppName$ 数据"
+  },
+  {
+   "id": 1499,
+   "en": "Try Gemini in $AppName$",
+   "zh": "在 $AppName$ 中试用 Gemini"
+  },
+  {
+   "id": 1500,
+   "en": "Open Gemini in $AppName$",
+   "zh": "在 $AppName$ 中打开 Gemini"
+  },
+  {
+   "id": 1501,
+   "en": "Close Gemini in $AppName$",
+   "zh": "在 $AppName$ 中关闭 Gemini"
+  },
+  {
+   "id": 1504,
+   "en": "Open Gemini (Canary)",
+   "zh": "打开 Gemini (Canary)"
+  },
+  {
+   "id": 1505,
+   "en": "Open Gemini (Dev)",
+   "zh": "打开 Gemini (Dev)"
+  },
+  {
+   "id": 1506,
+   "en": "Open Gemini (Beta)",
+   "zh": "打开 Gemini (Beta)"
+  },
+  {
+   "id": 1508,
+   "en": "Close Gemini (Canary)",
+   "zh": "关闭 Gemini (Canary)"
+  },
+  {
+   "id": 1509,
+   "en": "Close Gemini (Dev)",
+   "zh": "关闭 Gemini (Dev)"
+  },
+  {
+   "id": 1510,
+   "en": "Close Gemini (Beta)",
+   "zh": "关闭 Gemini (Beta)"
+  },
+  {
+   "id": 1518,
+   "en": "To use Gemini in $AppName$, sign in with a different Google Account",
+   "zh": "如需在 $AppName$ 中使用 Gemini，请使用其他 Google 账号登录"
+  },
+  {
+   "id": 1519,
+   "en": "Gemini in $AppName$",
+   "zh": "$AppName$ 中的 Gemini"
+  },
+  {
+   "id": 1522,
+   "en": "Quickly open Gemini in $AppName$ whenever you need it",
+   "zh": "需要时快速在 $AppName$ 中打开 Gemini"
+  },
+  {
+   "id": 1523,
+   "en": "If Gemini in $AppName$ is open, the side panel stays open when creating new tabs",
+   "zh": "如果 $AppName$ 中的 Gemini 处于打开状态，创建新标签页时侧边面板将保持打开"
+  },
+  {
+   "id": 1524,
+   "en": "Open Gemini in $AppName$ with a keyboard shortcut.",
+   "zh": "使用键盘快捷键在 $AppName$ 中打开 Gemini。"
+  },
+  {
+   "id": 1525,
+   "en": "To leave or return to Gemini in $AppName$, use keyboard shortcut.",
+   "zh": "使用键盘快捷键离开或返回 $AppName$ 中的 Gemini。"
+  },
+  {
+   "id": 1526,
+   "en": "To select part of the screen in Gemini in $AppName$, use keyboard shortcut.",
+   "zh": "使用键盘快捷键在 $AppName$ 的 Gemini 中选择屏幕的一部分。"
+  },
+  {
+   "id": 1527,
+   "en": "Show Gemini in $AppName$ in system tray and turn on keyboard shortcut",
+   "zh": "在系统托盘中显示 $AppName$ 中的 Gemini，并开启键盘快捷键"
+  },
+  {
+   "id": 1528,
+   "en": "Show Gemini in $AppName$ in system tray",
+   "zh": "在系统托盘中显示 $AppName$ 中的 Gemini"
+  },
+  {
+   "id": 1529,
+   "en": "Easy access to use Gemini in $AppName$ across your device, even if $AppName$ is minimized.",
+   "zh": "轻松在设备上使用 $AppName$ 中的 Gemini，即使 $AppName$ 已最小化。"
+  },
+  {
+   "id": 1530,
+   "en": "Choose a $AppName$ profile to use with <span class=\"glic-brand-style\">Glic</span>",
+   "zh": "选择要与 <span class=\"glic-brand-style\">Glic</span> 一起使用的 $AppName$ 个人资料"
+  },
+  {
+   "id": 1531,
+   "en": "Sign into $AppName$ with your Google Account to use <span class=\"glic-brand-style\">Glic</span>",
+   "zh": "使用您的 Google 账号登录 $AppName$ 以使用 <span class=\"glic-brand-style\">Glic</span>"
+  },
+  {
+   "id": 1532,
+   "en": "Select the $AppName$ profile linked to your Google Account to personalize your Glic experience",
+   "zh": "选择与您的 Google 账号关联的 $AppName$ 个人资料，以个性化您的 Glic 体验"
+  },
+  {
+   "id": 1533,
+   "en": "To add a new profile and use it with Glic, sign in to $AppName$ with a Google Account. <a class=\"learn-more-link\" href=\"#\" target=\"_blank\">Learn how to sign in to Chromium</a>",
+   "zh": "如需添加新个人资料并与 Glic 一起使用，请使用 Google 账号登录 $AppName$。<a class=\"learn-more-link\" href=\"#\" target=\"_blank\">了解如何登录 Chromium</a>"
+  },
+  {
+   "id": 1534,
+   "en": "To add a new profile and use it with Glic, sign in to $AppName$ with a different Google Account. <a class=\"learn-more-link\" href=\"#\" target=\"_blank\">Learn how to add a new Chromium profile</a>",
+   "zh": "如需添加新个人资料并与 Glic 一起使用，请使用其他 Google 账号登录 $AppName$。<a class=\"learn-more-link\" href=\"#\" target=\"_blank\">了解如何添加新的 Chromium 个人资料</a>"
+  },
+  {
+   "id": 1535,
+   "en": "To open Gemini in $AppName$, press $1",
+   "zh": "如需在 $AppName$ 中打开 Gemini，请按 $1"
+  },
+  {
+   "id": 1542,
+   "en": "To get this extension and more on all your computers, sign in to $AppName$",
+   "zh": "如需在所有计算机上获取此扩展程序等内容，请登录 $AppName$"
+  },
+  {
+   "id": 1543,
+   "en": "To get this bookmark and more on all your devices, sign in to $AppName$",
+   "zh": "如需在所有设备上获取此书签等内容，请登录 $AppName$"
+  },
+  {
+   "id": 1547,
+   "en": "Stay safer on the go with Enhanced Safe Browsing on $AppName$ for iOS",
+   "zh": "在 iOS 版 $AppName$ 上使用增强型安全浏览，安心出行"
+  },
+  {
+   "id": 1548,
+   "en": "Extend Enhanced Safe Browsing with $AppName$ on your phone",
+   "zh": "通过手机上的 $AppName$ 扩展增强型安全浏览"
+  },
+  {
+   "id": 1549,
+   "en": "Sign in faster to sites using saved passwords for $AppName$ on iOS",
+   "zh": "使用 iOS 版 $AppName$ 保存的密码，更快登录网站"
+  },
+  {
+   "id": 1550,
+   "en": "Use your passwords with $AppName$ on your phone",
+   "zh": "在手机上使用 $AppName$ 中的密码"
+  },
+  {
+   "id": 1551,
+   "en": "Get the $AppName$ app",
+   "zh": "获取 $AppName$ 应用"
+  },
+  {
+   "id": 1552,
+   "en": "QR code to download $AppName$ browser on mobile devices",
+   "zh": "用于在移动设备上下载 $AppName$ 浏览器的二维码"
+  },
+  {
+   "id": 1553,
+   "en": "You'll see a prompt to try $1 next time you open Chromium iOS.",
+   "zh": "下次打开 Chromium iOS 版时，您会看到试用 $1 的提示。"
+  },
+  {
+   "id": 1554,
+   "en": "Next time you open $AppName$ on your $1, you'll see a prompt to use Google Password Manager.",
+   "zh": "下次在 $1 上打开 $AppName$ 时，您会看到使用 Google 密码管理器的提示。"
+  },
+  {
+   "id": 1555,
+   "en": "Shop, translate and identify what you see with your camera on the $AppName$ iOS app",
+   "zh": "在 $AppName$ iOS 应用中，使用相机购物、翻译并识别您看到的内容"
+  },
+  {
+   "id": 1556,
+   "en": "Try Google Lens with $AppName$ on your phone",
+   "zh": "在手机上使用 $AppName$ 试用 Google 智能镜头"
+  },
+  {
+   "id": 1557,
+   "en": "To use your saved passwords, follow the QR code, download $AppName$ for iOS and sign in to your Google Account",
+   "zh": "如需使用保存的密码，请扫描二维码，下载 iOS 版 $AppName$ 并登录您的 Google 账号"
+  },
+  {
+   "id": 1558,
+   "en": "Download $AppName$ on your phone to track prices and get alerts when the price drops on any site",
+   "zh": "在手机上下载 $AppName$，即可跟踪价格，并在任何网站价格下降时收到提醒"
+  },
+  {
+   "id": 1559,
+   "en": "Next time you open $AppName$ on your $1, you’ll see a prompt to enable price tracking alerts.",
+   "zh": "下次在 $1 上打开 $AppName$ 时，您会看到启用价格跟踪提醒的提示。"
+  },
+  {
+   "id": 1560,
+   "en": "Download $AppName$ on your phone to open or create new tab groups on the go.",
+   "zh": "在手机上下载 $AppName$，即可随时打开或创建新的标签页组。"
+  },
+  {
+   "id": 1561,
+   "en": "Next time you open $AppName$ on your $1, you’ll see a prompt to use tab groups.",
+   "zh": "下次在 $1 上打开 $AppName$ 时，您会看到使用标签页组的提示。"
+  },
+  {
+   "id": 1562,
+   "en": "Your settings were changed by an unknown app",
+   "zh": "您的设置已被未知应用更改"
+  },
+  {
+   "id": 1563,
+   "en": "Your search engine was changed from outside of $AppName$. To protect you, $AppName$ reset it to its original default.",
+   "zh": "您的搜索引擎已在 $AppName$ 之外被更改。为保护您，$AppName$ 已将其重置为原始默认设置。"
+  },
+  {
+   "id": 1566,
+   "en": "Search settings",
+   "zh": "搜索设置"
+  },
+  {
+   "id": 1567,
+   "en": "Ask $AppName$ about image",
+   "zh": "就图片向 $AppName$ 提问"
+  },
+  {
+   "id": 1568,
+   "en": "&Search $1 for image",
+   "zh": "使用 $1 搜索图片(&S)"
+  },
+  {
+   "id": 1569,
+   "en": "{count, plural,\n          =1 {Some of your $AppName$ data hasn't been saved in your Google Account yet. Try waiting a few minutes before signing out. If you sign out now, this data (1 item) will be deleted.}\n          other {Some of your $AppName$ data hasn't been saved in your Google Account yet. Try waiting a few minutes before signing out. If you sign out now, this data ({count} items) will be deleted.}}",
+   "zh": "{count, plural,\\\n          =1 {您的部分 $AppName$ 数据尚未保存到 Google 账号。请尝试等待几分钟后再退出。如果您现在退出，这些数据（1 项）将被删除。}\\\n          other {您的部分 $AppName$ 数据尚未保存到 Google 账号。请尝试等待几分钟后再退出。如果您现在退出，这些数据（{count} 项）将被删除。}}"
+  },
+  {
+   "id": 1570,
+   "en": "{count, plural,\n          =1 {$AppName$ needs to verify it's you before some data can be saved in your Google Account and used on all your devices. If you sign out now, this data (1 item) will be deleted.}\n          other {$AppName$ needs to verify it's you before some data can be saved in your Google Account and used on all your devices. If you sign out now, this data ({count} items) will be deleted.}}",
+   "zh": "{count, plural,\\\n          =1 {在部分数据可保存到您的 Google 账号并在所有设备上使用之前，$AppName$ 需要验证您的身份。如果您现在退出，这些数据（1 项）将被删除。}\\\n          other {在部分数据可保存到您的 Google 账号并在所有设备上使用之前，$AppName$ 需要验证您的身份。如果您现在退出，这些数据（{count} 项）将被删除。}}"
+  },
+  {
+   "id": 1571,
+   "en": "You reached $AppName$'s limit of $1 bookmarks, so some of your bookmarks haven't been saved in your Google Account yet.\n\nNew bookmarks can't be saved in your account until you delete some. If you sign out now, unsaved bookmarks will be deleted.",
+   "zh": "您已达到 $AppName$ 的 $1 个书签上限，因此您的部分书签尚未保存到 Google 账号。\\\n\\\n在您删除一些书签之前，新书签无法保存到您的账号。如果您现在退出，未保存的书签将被删除。"
+  },
+  {
+   "id": 1572,
+   "en": "To get your bookmarks and more on all your devices, sign in to $AppName$. This bookmark will be saved in your Google Account after you sign in.",
+   "zh": "如需在所有设备上获取书签等内容，请登录 $AppName$。登录后，此书签将保存到您的 Google 账号。"
+  },
+  {
+   "id": 1573,
+   "en": "Settings, opens in new tab.",
+   "zh": "设置，在新标签页中打开。"
+  },
+  {
+   "id": 1574,
+   "en": "Tab to continue",
+   "zh": "按 Tab 键继续"
+  },
+  {
+   "id": 1576,
+   "en": "Search this tab with Google Lens",
+   "zh": "使用 Google 智能镜头搜索此标签页"
+  },
+  {
+   "id": 1577,
+   "en": "Search with Image Search",
+   "zh": "使用“图片搜索”搜索"
+  },
+  {
+   "id": 1578,
+   "en": "Search this tab with Image Search",
+   "zh": "使用“图片搜索”搜索此标签页"
+  },
+  {
+   "id": 1579,
+   "en": "Learn more about searching with Google Lens in $AppName$",
+   "zh": "了解在 $AppName$ 中使用 Google 智能镜头搜索的更多信息"
+  },
+  {
+   "id": 1582,
+   "en": "Thanks for choosing $AppName$ as your default browser!",
+   "zh": "感谢您选择 $AppName$ 作为默认浏览器！"
+  },
+  {
+   "id": 1583,
+   "en": "You can use $AppName$ anytime you click links in messages, documents, and other apps",
+   "zh": "点击消息、文档和其他应用中的链接时，您随时都可以使用 $AppName$"
+  },
+  {
+   "id": 1585,
+   "en": "Report this site",
+   "zh": "举报此网站"
+  },
+  {
+   "id": 1586,
+   "en": "Improve online safety for everyone when you report a site you think is harmful.",
+   "zh": "举报您认为有害的网站，有助于提升所有人的在线安全。"
+  },
+  {
+   "id": 1587,
+   "en": "We use info to improve this service. See Privacy Policy and Terms of Service.",
+   "zh": "我们会使用相关信息来改进此服务。请参阅隐私政策和服务条款。"
+  },
+  {
+   "id": 1588,
+   "en": "$AppName$ turns off JavaScript optimization when you visit a site for the first time.\n\nIf this page isn’t working as expected, try allowing optimization.",
+   "zh": "您首次访问某个网站时，$AppName$ 会关闭 JavaScript 优化。\\\n\\\n如果此页面未按预期工作，请尝试允许优化。"
+  },
+  {
+   "id": 1589,
+   "en": "To secure your work on $AppName$, your organization will be able to view or manage certain information",
+   "zh": "为确保您在 $AppName$ 上的工作安全，您的组织将能够查看或管理某些信息"
+  },
+  {
+   "id": 1591,
+   "en": "Your work secured on $AppName$",
+   "zh": "您在 $AppName$ 上的工作已受保护"
+  },
+  {
+   "id": 1592,
+   "en": "Make $AppName$ yours",
+   "zh": "打造专属于您的 $AppName$"
+  },
+  {
+   "id": 1593,
+   "en": "Password Manager",
+   "zh": "密码管理器"
+  },
+  {
+   "id": 1594,
+   "en": "Sign in to $AppName$ on your phone",
+   "zh": "在手机上登录 $AppName$"
+  },
+  {
+   "id": 1595,
+   "en": "When you use Image Search on desktop, the page title, URL, and content, including PDFs, are sent to the server",
+   "zh": "在桌面设备上使用“图片搜索”时，页面标题、网址和内容（包括 PDF）会发送到服务器"
+  },
+  {
+   "id": 1596,
+   "en": "Browse smarter with Image Search",
+   "zh": "使用“图片搜索”更智能地浏览"
+  },
+  {
+   "id": 1597,
+   "en": "Built into $AppName$ to help you create, save, and autofill strong passwords. Add the shortcut for easy access",
+   "zh": "内置于 $AppName$，可帮助您创建、保存和自动填充强密码。添加快捷方式以便快速访问"
+  },
+  {
+   "id": 1598,
+   "en": "Stay safe with Password Manager",
+   "zh": "使用密码管理器保障安全"
+  },
+  {
+   "id": 1599,
+   "en": "Ask anything, right where you are, with Gemini in $AppName$",
+   "zh": "随时随地使用 $AppName$ 中的 Gemini 提问"
+  },
+  {
+   "id": 1600,
+   "en": "Share this document with Gemini in $AppName$ to get a quick overview and ask follow-up questions",
+   "zh": "与 $AppName$ 中的 Gemini 分享此文档，以快速了解概要并提出后续问题"
+  },
+  {
+   "id": 1601,
+   "en": "Click the Summarize button to share this document with Gemini in $AppName$ to get a quick overview and ask follow-up questions",
+   "zh": "点击“摘要”按钮，与 $AppName$ 中的 Gemini 分享此文档，以快速了解概要并提出后续问题"
+  },
+  {
+   "id": 1602,
+   "en": "Dictation",
+   "zh": "听写"
+  },
+  {
+   "id": 1603,
+   "en": "$AppName$ uses your microphone to capture your voice and fill in text fields with cleaned up content",
+   "zh": "$AppName$ 使用您的麦克风捕捉语音，并将整理后的内容填入文本字段"
+  },
+  {
+   "id": 1604,
+   "en": "Open Dictation with a keyboard shortcut",
+   "zh": "使用键盘快捷键打开听写"
+  },
+  {
+   "id": 1606,
+   "en": "Dictation uses AI and can make mistakes. $1",
+   "zh": "听写使用 AI，可能会出错。$1"
+  },
+  {
+   "id": 1607,
+   "en": "$AppName$ will use your microphone to capture your voice and fill in text fields with cleaned up text.",
+   "zh": "$AppName$ 将使用您的麦克风捕捉语音，并将整理后的文本填入文本字段。"
+  },
+  {
+   "id": 1608,
+   "en": "Turn your spoken thoughts into polished text with $AppName$.",
+   "zh": "使用 $AppName$ 将您的口述想法转化为精炼文本。"
+  },
+  {
+   "id": 1609,
+   "en": "The content and URL of the page you're on and your spoken audio will be sent to Google to generate text based on what you say and the page context",
+   "zh": "您所在页面的内容和网址以及您的语音音频将发送给 Google，以根据您所说内容和页面上下文生成文本"
+  },
+  {
+   "id": 1621,
+   "en": "Get price tracking alerts with $AppName$ on your phone",
+   "zh": "在手机上使用 $AppName$ 获取价格跟踪提醒"
+  },
+  {
+   "id": 1638,
+   "en": "Access Search from any tab",
+   "zh": "从任何标签页访问搜索"
+  },
+  {
+   "id": 1639,
+   "en": "Easily ask questions as you browse with Search",
+   "zh": "浏览时使用搜索轻松提问"
+  },
+  {
+   "id": 1640,
+   "en": "You can pin Contextual Tasks to ask questions as you browse",
+   "zh": "您可以固定“情境任务”，在浏览时提问"
+  },
+  {
+   "id": 1641,
+   "en": "You can pin Google Search side panel to ask questions as you browse",
+   "zh": "您可以固定 Google 搜索侧边面板，在浏览时提问"
+  },
+  {
+   "id": 1642,
+   "en": "You can pin Google Search in side panel to ask questions as you browse",
+   "zh": "您可以固定侧边面板中的 Google 搜索，在浏览时提问"
+  },
+  {
+   "id": 1643,
+   "en": "You can pin Google Search in $AppName$ to ask questions as you browse",
+   "zh": "您可以固定 $AppName$ 中的 Google 搜索，在浏览时提问"
+  },
+  {
+   "id": 1644,
+   "en": "You can pin Google Search panel to ask questions as you browse",
+   "zh": "您可以固定 Google 搜索面板，在浏览时提问"
+  },
+  {
+   "id": 1646,
+   "en": "Pin to toolbar",
+   "zh": "固定到工具栏"
+  },
+  {
+   "id": 1647,
+   "en": "You can reopen Contextual Tasks to ask questions while you browse",
+   "zh": "您可以重新打开“情境任务”，在浏览时提问"
+  },
+  {
+   "id": 1648,
+   "en": "You can reopen Google Search side panel to ask questions while you browse",
+   "zh": "您可以重新打开 Google 搜索侧边面板，在浏览时提问"
+  },
+  {
+   "id": 1649,
+   "en": "You can reopen Google Search in side panel to ask questions while you browse",
+   "zh": "您可以重新打开侧边面板中的 Google 搜索，在浏览时提问"
+  },
+  {
+   "id": 1650,
+   "en": "You can reopen Google Search in $AppName$ to ask questions while you browse",
+   "zh": "您可以重新打开 $AppName$ 中的 Google 搜索，在浏览时提问"
+  },
+  {
+   "id": 1651,
+   "en": "You can reopen Google Search panel to ask questions while you browse",
+   "zh": "您可以重新打开 Google 搜索面板，在浏览时提问"
+  },
+  {
+   "id": 1652,
+   "en": "From the \"Contextual Tasks\" button on the toolbar, you can reopen Contextual Tasks to ask questions while you browse",
+   "zh": "您可以从工具栏上的“情境任务”按钮重新打开“情境任务”，在浏览时提问"
+  },
+  {
+   "id": 1653,
+   "en": "From the \"Google Search side panel\" button on the toolbar, you can reopen Google Search side panel to ask questions while you browse",
+   "zh": "您可以从工具栏上的“Google 搜索侧边面板”按钮重新打开 Google 搜索侧边面板，在浏览时提问"
+  },
+  {
+   "id": 1654,
+   "en": "From the \"Google Search in side panel\" button on the toolbar, you can reopen Google Search in side panel to ask questions while you browse",
+   "zh": "您可以从工具栏上的“侧边面板中的 Google 搜索”按钮重新打开侧边面板中的 Google 搜索，在浏览时提问"
+  },
+  {
+   "id": 1655,
+   "en": "From the \"Google Search in $AppName$\" button on the toolbar, you can reopen Google Search in $AppName$ to ask questions while you browse",
+   "zh": "您可以从工具栏上的“$AppName$ 中的 Google 搜索”按钮重新打开 $AppName$ 中的 Google 搜索，在浏览时提问"
+  },
+  {
+   "id": 1656,
+   "en": "From the \"Google Search panel\" button on the toolbar, you can reopen Google Search panel to ask questions while you browse",
+   "zh": "您可以从工具栏上的“Google 搜索面板”按钮重新打开 Google 搜索面板，在浏览时提问"
+  },
+  {
+   "id": 1657,
+   "en": "New icon, same shortcut: Click to ask questions as you browse with Contextual Tasks.",
+   "zh": "新图标，相同快捷方式：点击即可在浏览时使用“情境任务”提问。"
+  },
+  {
+   "id": 1658,
+   "en": "New icon, same shortcut: Click to ask questions as you browse with Google Search side panel.",
+   "zh": "新图标，相同快捷方式：点击即可在浏览时使用 Google 搜索侧边面板提问。"
+  },
+  {
+   "id": 1659,
+   "en": "New icon, same shortcut: Click to ask questions as you browse with Google Search in side panel.",
+   "zh": "新图标，相同快捷方式：点击即可在浏览时使用侧边面板中的 Google 搜索提问。"
+  },
+  {
+   "id": 1660,
+   "en": "New icon, same shortcut: Click to ask questions as you browse with Google Search in $AppName$.",
+   "zh": "新图标，相同快捷方式：点击即可在浏览时使用 $AppName$ 中的 Google 搜索提问。"
+  },
+  {
+   "id": 1661,
+   "en": "New icon, same shortcut: Click to ask questions as you browse with Google Search panel.",
+   "zh": "新图标，相同快捷方式：点击即可在浏览时使用 Google 搜索面板提问。"
+  },
+  {
+   "id": 1662,
+   "en": "The \"Contextual Tasks\" button on the toolbar has a new icon. Click it to ask questions as you browse with Contextual Tasks.",
+   "zh": "工具栏上的“情境任务”按钮换了新图标。点击它即可在浏览时使用“情境任务”提问。"
+  },
+  {
+   "id": 1663,
+   "en": "The \"Google Search side panel\" button on the toolbar has a new icon. Click it to ask questions as you browse with Google Search side panel.",
+   "zh": "工具栏上的“Google 搜索侧边面板”按钮换了新图标。点击它即可在浏览时使用 Google 搜索侧边面板提问。"
+  },
+  {
+   "id": 1664,
+   "en": "The \"Google Search in side panel\" button on the toolbar has a new icon. Click it to ask questions as you browse with Google Search in side panel.",
+   "zh": "工具栏上的“侧边面板中的 Google 搜索”按钮换了新图标。点击它即可在浏览时使用侧边面板中的 Google 搜索提问。"
+  },
+  {
+   "id": 1665,
+   "en": "The \"Google Search in $AppName$\" button on the toolbar has a new icon. Click it to ask questions as you browse with Google Search in $AppName$.",
+   "zh": "工具栏上的“$AppName$ 中的 Google 搜索”按钮换了新图标。点击它即可在浏览时使用 $AppName$ 中的 Google 搜索提问。"
+  },
+  {
+   "id": 1666,
+   "en": "The \"Google Search panel\" button on the toolbar has a new icon. Click it to ask questions as you browse with Google Search panel.",
+   "zh": "工具栏上的“Google 搜索面板”按钮换了新图标。点击它即可在浏览时使用 Google 搜索面板提问。"
+  },
+  {
+   "id": 1669,
+   "en": "Success! You can now easily ask questions as you browse with Google Search AI Mode",
+   "zh": "成功！您现在可以在浏览时使用 Google 搜索 AI 模式轻松提问"
+  },
+  {
+   "id": 1670,
+   "en": "Success! You can now easily ask questions as you browse with Google Search side panel",
+   "zh": "成功！您现在可以在浏览时使用 Google 搜索侧边面板轻松提问"
+  },
+  {
+   "id": 1671,
+   "en": "Success! You can now easily ask questions as you browse with Google Search in side panel",
+   "zh": "成功！您现在可以在浏览时使用侧边面板中的 Google 搜索轻松提问"
+  },
+  {
+   "id": 1672,
+   "en": "Success! You can now easily ask questions as you browse with Google Search in $AppName$",
+   "zh": "成功！您现在可以在浏览时使用 $AppName$ 中的 Google 搜索轻松提问"
+  },
+  {
+   "id": 1673,
+   "en": "Success! You can now easily ask questions as you browse with Google Search panel",
+   "zh": "成功！您现在可以在浏览时使用 Google 搜索面板轻松提问"
+  },
+  {
+   "id": 1677,
+   "en": "$1 is already signed in. To keep your browsing separate, sign in to $AppName$ in your own profile as $2. You’ll also get your saved info and more from $3.",
+   "zh": "$1 已登录。为使您的浏览保持独立，请在您自己的个人资料中以 $2 身份登录 $AppName$。您还将从 $3 获取保存的信息等内容。"
+  },
+  {
+   "id": 1678,
+   "en": "$1 is already signed in. To keep your browsing separate, sign in to $AppName$ in your own profile as $2. You’ll also get your reading list and more from $3.",
+   "zh": "$1 已登录。为使您的浏览保持独立，请在您自己的个人资料中以 $2 身份登录 $AppName$。您还将从 $3 获取阅读列表等内容。"
+  },
+  {
+   "id": 1679,
+   "en": "$1 is already signed in. To keep your browsing separate, sign in to $AppName$ in your own profile as $2. You’ll also get your extensions and more from $3.",
+   "zh": "$1 已登录。为使您的浏览保持独立，请在您自己的个人资料中以 $2 身份登录 $AppName$。您还将从 $3 获取扩展程序等内容。"
+  },
+  {
+   "id": 1680,
+   "en": "Choose what to share with $AppName$",
+   "zh": "选择要与 $AppName$ 分享的内容"
+  },
+  {
+   "id": 1681,
+   "en": "Toggle Search in $AppName$",
+   "zh": "切换 $AppName$ 中的搜索"
+  },
+  {
+   "id": 1682,
+   "en": "Search in $AppName$",
+   "zh": "在 $AppName$ 中搜索"
+  },
+  {
+   "id": 1683,
+   "en": "$AppName$ profile",
+   "zh": "$AppName$ 个人资料"
+  },
+  {
+   "id": 1684,
+   "en": "Search with $AppName$",
+   "zh": "使用 $AppName$ 搜索"
+  },
+  {
+   "id": 1685,
+   "en": "Search with $AppName$ Beta",
+   "zh": "使用 $AppName$ Beta 搜索"
+  },
+  {
+   "id": 1686,
+   "en": "Search with $AppName$ Dev",
+   "zh": "使用 $AppName$ Dev 搜索"
+  },
+  {
+   "id": 1687,
+   "en": "Search with $AppName$ Canary",
+   "zh": "使用 $AppName$ Canary 搜索"
+  },
+  {
+   "id": 1689,
+   "en": "Show search with $AppName$ in system tray and turn on keyboard shortcut",
+   "zh": "在系统托盘中显示使用 $AppName$ 搜索，并开启键盘快捷键"
+  },
+  {
+   "id": 1690,
+   "en": "Search and ask questions from anywhere, even if $AppName$ is minimized",
+   "zh": "随时随地搜索和提问，即使 $AppName$ 已最小化"
+  },
+  {
+   "id": 1691,
+   "en": "Search with a keyboard shortcut.",
+   "zh": "使用键盘快捷键搜索。"
+  },
+  {
+   "id": 1692,
+   "en": "Show $AppName$ site shortcuts",
+   "zh": "显示 $AppName$ 网站快捷方式"
+  },
+  {
+   "id": 1693,
+   "en": "Easy access to websites below the address bar",
+   "zh": "轻松访问地址栏下方的网站"
+  },
+  {
+   "id": 1694,
+   "en": "Search with $AppName$ from anywhere",
+   "zh": "随时随地使用 $AppName$ 搜索"
+  },
+  {
+   "id": 1695,
+   "en": "Ask about content outside of $AppName$, like another app or file you have open",
+   "zh": "询问 $AppName$ 之外的内容，例如您打开的其他应用或文件"
+  },
+  {
+   "id": 1696,
+   "en": "to search with $AppName$ or customize in <a href=\"#\" class=\"settings-link\">Settings</a>",
+   "zh": "即可使用 $AppName$ 搜索，或在<a href=\"#\" class=\"settings-link\">设置</a>中自定义"
+  },
+  {
+   "id": 1697,
+   "en": "to search with $AppName$.",
+   "zh": "即可使用 $AppName$ 搜索。"
+  },
+  {
+   "id": 1698,
+   "en": "$1 is already signed in. To keep your browsing separate, sign in to $AppName$ in your own profile as $2. You’ll also get your passwords and more on all your devices.",
+   "zh": "$1 已登录。为使您的浏览保持独立，请在您自己的个人资料中以 $2 身份登录 $AppName$。您还将在所有设备上获取密码等内容。"
+  },
+  {
+   "id": 1699,
+   "en": "$1 is already signed in. To keep your browsing separate, sign in to $AppName$ in your own profile as $2. You’ll also get your bookmarks and more on all your devices.",
+   "zh": "$1 已登录。为使您的浏览保持独立，请在您自己的个人资料中以 $2 身份登录 $AppName$。您还将在所有设备上获取书签等内容。"
+  },
+  {
+   "id": 1700,
+   "en": "$1 is already signed in. To keep your browsing separate, sign in to $AppName$ in your own profile as $2. You’ll also get your reading list and more on all your devices.",
+   "zh": "$1 已登录。为使您的浏览保持独立，请在您自己的个人资料中以 $2 身份登录 $AppName$。您还将在所有设备上获取阅读列表等内容。"
+  },
+  {
+   "id": 1701,
+   "en": "$1 is already signed in. To keep your browsing separate, sign in to $AppName$ in your own profile as $2. You’ll also get your extensions and more on all your devices.",
+   "zh": "$1 已登录。为使您的浏览保持独立，请在您自己的个人资料中以 $2 身份登录 $AppName$。您还将在所有设备上获取扩展程序等内容。"
+  },
+  {
+   "id": 1702,
+   "en": "$1 is already signed in. To keep your browsing separate, sign in to $AppName$ in your own profile as $2. You’ll also get your passwords and more from $3.",
+   "zh": "$1 已登录。为使您的浏览保持独立，请在您自己的个人资料中以 $2 身份登录 $AppName$。您还将从 $3 获取密码等内容。"
+  },
+  {
+   "id": 1703,
+   "en": "$1 is already signed in. To keep your browsing separate, sign in to $AppName$ in your own profile as $2. You’ll also get your bookmarks and more from $3.",
+   "zh": "$1 已登录。为使您的浏览保持独立，请在您自己的个人资料中以 $2 身份登录 $AppName$。您还将从 $3 获取书签等内容。"
+  },
+  {
+   "id": 1704,
+   "en": "Start $AppName$",
+   "zh": "启动 $AppName$"
+  },
+  {
+   "id": 1706,
+   "en": "QR code to sign in to $AppName$ as $1",
+   "zh": "以 $1 身份登录 $AppName$ 的二维码"
+  },
+  {
+   "id": 1707,
+   "en": "$1 is already signed in. To keep your browsing separate, sign in to $AppName$ in your own profile as $2. You’ll also get your saved info and more on all your devices.",
+   "zh": "$1 已登录。为使您的浏览保持独立，请在您自己的个人资料中以 $2 身份登录 $AppName$。您还将在所有设备上获取保存的信息等内容。"
+  },
+  {
+   "id": 1708,
+   "en": "$AppName$ will restart when you're next idle",
+   "zh": "$AppName$ 将在您下次空闲时重启"
+  },
+  {
+   "id": 1709,
+   "en": "To get your passwords and more from $1, sign in to $AppName$",
+   "zh": "如需从 $1 获取密码等内容，请登录 $AppName$"
+  },
+  {
+   "id": 1710,
+   "en": "To get your bookmarks and more from $1, sign in to $AppName$",
+   "zh": "如需从 $1 获取书签等内容，请登录 $AppName$"
+  },
+  {
+   "id": 1711,
+   "en": "To get your saved info and more from $1, sign in to $AppName$",
+   "zh": "如需从 $1 获取保存的信息等内容，请登录 $AppName$"
+  },
+  {
+   "id": 1712,
+   "en": "To get your reading list and more from $1, sign in to $AppName$",
+   "zh": "如需从 $1 获取阅读列表等内容，请登录 $AppName$"
+  },
+  {
+   "id": 1713,
+   "en": "To get your extensions and more from $1, sign in to $AppName$",
+   "zh": "如需从 $1 获取扩展程序等内容，请登录 $AppName$"
+  },
+  {
+   "id": 1715,
+   "en": "To get your bookmarks and more on all your devices, sign in to $AppName$",
+   "zh": "如需在所有设备上获取书签等内容，请登录 $AppName$"
+  },
+  {
+   "id": 1716,
+   "en": "To get your saved info and more on all your devices, sign in to $AppName$",
+   "zh": "如需在所有设备上获取保存的信息等内容，请登录 $AppName$"
+  },
+  {
+   "id": 1717,
+   "en": "To get your reading list and more on all your devices, sign in to $AppName$",
+   "zh": "如需在所有设备上获取阅读列表等内容，请登录 $AppName$"
+  },
+  {
+   "id": 1718,
+   "en": "To get your extensions and more on all your devices, sign in to $AppName$",
+   "zh": "如需在所有设备上获取扩展程序等内容，请登录 $AppName$"
+  },
+  {
+   "id": 1719,
+   "en": "Gemini Enterprise in $AppName$",
+   "zh": "$AppName$ 中的 Gemini Enterprise"
+  },
+  {
+   "id": 1720,
+   "en": "Switch back to your unmanaged Gemini assistant",
+   "zh": "切换回未受管理的 Gemini 助手"
+  },
+  {
+   "id": 1721,
+   "en": "You can switch to the Gemini assistant originally associated with your Google Account and not managed by $1. Answers will no longer be grounded in files or services managed by $1 and your chat history won’t carry over. It may not be suitable to use for work. Switching requires relaunching $AppName$.",
+   "zh": "您可以切换到最初与您的 Google 账号关联且不受 $1 管理的 Gemini 助手。回答将不再基于 $1 管理的文件或服务，聊天记录也不会保留。此助手可能不适合工作使用。切换需要重新启动 $AppName$。"
+  },
+  {
+   "id": 1722,
+   "en": "Relaunch $AppName$ to switch",
+   "zh": "重新启动 $AppName$ 以切换"
+  },
+  {
+   "id": 1723,
+   "en": "Switch to Gemini Enterprise",
+   "zh": "切换到 Gemini Enterprise"
+  },
+  {
+   "id": 1724,
+   "en": "This managed browser can use a Gemini assistant set up for work by $1. It can find info and provide answers grounded in the organization’s files and approved services. Using it with a personal profile may not be recommended. Chat history won’t carry over. Switching requires relaunching $AppName$.",
+   "zh": "此受管理浏览器可以使用由 $1 为工作设置的 Gemini 助手。它可以查找信息，并提供基于组织文件和已批准服务的回答。在个人资料中使用它可能不受推荐。聊天记录不会保留。切换需要重新启动 $AppName$。"
+  },
+  {
+   "id": 1725,
+   "en": "your organization",
+   "zh": "您的组织"
+  },
+  {
+   "id": 1731,
+   "en": "Close Google Search AI Mode",
+   "zh": "关闭 Google 搜索 AI 模式"
+  },
+  {
+   "id": 1732,
+   "en": "Close Google Search side panel",
+   "zh": "关闭 Google 搜索侧边面板"
+  },
+  {
+   "id": 1733,
+   "en": "Close Google Search in side panel",
+   "zh": "关闭侧边面板中的 Google 搜索"
+  },
+  {
+   "id": 1734,
+   "en": "Close Google Search in $AppName$",
+   "zh": "关闭 $AppName$ 中的 Google 搜索"
+  },
+  {
+   "id": 1735,
+   "en": "Close Google Search panel",
+   "zh": "关闭 Google 搜索面板"
+  },
+  {
+   "id": 1736,
+   "en": "Reopen Google Search AI Mode",
+   "zh": "重新打开 Google 搜索 AI 模式"
+  },
+  {
+   "id": 1737,
+   "en": "Reopen Google Search side panel",
+   "zh": "重新打开 Google 搜索侧边面板"
+  },
+  {
+   "id": 1738,
+   "en": "Reopen Google Search in side panel",
+   "zh": "重新打开侧边面板中的 Google 搜索"
+  },
+  {
+   "id": 1739,
+   "en": "Reopen Google Search in $AppName$",
+   "zh": "重新打开 $AppName$ 中的 Google 搜索"
+  },
+  {
+   "id": 1740,
+   "en": "Reopen Google Search panel",
+   "zh": "重新打开 Google 搜索面板"
+  },
+  {
+   "id": 1741,
+   "en": "Hide side panel",
+   "zh": "隐藏侧边面板"
+  },
+  {
+   "id": 1742,
+   "en": "Close side panel",
+   "zh": "关闭侧边面板"
+  },
+  {
+   "id": 1748,
+   "en": "Dismiss active search",
+   "zh": "关闭正在进行的搜索"
+  },
+  {
+   "id": 1749,
+   "en": "Dismiss active search in this tab",
+   "zh": "关闭此标签页中正在进行的搜索"
+  },
+  {
+   "id": 1750,
+   "en": "Open $AppName$ with one click. Pin it for faster access.",
+   "zh": "一键打开 $AppName$。将其固定以便更快访问。"
+  },
+  {
+   "id": 1751,
+   "en": "Launch the web faster. Pin $AppName$ to your taskbar.",
+   "zh": "更快启动网络。将 $AppName$ 固定到任务栏。"
+  },
+  {
+   "id": 1752,
+   "en": "Keep $AppName$ within reach anytime you browse.",
+   "zh": "浏览时随时让 $AppName$ 触手可及。"
+  },
+  {
+   "id": 1753,
+   "en": "Pin $AppName$ Now",
+   "zh": "立即固定 $AppName$"
+  },
+  {
+   "id": 1754,
+   "en": "Optimize your workflow. Add $AppName$ to your taskbar.",
+   "zh": "优化您的工作流程。将 $AppName$ 添加到任务栏。"
+  },
+  {
+   "id": 1755,
+   "en": "Simplify your startup. Pin $AppName$ to your taskbar.",
+   "zh": "简化启动。将 $AppName$ 固定到任务栏。"
+  },
+  {
+   "id": 1757,
+   "en": "For a better desktop experience, pin $AppName$ to your taskbar.",
+   "zh": "为获得更好的桌面体验，请将 $AppName$ 固定到任务栏。"
+  },
+  {
+   "id": 1758,
+   "en": "Start browsing instantly. Pin $AppName$ to your taskbar.",
+   "zh": "立即开始浏览。将 $AppName$ 固定到任务栏。"
+  },
+  {
+   "id": 1899,
+   "en": "Working on your Gemini App task in $AppName$. Check $AppName$ for more updates",
+   "zh": "正在 $AppName$ 中处理您的 Gemini 应用任务。请在 $AppName$ 中查看更多更新"
+  },
+  {
+   "id": 2280,
+   "en": "Chat with Gemini in $AppName$ to get answers, key takeaways, and more as you browse",
+   "zh": "在浏览时与 $AppName$ 中的 Gemini 聊天，获取答案、要点等内容"
+  },
+  {
+   "id": 2457,
+   "en": "$1 wants to cast content",
+   "zh": "$1 想要投放内容"
+  },
+  {
+   "id": 5056,
+   "en": "AXTree Fixing",
+   "zh": "修复 AXTree"
+  },
+  {
+   "id": 5057,
+   "en": "Fix the AXTree",
+   "zh": "修复 AXTree"
+  },
+  {
+   "id": 5081,
+   "en": "Dusk",
+   "zh": "黄昏"
+  },
+  {
+   "id": 5082,
+   "en": "Desert",
+   "zh": "沙漠"
+  },
+  {
+   "id": 5083,
+   "en": "Night Sky",
+   "zh": "夜空"
+  },
+  {
+   "id": 5084,
+   "en": "Aquatic",
+   "zh": "水生"
+  },
+  {
+   "id": 5085,
+   "en": "White",
+   "zh": "白色"
+  },
+  {
+   "id": 5402,
+   "en": "A dotted circle appears around site icons.",
+   "zh": "网站图标周围会出现虚线圆圈。"
+  },
+  {
+   "id": 5406,
+   "en": "Get notifications that suggest ways to improve detected performance issues.",
+   "zh": "获取通知，其中会提供改进已检测到的性能问题的建议。"
+  },
+  {
+   "id": 5680,
+   "en": "To search a specific site or part of $AppName$, type its shortcut in the address bar, followed by your preferred keyboard shortcut.",
+   "zh": "如需搜索特定网站或 $AppName$ 的某个部分，请在地址栏中输入其快捷方式，然后输入您偏好的键盘快捷键。"
+  },
+  {
+   "id": 5685,
+   "en": "Some extensions can add search engines to $AppName$",
+   "zh": "某些扩展程序可以向 $AppName$ 添加搜索引擎"
+  },
+  {
+   "id": 6136,
+   "en": "我与 Google",
+   "zh": "我与谷歌 "
+  },
+  {
+   "id": 6161,
+   "en": "This will sign you out of your Google Accounts. Your parent's choices won't be able to keep you safer online. Your bookmarks, history, passwords, and more will no longer be synced.",
+   "zh": "这会使您退出 Google 帐号。您家长的选择将无法再帮助您更安全地上网。您的书签、历史记录、密码等内容将不再同步。"
+  },
+  {
+   "id": 6167,
+   "en": "Device tab visibility",
+   "zh": "设备标签页可见性"
+  },
+  {
+   "id": 6168,
+   "en": "Choose which device tabs appear in your tab list",
+   "zh": "选择哪些设备标签页会显示在您的标签页列表中"
+  },
+  {
+   "id": 6169,
+   "en": "Choose which devices appear in your tab list. To remotely sign out of a device, manage them <a href=\"$1\" target=\"_blank\">here</a>.",
+   "zh": "选择哪些设备会显示在您的标签页列表中。如需远程退出某个设备，请在<a href=\"$1\" target=\"_blank\">此处</a>管理这些设备。"
+  },
+  {
+   "id": 6170,
+   "en": "No synced devices found",
+   "zh": "未找到已同步的设备"
+  },
+  {
+   "id": 6214,
+   "en": "The quick brown fox jumps over the lazy dog",
+   "zh": "敏捷的棕色狐狸跳过懒狗"
+  },
+  {
+   "id": 7798,
+   "en": "Find and fill",
+   "zh": "查找并填充"
+  },
+  {
+   "id": 8308,
+   "en": "Enable One-Click Access",
+   "zh": "启用一键访问"
+  },
+  {
+   "id": 8309,
+   "en": "Pin for Speed",
+   "zh": "固定以便快速访问"
+  },
+  {
+   "id": 8310,
+   "en": "Add to Taskbar",
+   "zh": "添加到任务栏"
+  },
+  {
+   "id": 8311,
+   "en": "Never search for your browser again. Secure it here.",
+   "zh": "再也不用寻找您的浏览器了。将其固定在此处。"
+  },
+  {
+   "id": 8312,
+   "en": "Secure to Taskbar",
+   "zh": "固定到任务栏"
+  },
+  {
+   "id": 8313,
+   "en": "Pin to Taskbar",
+   "zh": "固定到任务栏"
+  },
+  {
+   "id": 8314,
+   "en": "Always one click away from the web.",
+   "zh": "随时一键访问网络。"
+  },
+  {
+   "id": 8316,
+   "en": "Ready when you are.",
+   "zh": "随时为您准备就绪。"
+  },
+  {
+   "id": 9088,
+   "en": "$AppName$ Password Manager",
+   "zh": "$AppName$ 密码管理器"
+  },
+  {
+   "id": 9093,
+   "en": "You won't need to remember this password. It will be saved to $1$2.",
+   "zh": "您无需记住此密码。它将保存到 $1$2。"
+  },
+  {
+   "id": 9222,
+   "en": "Ask anything about what's on your screen by sharing your screen.",
+   "zh": "通过共享您的屏幕，询问有关屏幕内容的任何问题。"
+  },
+  {
+   "id": 9540,
+   "en": "Press Tab to accept this suggestion",
+   "zh": "按 Tab 键接受此建议"
+  },
+  {
+   "id": 9604,
+   "en": "Don't show Outlook Calendar",
+   "zh": "不显示 Outlook 日历"
+  },
+  {
+   "id": 9650,
+   "en": "New Tab Footer",
+   "zh": "新标签页页脚"
+  },
+  {
+   "id": 9906,
+   "en": "Search with Google Lens",
+   "zh": "使用 Google 智能镜头搜索"
+  },
+  {
+   "id": 10276,
+   "en": "We were not able to delete all passwords stored in your Google Account. Try again or visit <a target=\"_blank\" href=\"$1\">passwords.google.com</a>.",
+   "zh": "我们无法删除存储在您的 Google 帐号中的所有密码。请重试或访问 <a target=\"_blank\" href=\"$1\">passwords.google.com</a>。"
+  },
+  {
+   "id": 10277,
+   "en": "Some passwords were not deleted",
+   "zh": "某些密码未被删除"
+  },
+  {
+   "id": 10362,
+   "en": "{NUM_TABS, plural,\n            =1 {Share tab with AI Mode}\n            other {Share # tabs with AI Mode}}",
+   "zh": "{NUM_TABS, plural,\\\n            =1 {与 AI 模式共享标签页}\\\n            other {与 AI 模式共享 # 个标签页}}"
+  },
+  {
+   "id": 10363,
+   "en": "Start new thread with AI Mode",
+   "zh": "与 AI 模式开始新对话"
+  },
+  {
+   "id": 10364,
+   "en": "Unshare with AI Mode",
+   "zh": "取消与 AI 模式共享"
+  },
+  {
+   "id": 10983,
+   "en": "Listening stopped due to inactivity",
+   "zh": "由于长时间未活动，聆听已停止"
+  },
+  {
+   "id": 10984,
+   "en": "Processing",
+   "zh": "处理中"
+  },
+  {
+   "id": 10985,
+   "en": "Listening",
+   "zh": "聆听中"
+  },
+  {
+   "id": 10993,
+   "en": "Snooze",
+   "zh": "稍后提醒"
+  },
+  {
+   "id": 11334,
+   "en": "You're sharing this tab with AI Mode",
+   "zh": "您正在与 AI 模式共享此标签页"
+  },
+  {
+   "id": 11351,
+   "en": "$1 - You're sharing this tab with AI Mode",
+   "zh": "$1 - 您正在与 AI 模式共享此标签页"
+  },
+  {
+   "id": 11678,
+   "en": "Your $AppName$ profile",
+   "zh": "您的 $AppName$ 个人资料"
+  },
+  {
+   "id": 11762,
+   "en": "$1 has canceled the request for identity information.",
+   "zh": "$1 已取消身份信息请求。"
+  },
+  {
+   "id": 11967,
+   "en": "Find",
+   "zh": "查找"
+  },
+  {
+   "id": 11970,
+   "en": "Give feedback",
+   "zh": "提供反馈"
+  },
+  {
+   "id": 11971,
+   "en": "From your recent search",
+   "zh": "来自您最近的搜索"
+  },
+  {
+   "id": 11972,
+   "en": "Chrome can now suggest your recent filters and search details, helping you pick up where you left off or compare options across sites",
+   "zh": "Chrome 现在可以建议您最近使用的筛选条件和搜索详情，帮助您从上次中断处继续，或跨网站比较选项"
+  },
+  {
+   "id": 11979,
+   "en": "Can't detect microphone. Make sure it's plugged in or check your Windows settings",
+   "zh": "无法检测到麦克风。请确保麦克风已插入，或检查您的 Windows 设置"
+  },
+  {
+   "id": 11989,
+   "en": "Ask Gemini about this group",
+   "zh": "向 Gemini 询问此标签页组"
+  },
+  {
+   "id": 11996,
+   "en": "Stop microphone",
+   "zh": "停止使用麦克风"
+  },
+  {
+   "id": 11997,
+   "en": "Reviewing page",
+   "zh": "正在查看页面"
+  },
+  {
+   "id": 12266,
+   "en": "General purpose",
+   "zh": "通用"
+  },
+  {
+   "id": 12267,
+   "en": "Helps to write, summarize, and more",
+   "zh": "有助于写作、总结等"
+  },
+  {
+   "id": 12268,
+   "en": "Live transcription",
+   "zh": "实时转写"
+  },
+  {
+   "id": 12269,
+   "en": "Transcribes speech to text in real time",
+   "zh": "实时将语音转写为文字"
+  },
+  {
+   "id": 13640,
+   "en": "Indigo",
+   "zh": "靛蓝"
+  },
+  {
+   "id": 13642,
+   "en": "Indigo is available for this page",
+   "zh": "此页面可使用 Indigo"
+  },
+  {
+   "id": 13644,
+   "en": "How to try on clothes again",
+   "zh": "如何再次试穿衣物"
+  },
+  {
+   "id": 13645,
+   "en": "Next time you want to try something on, right-click and select \"Indigo\"",
+   "zh": "下次想试穿某件衣物时，右键点击并选择“Indigo”"
+  },
+  {
+   "id": 13646,
+   "en": "Next time you want to try something on, right-click and select Indigo.",
+   "zh": "下次想试穿某件衣物时，右键点击并选择 Indigo。"
+  },
+  {
+   "id": 13647,
+   "en": "See how it looks on you",
+   "zh": "看看穿在您身上的效果"
+  },
+  {
+   "id": 13648,
+   "en": "Right-click and select \"Indigo\" to get started",
+   "zh": "右键点击并选择“Indigo”即可开始"
+  },
+  {
+   "id": 13649,
+   "en": "Right-click on the page and select Indigo to get started.",
+   "zh": "右键点击页面并选择 Indigo 即可开始。"
+  },
+  {
+   "id": 13651,
+   "en": "Loading (1/3)…",
+   "zh": "正在加载 (1/3)…"
+  },
+  {
+   "id": 13652,
+   "en": "Loading (2/3)…",
+   "zh": "正在加载 (2/3)…"
+  },
+  {
+   "id": 13653,
+   "en": "Loading (3/3)…",
+   "zh": "正在加载 (3/3)…"
+  },
+  {
+   "id": 13654,
+   "en": "Generative AI can make mistakes.",
+   "zh": "生成式 AI 可能会出错。"
+  },
+  {
+   "id": 13655,
+   "en": "Appearance won't be exact",
+   "zh": "外观不会完全一致"
+  },
+  {
+   "id": 13656,
+   "en": "Starting image generation",
+   "zh": "正在开始生成图片"
+  },
+  {
+   "id": 13657,
+   "en": "Done generating image",
+   "zh": "图片生成完毕"
+  },
+  {
+   "id": 13658,
+   "en": "Generated by Google",
+   "zh": "由 Google 生成"
+  },
+  {
+   "id": 13661,
+   "en": "Close generated image",
+   "zh": "关闭生成的图片"
+  },
+  {
+   "id": 13662,
+   "en": "Regenerate",
+   "zh": "重新生成"
+  },
+  {
+   "id": 13663,
+   "en": "Replace original photo",
+   "zh": "替换原始照片"
+  },
+  {
+   "id": 13664,
+   "en": "Delete original photo",
+   "zh": "删除原始照片"
+  },
+  {
+   "id": 13673,
+   "en": "Manage your Indigo data",
+   "zh": "管理您的 Indigo 数据"
+  },
+  {
+   "id": 33390,
+   "en": "Go to\n          the $AppName$ menu >\n          <span>$1</span>\n          >\n          <span>$2</span>\n          and deselect \"<span>$3</span>.\"\n          If this does not resolve the issue, we recommend selecting this option\n          again for improved performance.",
+   "zh": "转到\\\n          $AppName$ 菜单 >\\\n          <span>$1</span>\\\n          >\\\n          <span>$2</span>\\\n          并取消选择“<span>$3</span>”。\\\n          如果问题仍未解决，我们建议再次选择此选项\\\n          以提升性能。"
+  },
+  {
+   "id": 33391,
+   "en": "Allow $AppName$ to access the network in your firewall or antivirus\n          settings.",
+   "zh": "允许 $AppName$ 在您的防火墙或防病毒软件\\\n          设置中访问网络。"
+  },
+  {
+   "id": 33392,
+   "en": "This page has been blocked by $AppName$",
+   "zh": "此页面已被 $AppName$ 屏蔽"
+  },
+  {
+   "id": 33393,
+   "en": "Go to\n          the $AppName$ menu >\n          <span>$1</span>\n          >\n          <span>$2</span>\n          >\n          <span>$3</span>\n          >\n          Network & internet > Proxy\n          and deselect \"Automatically detect settings\".",
+   "zh": "转到\\\n          $AppName$ 菜单 >\\\n          <span>$1</span>\\\n          >\\\n          <span>$2</span>\\\n          >\\\n          <span>$3</span>\\\n          >\\\n          网络和 Internet > 代理\\\n          并取消选择“自动检测设置”。"
+  },
+  {
+   "id": 33394,
+   "en": "$AppName$ is trying to modify settings for filling payment methods.",
+   "zh": "$AppName$ 正在尝试修改用于填充付款方式的设置。"
+  },
+  {
+   "id": 33395,
+   "en": "$AppName$ is trying to edit payment methods.",
+   "zh": "$AppName$ 正在尝试编辑付款方式。"
+  },
+  {
+   "id": 33396,
+   "en": "Your changes will take effect the next time you relaunch $AppName$.",
+   "zh": "您的更改将在下次重新启动 $AppName$ 时生效。"
+  },
+  {
+   "id": 33397,
+   "en": "Crash reporting is not available in $AppName$.",
+   "zh": "$AppName$ 中无法使用崩溃报告功能。"
+  },
+  {
+   "id": 33398,
+   "en": "$AppName$ logo",
+   "zh": "$AppName$ 徽标"
+  },
+  {
+   "id": 33399,
+   "en": "$AppName$ is made possible by the <a target=\"_blank\" href=\"$1\" aria-description=\"$3\">Chromium</a> open source project and other <a target=\"_blank\" href=\"$2\" aria-description=\"$3\">open source software</a>.",
+   "zh": "$AppName$ 是基于 <a target=\"_blank\" href=\"$1\" aria-description=\"$3\">Chromium</a> 开源项目和其他 <a target=\"_blank\" href=\"$2\" aria-description=\"$3\">开源软件</a>开发的。"
+  },
+  {
+   "id": 33404,
+   "en": "$AppName$ needs Bluetooth access to continue \n pairing. $1",
+   "zh": "$AppName$ 需要蓝牙访问权限才能继续 \\\n 配对。$1"
+  },
+  {
+   "id": 33405,
+   "en": "These pages are intended for use by $AppName$ developers, and may not be actively maintained or tested. To enable them, navigate to <a href=\"$1\">chrome://chrome-urls</a>, click the button to enable debug pages, and then navigate to this page again.",
+   "zh": "这些页面供 $AppName$ 开发者使用，可能未得到积极维护或测试。如需启用这些页面，请前往 <a href=\"$1\">chrome://chrome-urls</a>，点击按钮启用调试页面，然后再次前往此页面。"
+  },
+  {
+   "id": 33406,
+   "en": "$AppName$ Tip: Save Passwords",
+   "zh": "$AppName$ 提示：保存密码"
+  },
+  {
+   "id": 33407,
+   "en": "$AppName$ Tip: Enhanced Safe Browsing",
+   "zh": "$AppName$ 提示：增强型安全浏览"
+  },
+  {
+   "id": 33408,
+   "en": "$AppName$ Tip: Search With Lens",
+   "zh": "$AppName$ 提示：使用智能镜头搜索"
+  },
+  {
+   "id": 33422,
+   "en": "Imported From Brave",
+   "zh": "从 Brave 导入"
+  },
+  {
+   "id": 33423,
+   "en": "Imported From Vivaldi",
+   "zh": "从 Vivaldi 导入"
+  },
+  {
+   "id": 33424,
+   "en": "Imported From Opera",
+   "zh": "从 Opera 导入"
+  },
+  {
+   "id": 33425,
+   "en": "Imported From Opera GX",
+   "zh": "从 Opera GX 导入"
+  },
+  {
+   "id": 33426,
+   "en": "Imported From Chrome",
+   "zh": "从 Chrome 导入"
+  },
+  {
+   "id": 33427,
+   "en": "Imported From Arc",
+   "zh": "从 Arc 导入"
+  },
+  {
+   "id": 33429,
+   "en": "Close $1 to continue",
+   "zh": "关闭 $1 以继续"
+  },
+  {
+   "id": 33430,
+   "en": "Dia needs to close $1 to import your cookies so you can stay signed in to your sites.",
+   "zh": "Dia 需要关闭 $1 才能导入您的 Cookie，以便您保持登录网站的状态。"
+  },
+  {
+   "id": 33855,
+   "en": "Now you can save payment methods to autofill at checkout in $AppName$. $1",
+   "zh": "现在，您可以将付款方式保存到 $AppName$ 中，以便在结账时自动填充。$1"
+  },
+  {
+   "id": 33950,
+   "en": "Finding info with Gemini",
+   "zh": "正在通过 Gemini 查找信息"
+  },
+  {
+   "id": 33990,
+   "en": "Test address from $1 selected.",
+   "zh": "已选择来自 $1 的测试地址。"
+  },
+  {
+   "id": 34105,
+   "en": "Your Google Wallet settings apply to info saved from $AppName$",
+   "zh": "您的 Google 钱包设置适用于从 $AppName$ 保存的信息"
+  },
+  {
+   "id": 34123,
+   "en": "This address is currently saved to $AppName$. To use it across Google products, save it in your Google Account, $1.",
+   "zh": "此地址目前保存在 $AppName$ 中。如需在 Google 产品中使用此地址，请将其保存在您的 Google 帐号中，$1。"
+  },
+  {
+   "id": 34150,
+   "en": "Shopping",
+   "zh": "购物"
+  },
+  {
+   "id": 34156,
+   "en": "Fill shopping info",
+   "zh": "填充购物信息"
+  },
+  {
+   "id": 34157,
+   "en": "Includes information such as orders and shipments",
+   "zh": "包括订单和发货等信息"
+  },
+  {
+   "id": 34193,
+   "en": "Couldn't find this info",
+   "zh": "找不到此信息"
+  },
+  {
+   "id": 34194,
+   "en": "Gemini is AI and can make mistakes. $1",
+   "zh": "Gemini 是 AI，可能会出错。$1"
+  },
+  {
+   "id": 34195,
+   "en": "More about relevant data sent to Google",
+   "zh": "详细了解发送给 Google 的相关数据"
+  },
+  {
+   "id": 34196,
+   "en": "You can change keyboard shortcut for enhanced autofill in $1",
+   "zh": "您可以在 $1 中更改增强型自动填充的键盘快捷键"
+  },
+  {
+   "id": 34198,
+   "en": "Couldn't connect",
+   "zh": "无法连接"
+  },
+  {
+   "id": 34202,
+   "en": "Try searching in Chrome Memory",
+   "zh": "尝试在 Chrome 记忆中搜索"
+  },
+  {
+   "id": 34204,
+   "en": "Search results available. Use up and down arrow keys to navigate.",
+   "zh": "搜索结果已就绪。使用向上和向下箭头键进行导航。"
+  },
+  {
+   "id": 34206,
+   "en": "Finding info with Gemini…",
+   "zh": "正在通过 Gemini 查找信息…"
+  },
+  {
+   "id": 34207,
+   "en": "Reviewing info from Connected Apps…",
+   "zh": "正在查看来自已连接应用的信息…"
+  },
+  {
+   "id": 34208,
+   "en": "Putting it all together…",
+   "zh": "正在汇总所有信息…"
+  },
+  {
+   "id": 34212,
+   "en": "Previously filled",
+   "zh": "之前填充过"
+  },
+  {
+   "id": 34213,
+   "en": "Your saved info",
+   "zh": "您保存的信息"
+  },
+  {
+   "id": 34217,
+   "en": "Try \"running shoes order number\"",
+   "zh": "尝试“跑鞋订单号”"
+  },
+  {
+   "id": 34218,
+   "en": "Try \"confirmation code for LAX flight\"",
+   "zh": "尝试“LAX 航班确认码”"
+  },
+  {
+   "id": 34219,
+   "en": "Try \"running shoes tracking number\"",
+   "zh": "尝试“跑鞋快递单号”"
+  },
+  {
+   "id": 34220,
+   "en": "Try \"address for my hotel in Tokyo\"",
+   "zh": "尝试“我在东京的酒店地址”"
+  },
+  {
+   "id": 34227,
+   "en": "From Gemini and connected apps · $1",
+   "zh": "来自 Gemini 和已连接的应用 · $1"
+  },
+  {
+   "id": 34234,
+   "en": "Manage contact info",
+   "zh": "管理联系信息"
+  },
+  {
+   "id": 34369,
+   "en": "Gemini can make mistakes. Hover on the right side of a suggestion to review the original source and make sure the info is accurate.",
+   "zh": "Gemini 可能会出错。将鼠标悬停在建议右侧，查看原始来源并确保信息准确无误。"
+  },
+  {
+   "id": 34370,
+   "en": "Gemini can make mistakes. Open suggestion details to review the original source and make sure the info is accurate.",
+   "zh": "Gemini 可能会出错。打开建议详情，查看原始来源并确保信息准确无误。"
+  },
+  {
+   "id": 34559,
+   "en": "Powered by Gemini with Personal Intelligence.",
+   "zh": "由 Gemini 提供支持，采用 Personal Intelligence。"
+  },
+  {
+   "id": 34560,
+   "en": "Powered by Gemini with Personal Intelligence. Your requests, page titles, and URLs may be reviewed to improve enhanced autofill.",
+   "zh": "由 Gemini 提供支持，采用 Personal Intelligence。您的请求、页面标题和网址可能会被审核，以改进增强型自动填充功能。"
+  },
+  {
+   "id": 34563,
+   "en": "OK, close notice",
+   "zh": "好的，关闭通知"
+  },
+  {
+   "id": 34564,
+   "en": "Use left or right arrow keys to navigate the notice.",
+   "zh": "使用向左或向右箭头键浏览通知。"
+  },
+  {
+   "id": 34689,
+   "en": "Price history across the web for this option",
+   "zh": "此选项在全网的价格历史记录"
+  },
+  {
+   "id": 34839,
+   "en": "This feature is experimental.\n    <a href=\"#\" id=\"bugLink\" role=\"button\">File a bug</a>\n    or fill out our\n    <a href=\"#\" id=\"surveyLink\" role=\"button\">survey</a>",
+   "zh": "此功能为实验性功能。\\\n    <a href=\"#\" id=\"bugLink\" role=\"button\">报告问题</a>\\\n    或填写我们的\\\n    <a href=\"#\" id=\"surveyLink\" role=\"button\">调查问卷</a>"
+  },
+  {
+   "id": 34842,
+   "en": "On-device evaluation used.",
+   "zh": "已使用设备端评估。"
+  },
+  {
+   "id": 34898,
+   "en": "Your organization requires you to sign in to $AppName$",
+   "zh": "您的组织要求您登录 $AppName$"
+  },
+  {
+   "id": 35029,
+   "en": "Search flags",
+   "zh": "搜索标志"
+  },
+  {
+   "id": 35031,
+   "en": "Experiments",
+   "zh": "实验"
+  },
+  {
+   "id": 35033,
+   "en": "Warning: Experimental features ahead!",
+   "zh": "警告：前方有实验性功能！"
+  },
+  {
+   "id": 35034,
+   "en": "By enabling these features, you could lose browser data or\n    compromise your security or privacy. Enabled features apply to all\n    users of this browser. If you are an enterprise admin you should\n    not be using these flags in production.",
+   "zh": "启用这些功能后，您可能会丢失浏览器数据，或\\\n    危及您的安全或隐私。已启用的功能适用于此浏览器的所有\\\n    用户。如果您是企业管理员，则不应\\\n    在生产环境中使用这些标志。"
+  },
+  {
+   "id": 35040,
+   "en": "No matching experiments",
+   "zh": "没有匹配的实验"
+  },
+  {
+   "id": 35050,
+   "en": "Unsupported features",
+   "zh": "不受支持的功能"
+  },
+  {
+   "id": 35175,
+   "en": "Close promo",
+   "zh": "关闭推广信息"
+  },
+  {
+   "id": 35201,
+   "en": "Verification code filled",
+   "zh": "已填充验证码"
+  },
+  {
+   "id": 35202,
+   "en": "Go to verification codes",
+   "zh": "转到验证码"
+  },
+  {
+   "id": 35203,
+   "en": "Used website tool",
+   "zh": "已使用网站工具"
+  },
+  {
+   "id": 35204,
+   "en": "Used website tool: $1",
+   "zh": "已使用网站工具：$1"
+  },
+  {
+   "id": 35205,
+   "en": "See website actions",
+   "zh": "查看网站操作"
+  },
+  {
+   "id": 35637,
+   "en": "$2 $1 location from history",
+   "zh": "历史记录中的 $2 $1 位置"
+  },
+  {
+   "id": 35638,
+   "en": "$2 $1, AI best match, location from history",
+   "zh": "$2 $1，AI 最佳匹配，历史记录中的位置"
+  },
+  {
+   "id": 35677,
+   "en": "Page",
+   "zh": "页面"
+  },
+  {
+   "id": 35682,
+   "en": "<Enter a question>",
+   "zh": "<输入问题>"
+  },
+  {
+   "id": 36139,
+   "en": "Suggested",
+   "zh": "建议"
+  },
+  {
+   "id": 36140,
+   "en": "All passwords",
+   "zh": "所有密码"
+  },
+  {
+   "id": 36141,
+   "en": "Fill password",
+   "zh": "填充密码"
+  },
+  {
+   "id": 36142,
+   "en": "View details",
+   "zh": "查看详情"
+  },
+  {
+   "id": 36150,
+   "en": "Search Agent",
+   "zh": "搜索智能体"
+  },
+  {
+   "id": 36388,
+   "en": "Serif",
+   "zh": "衬线字体"
+  },
+  {
+   "id": 36489,
+   "en": "Use your accounts to login to websites",
+   "zh": "使用您的帐号登录网站"
+  },
+  {
+   "id": 36876,
+   "en": "Local Server",
+   "zh": "本地服务器"
+  },
+  {
+   "id": 36931,
+   "en": "This instance of $AppName$ is running with command line flags manually set. Note that command line flags may change at any time and are not supported.",
+   "zh": "此 $AppName$ 实例正在使用手动设置的命令行标志运行。请注意，命令行标志随时可能更改，且不受支持。"
+  },
+  {
+   "id": 37844,
+   "en": "You can change your search engine anytime in $AppName$'s settings.",
+   "zh": "您可以随时在 $AppName$ 设置中更改搜索引擎。"
+  },
+  {
+   "id": 37907,
+   "en": "$1 normally uses encryption to protect your information. When $AppName$ tried to connect to $1 this time, the website sent back unusual and incorrect credentials. This may happen when an attacker is trying to pretend to be $1, or a Wi-Fi sign-in screen has interrupted the connection. Your information is still secure because $AppName$ stopped the connection before any data was exchanged.",
+   "zh": "$1 通常使用加密来保护您的信息。当 $AppName$ 本次尝试连接到 $1 时，该网站发回了异常且不正确的凭据。这可能是因为攻击者试图冒充 $1，或 Wi-Fi 登录屏幕中断了连接。由于 $AppName$ 在交换任何数据之前已停止连接，您的信息仍然安全。"
+  },
+  {
+   "id": 37908,
+   "en": "You cannot visit $1 right now because the website sent scrambled credentials that $AppName$ cannot process. Network errors and attacks are usually temporary, so this page will probably work later.",
+   "zh": "您现在无法访问 $1，因为该网站发送了 $AppName$ 无法处理的混乱凭据。网络错误和攻击通常是暂时的，因此此页面稍后可能可以正常打开。"
+  },
+  {
+   "id": 37914,
+   "en": "Attackers on the site you tried visiting might install harmful software that steals or deletes things like your passwords, photos, messages, or credit card numbers. $AppName$ strongly recommends going back to safety. <a href=\"#\" id=\"learn-more-link\">Learn more about this warning</a>",
+   "zh": "您尝试访问的网站上的攻击者可能会安装有害软件，窃取或删除您的密码、照片、消息或信用卡号等内容。$AppName$ 强烈建议您返回安全页面。<a href=\"#\" id=\"learn-more-link\">详细了解此警告</a>"
+  },
+  {
+   "id": 37915,
+   "en": "$AppName$ has built-in safety features to protect you while you browse — like Google Safe Browsing, which <a href=\"#\" id=\"diagnostic-link\">recently found malware</a> on the site you tried visiting.",
+   "zh": "$AppName$ 内置了安全功能，可在您浏览时保护您，例如 Google 安全浏览，该功能<a href=\"#\" id=\"diagnostic-link\">最近在您尝试访问的网站上发现了恶意软件</a>。"
+  },
+  {
+   "id": 37919,
+   "en": "Attackers on the site you tried visiting might trick you into installing harmful software that affects the way you browse — for example, by changing your homepage or showing you extra ads on sites you visit. $AppName$ strongly recommends going back to safety to avoid harm. <a href=\"#\" id=\"learn-more-link\">Learn more about this warning</a>",
+   "zh": "您尝试访问的网站上的攻击者可能会诱骗您安装有害软件，影响您的浏览方式，例如更改您的主页或在您访问的网站上显示额外广告。$AppName$ 强烈建议您返回安全页面，以免受害。<a href=\"#\" id=\"learn-more-link\">详细了解此警告</a>"
+  },
+  {
+   "id": 37920,
+   "en": "$AppName$ has built-in safety features to protect you while you browse —  like Google Safe Browsing, which recently <a href=\"#\" id=\"diagnostic-link\">found harmful software</a> on the site you tried visiting.",
+   "zh": "$AppName$ 内置了安全功能，可在您浏览时保护您，例如 Google 安全浏览，该功能最近<a href=\"#\" id=\"diagnostic-link\">在您尝试访问的网站上发现了有害软件</a>。"
+  },
+  {
+   "id": 37922,
+   "en": "Attackers on the site you tried visiting might trick you into installing software or revealing things like your passwords, phone, or credit card numbers. $AppName$ strongly recommends going back to safety. <a href=\"#\" id=\"learn-more-link\">Learn more about this warning</a>",
+   "zh": "您尝试访问的网站上的攻击者可能会诱骗您安装软件，或泄露您的密码、电话号码或信用卡号等信息。$AppName$ 强烈建议您返回安全页面。<a href=\"#\" id=\"learn-more-link\">详细了解此警告</a>"
+  },
+  {
+   "id": 37923,
+   "en": "$AppName$ has built-in safety features to protect you while you browse — like Google Safe Browsing, which <a href=\"#\" id=\"diagnostic-link\">recently found phishing</a> on the site you tried visiting. Phishing sites pretend to be other sites to trick you.<br/><br/>Even sites that are normally safe are sometimes compromised by attackers. <a href=\"#\" id=\"report-error-link\">Let us know</a> if you think there's been a mistake and that this site doesn't pose a danger.",
+   "zh": "$AppName$ 内置了安全功能，可在您浏览时保护您，例如 Google 安全浏览，该功能<a href=\"#\" id=\"diagnostic-link\">最近发现了网络钓鱼</a>（在您尝试访问的网站上）。网络钓鱼网站会冒充其他网站来诱骗您。<br/><br/>即使是通常安全的网站，有时也会被攻击者入侵。如果您认为这是一个错误且该网站不构成危险，请<a href=\"#\" id=\"report-error-link\">告诉我们</a>。"
+  },
+  {
+   "id": 38128,
+   "en": "$AppName$ will automatically send the page content and URLs of open tabs that may be relevant to your question to Google to get more personalized responses. $AppName$ will only share tabs from the window you're working in.",
+   "zh": "$AppName$ 会自动将可能与您的问题相关的已打开标签页的页面内容和网址发送给 Google，以便提供更个性化的回复。$AppName$ 只会共享您正在使用的窗口中的标签页。"
+  },
+  {
+   "id": 38339,
+   "en": "(64-bit emulated)",
+   "zh": "（64 位仿真）"
+  },
+  {
+   "id": 38503,
+   "en": "If you select or ignore a suggestion, $AppName$ will adapt to make sure you only see what’s relevant to you",
+   "zh": "如果您选择或忽略某条建议，$AppName$ 会进行调整，确保您只看到与您相关的内容"
+  },
+  {
+   "id": 38505,
+   "en": "$AppName$ processes page titles and URLs in the cloud",
+   "zh": "$AppName$ 会在云端处理页面标题和网址"
+  },
+  {
+   "id": 38506,
+   "en": "If you turn off suggestions the page title and URLs of your tabs may still be processed for other $AppName$ features. You can manage $AppName$ access to this data in your",
+   "zh": "如果您关闭建议，您的标签页的页面标题和网址仍可能会为其他 $AppName$ 功能而被处理。您可以在您的以下设置中管理 $AppName$ 对此数据的访问权限"
+  },
+  {
+   "id": 38911,
+   "en": "sync settings, sync, my stuff, my chrome stuff, my chrome data, my chrome info, bookmarks and stuff, what i save, what's in my account",
+   "zh": "同步设置, 同步, 我的内容, 我的 Chrome 内容, 我的 Chrome 数据, 我的 Chrome 信息, 书签等内容, 我保存的内容, 我的帐号中的内容"
+  },
+  {
+   "id": 38925,
+   "en": "delete, close, clear, end",
+   "zh": "删除, 关闭, 清除, 结束"
+  },
+  {
+   "id": 38926,
+   "en": "isolated window, incognito window, isolated mode, incognito mode, isolated, incognito",
+   "zh": "隔离窗口, 无痕窗口, 隔离模式, 无痕模式, 隔离, 无痕"
+  },
+  {
+   "id": 38939,
+   "en": "customize, control, manage, visit, view, edit",
+   "zh": "自定义, 控制, 管理, 访问, 查看, 编辑"
+  },
+  {
+   "id": 38940,
+   "en": "accessibility settings, accessibility features, chromeos accessibility, assistive technology, chrome accessibility, low vision settings, low vision features, caption settings, assistive tech, accessibility, captions",
+   "zh": "无障碍设置, 无障碍功能, ChromeOS 无障碍, 辅助技术, Chrome 无障碍, 低视力设置, 低视力功能, 字幕设置, 辅助技术, 无障碍, 字幕"
+  },
+  {
+   "id": 46160,
+   "en": "Another program on your computer added an app that may change the way $AppName$ works.\n\n$1",
+   "zh": "您计算机上的另一个程序添加了一个应用，可能会改变 $AppName$ 的运行方式。\\\n\\\n$1"
+  },
+  {
+   "id": 46161,
+   "en": "Another program on your computer added an extension that may change the way $AppName$ works.\n\n$1",
+   "zh": "您计算机上的另一个程序添加了一个扩展程序，可能会改变 $AppName$ 的运行方式。\\\n\\\n$1"
+  },
+  {
+   "id": 46162,
+   "en": "Another program on your computer added a theme that may change the way $AppName$ works.\n\n$1",
+   "zh": "您计算机上的另一个程序添加了一个主题，可能会改变 $AppName$ 的运行方式。\\\n\\\n$1"
+  },
+  {
+   "id": 46163,
+   "en": "$1 has added an extension that may change the way $AppName$ works.\n\n$2",
+   "zh": "$1 添加了一个扩展程序，可能会改变 $AppName$ 的运行方式。\\\n\\\n$2"
+  },
+  {
+   "id": 46511,
+   "en": "WinHttp Proxy Resolver",
+   "zh": "WinHttp 代理解析器"
+  },
+  {
+   "id": 50541,
+   "en": "Ask $AppName$ about “$1”",
+   "zh": "向 $AppName$ 询问“$1”"
+  }
+ ]
+}
