@@ -3396,3 +3396,8 @@
 "Trial" = "试用";
 "Folders" = "文件夹";
 "Forward" = "前进";
+"(Empty)" = "(空)";
+"Edit address..." = "编辑地址...";
+"Edit address…" = "编辑地址…";
+"Open all (%d)" = "全部打开 (%d)";
+"Open all" = "全部打开";
