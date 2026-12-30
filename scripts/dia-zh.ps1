@@ -19,7 +19,7 @@
     3. XBF 字面文本等长替换（Share / Search tabs）。
     4. 聊天界面 JS 文案替换（translations\web-chat.tsv，19 条）。
     5. 可选 hook: 主界面硬编码英文靠运行时词典替换 hook（chrome_elf.dll
-       代理 + translations\dia_zh.tsv，1939 条）。hook 无源码、是二进制，
+       代理 + translations\dia_zh.tsv，1967 条）。hook 无源码、是二进制，
        因此不随仓库分发；自备 hook 时用 -HookDll 指定，脚本负责安装与回滚。
        不提供 hook 时其余四层照常生效，但菜单/侧边栏等硬编码文案仍为英文。
 

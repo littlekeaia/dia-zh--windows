@@ -3423,3 +3423,11 @@
 "Always open %@" = "始终打开 %@";
 "Open %s" = "打开 %s";
 "Open %@" = "打开 %@";
+"Add icon..." = "添加图标...";
+"Add icon…" = "添加图标…";
+"Separate tabs" = "拆分标签页";
+"Copy all links" = "复制全部链接";
+"Chat with \"%@\"" = "与“%@”聊天";
+"Chat with \"%s\"" = "与“%s”聊天";
+"Ungroup" = "取消分组";
+"Remove icon" = "移除图标";
