@@ -3417,3 +3417,9 @@
 "Tidy up tabs" = "整理标签页";
 "Automatically clean up tabs" = "自动清理标签页";
 "Clean up unused tabs" = "清理未使用的标签页";
+"Always open Ghost Downloader" = "始终打开 Ghost Downloader";
+"Open Ghost Downloader" = "打开 Ghost Downloader";
+"Always open %s" = "始终打开 %s";
+"Always open %@" = "始终打开 %@";
+"Open %s" = "打开 %s";
+"Open %@" = "打开 %@";
