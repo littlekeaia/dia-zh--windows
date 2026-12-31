@@ -235,6 +235,11 @@ function Apply-Layers([string]$Root, [string]$SourcePak) {
         Copy-Item $HookDll $elf -Force
         Copy-Item (Join-Path $TransDir 'dia_zh.tsv') (Join-Path $Root 'dia_zh.tsv') -Force
         Info 'hook 已安装（原 chrome_elf.dll 留作 chrome_elf_orig.dll）'
+    } elseif (Test-Path (Join-Path $Root 'dia_zh.tsv')) {
+        # 之前已装过 hook：即使这次没给 -HookDll，也要把词典更新到仓库版，
+        # 否则新补的翻译不会生效，输出还会误报成「菜单仍为英文」。
+        Copy-Item (Join-Path $TransDir 'dia_zh.tsv') (Join-Path $Root 'dia_zh.tsv') -Force
+        Info '未提供 -HookDll，但检测到已安装的 hook: 已把 dia_zh.tsv 更新到仓库版词典'
     } else {
         Info '未提供 -HookDll: 跳过主界面硬编码词典层（菜单/侧边栏等仍为英文，见 README）'
     }
