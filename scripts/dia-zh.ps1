@@ -15,11 +15,11 @@
     1. Chromium 语言包 Locales\zh-CN.pak / en-US.pak
        按 translations\pak-zh.json（782 条）逐资源 ID 替换未译文案后重打包。
     2. *.lproj\Localizable.strings(.utf8)
-       由 translations\Localizable.strings.utf8（3431 条）生成 UTF-16 与 UTF-8 两份。
+       由 translations\Localizable.strings.utf8（3440 条）生成 UTF-16 与 UTF-8 两份。
     3. XBF 字面文本等长替换（Share / Search tabs）。
     4. 聊天界面 JS 文案替换（translations\web-chat.tsv，19 条）。
     5. 可选 hook: 主界面硬编码英文靠运行时词典替换 hook（chrome_elf.dll
-       代理 + translations\dia_zh.tsv，1983 条）。hook 无源码、是二进制，
+       代理 + translations\dia_zh.tsv，1995 条）。hook 无源码、是二进制，
        因此不随仓库分发；自备 hook 时用 -HookDll 指定，脚本负责安装与回滚。
        不提供 hook 时其余四层照常生效，但菜单/侧边栏等硬编码文案仍为英文。
 
