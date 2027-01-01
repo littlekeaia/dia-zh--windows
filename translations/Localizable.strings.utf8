@@ -236,7 +236,6 @@
 "Copied Current URL" = "已复制当前网址";
 "Copied a clean link without trackers" = "已复制无跟踪器的干净链接";
 "Copied current URL" = "已复制当前网址";
-"Copy" = "复制";
 "Copy All Links as Markdown" = "将所有链接复制为 Markdown";
 "Copy Diagnostics" = "复制诊断信息";
 "Copy Link as Markdown" = "将链接复制为 Markdown";
@@ -829,7 +828,6 @@
 "Nothing on the schedule yet" = "日程上还没有安排";
 "Nothing scheduled yet" = "尚无计划任务";
 "Notification settings" = "通知设置";
-"Notifications" = "通知";
 "Noting who’s involved" = "正在确认涉及的人员";
 "Number of hours until usage resets." = "距离用量重置还有几小时。";
 "Number of minutes until usage resets." = "距离用量重置还有几分钟。";
@@ -878,7 +876,6 @@
 "Outro title text" = "结尾标题文本";
 "Password" = "密码";
 "Password reset required." = "需要重置密码。";
-"Passwords" = "密码";
 "Paste" = "粘贴";
 "Paste and Match Style" = "粘贴并匹配样式";
 "Pick a browser and everything comes with you. Tabs, passwords, bookmarks, extensions. All of it, in one step." = "选择一个浏览器，所有内容都会随之迁移。标签页、密码、书签、扩展，全部一步到位。";
@@ -908,7 +905,6 @@
 "Print..." = "打印…";
 "Print…" = "打印…";
 "Privacy" = "隐私";
-"Privacy and Security" = "隐私与安全";
 "Privacy in Dia, you’re in control" = "Dia 中的隐私由你掌控";
 "Profile Settings" = "配置文件设置";
 "Profile deletion confirmation warning." = "配置文件删除确认警告。";
@@ -1335,7 +1331,6 @@
 "Work on code with your own coding agent" = "用你自己的编码 Agent 处理代码";
 "Would you like to see meeting alerts for this calendar?" = "你想查看此日历的会议提醒吗？";
 "Write in your style" = "用你的风格写作";
-"You appear to be in a restricted country. Dia's AI & Account features will not work." = "你似乎位于受限国家或地区。Dia 的 AI 与账号功能将无法使用。";
 "You are downgrading to the %@ plan on %@." = "你将于 %@ 降级到 %@ 套餐。";
 "You are nearing your usage limit." = "你的用量即将达到上限。";
 "You are using %@ — free while it is in beta" = "你正在使用 %@ — 测试期间免费";

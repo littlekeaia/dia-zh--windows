@@ -64,7 +64,7 @@ Dia 没有官方中文包，文案分散在几层，本补丁逐层处理，全�
 | 层 | 内容 | 数据来源 |
 | --- | --- | --- |
 | Chromium 语言包 | 设置页等 Chromium 界面中 Dia 未译的 782 条，逐资源 ID 替换后重打包 `Locales\zh-CN.pak` 与 `en-US.pak` | `translations/pak-zh.json` |
-| Localizable.字符串 | 登录/引导等界面文案 3398 条，生成 6 个 `*.lproj` 目录的 UTF-16 与 UTF-8 两份 | `translations/Localizable.strings.utf8` |
+| Localizable.字符串 | 登录/引导等界面文案 3431 条，生成 6 个 `*.lproj` 目录的 UTF-16 与 UTF-8 两份 | `translations/Localizable.strings.utf8` |
 | XBF 字面文本 | 导航栏「分享」、标签列表「搜索标签页」等长替换 | 脚本内 |
 | 聊天界面 JS | 反馈按钮（有帮助/需要改进/复制为文本/复制为图片等）19 条文案替换 | `translations/web-chat.tsv` |
 | 主界面硬编码（可选） | 菜单、侧边栏等硬编码英文，靠运行时词典替换 hook + 1983 条词典 | `translations/dia_zh.tsv` + 自备 hook |
@@ -120,7 +120,7 @@ dia-zh--windows/
 │   └── dia-zh.ps1           audit / apply / status / restore
 └── translations/
     ├── pak-zh.json          语言包补丁 782 条（资源 ID + 英文原文 + 中文）
-    ├── Localizable.strings.utf8  界面文案 3398 条
+    ├── Localizable.strings.utf8  界面文案 3431 条
     ├── web-chat.tsv         聊天界面替换 19 条
     └── dia_zh.tsv           主界面词典 1983 条（配合自备 hook）
 ```

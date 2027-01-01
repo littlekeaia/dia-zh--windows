@@ -15,11 +15,11 @@
     1. Chromium 语言包 Locales\zh-CN.pak / en-US.pak
        按 translations\pak-zh.json（782 条）逐资源 ID 替换未译文案后重打包。
     2. *.lproj\Localizable.strings(.utf8)
-       由 translations\Localizable.strings.utf8（3398 条）生成 UTF-16 与 UTF-8 两份。
+       由 translations\Localizable.strings.utf8（3431 条）生成 UTF-16 与 UTF-8 两份。
     3. XBF 字面文本等长替换（Share / Search tabs）。
     4. 聊天界面 JS 文案替换（translations\web-chat.tsv，19 条）。
     5. 可选 hook: 主界面硬编码英文靠运行时词典替换 hook（chrome_elf.dll
-       代理 + translations\dia_zh.tsv，1967 条）。hook 无源码、是二进制，
+       代理 + translations\dia_zh.tsv，1983 条）。hook 无源码、是二进制，
        因此不随仓库分发；自备 hook 时用 -HookDll 指定，脚本负责安装与回滚。
        不提供 hook 时其余四层照常生效，但菜单/侧边栏等硬编码文案仍为英文。
 
@@ -358,8 +358,13 @@ function Restore-FromBackup([string]$Loc, [string]$Backup) {
             New-Item -ItemType Directory -Force (Split-Path $dst) | Out-Null
             Copy-Item $_.FullName $dst -Force
         }
-    Remove-Item (Join-Path $Loc 'dia_zh.tsv'), (Join-Path $Loc 'chrome_elf_orig.dll') `
-        -Force -ErrorAction SilentlyContinue
+    # 备份里本来就有 hook 文件时（备份取自已汉化的包）不能删：
+    # 只剩 hook 的 chrome_elf.dll、没有 orig 和词典，Dia 很可能打不开。
+    foreach ($rel in @('dia_zh.tsv', 'chrome_elf_orig.dll')) {
+        if (-not (Test-Path (Join-Path $Backup $rel))) {
+            Remove-Item (Join-Path $Loc $rel) -Force -ErrorAction SilentlyContinue
+        }
+    }
     foreach ($d in $LprojDirs) {
         if (-not (Test-Path (Join-Path $Backup "$d.lproj"))) {
             Remove-Item (Join-Path $Loc "$d.lproj") -Recurse -Force -ErrorAction SilentlyContinue
