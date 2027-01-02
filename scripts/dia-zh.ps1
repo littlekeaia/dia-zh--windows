@@ -188,10 +188,12 @@ function Patch-WebChat([string]$Root) {
     $patched = 0
     foreach ($f in Get-ChildItem $nodes -Filter '*.js' -File) {
         $text = [IO.File]::ReadAllText($f.FullName, [Text.Encoding]::UTF8)
-        if ($text -notmatch 'Helpful|有帮助') { continue }
+        $orig = $text
         foreach ($p in $pairs) { $text = $text.Replace($p[0], $p[1]) }
-        [IO.File]::WriteAllText($f.FullName, $text, (New-Object Text.UTF8Encoding($false)))
-        $patched++
+        if ($text -ne $orig) {
+            [IO.File]::WriteAllText($f.FullName, $text, (New-Object Text.UTF8Encoding($false)))
+            $patched++
+        }
     }
     if ($patched -eq 0) { Warn '没找到含反馈按钮文案的聊天 JS，新版结构可能已变' }
     $patched
@@ -380,6 +382,15 @@ function Invoke-OfficialRestore {
     if (-not (Test-Path $pointer)) { Fail "没找到备份记录 $pointer，无法回滚（可重装官方 Dia 恢复原包，用户数据单独保留）。" }
     $backup = ((Get-Content $pointer -Tail 1) -split 'backup=')[1]
     if (-not (Test-Path $backup)) { Fail "备份目录不存在: $backup" }
+    $vf = Join-Path $backup 'version.txt'
+    if (Test-Path $vf) {
+        $backupVersion = (Get-Content $vf -Raw).Trim()
+        if ($backupVersion -ne "$($pkg.Version)") {
+            Fail "备份是旧版本 $backupVersion，当前官方包是 $($pkg.Version)，不能把旧版文件恢复进新版包（版本错配可能打不开）。官方更新已整包覆盖汉化、无需回滚；想继续汉化新版，完全退出 Dia 后重跑 apply。"
+        }
+    } else {
+        Warn '备份里没有 version.txt，无法核对版本，继续恢复。'
+    }
     Info "从备份恢复: $backup"
     try {
         Invoke-Native 'takeown' { takeown /f $loc /r /d y }

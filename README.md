@@ -35,7 +35,7 @@ powershell -ExecutionPolicy Bypass -File .\scripts\dia-zh.ps1 -Action audit
 powershell -ExecutionPolicy Bypass -File .\scripts\dia-zh.ps1 -Action apply
 ```
 
-### 模式二：SideBYSide（并排生成「Dia ZH」，不需管理员）
+### 模式二：SideBySide（并排生成「Dia ZH」，不需管理员）
 
 复制官方包到 `%LOCALAPPDATA%\Dia-ZH`、应用汉化、注册为独立的「Dia ZH」，
 官方版保持原样；Dia ZH 有独立 profile（书签/登录态不与官方版共享），可设为默认浏览器。
@@ -54,7 +54,7 @@ powershell -ExecutionPolicy Bypass -File .\scripts\dia-zh.ps1 -Action apply -Mod
 | `-Action status` | 查看当前汉化状态与最近备份 |
 | `-Action restore` | 回滚到备份的原文件（Official 需管理员；SideBySide 恢复旧版目录） |
 
-可选参数：`-HookDll <路径>`（见下）、`-TargetDir <目录>`（SideBYSide 目标目录）、
+可选参数：`-HookDll <路径>`（见下）、`-TargetDir <目录>`（SideBySide 目标目录）、
 `-BackupRoot <目录>`（备份根目录，默认 `%LOCALAPPDATA%\dia-zh--windows\backups`）。
 
 ## 汉化覆盖层
@@ -98,12 +98,12 @@ Dia 没有官方中文包，文案分散在几层，本补丁逐层处理，全�
   并在结束时恢复 ACL 与所有者（不保证与原状逐项一致）。
 - 回滚：完全退出 Dia，管理员 PowerShell 运行
   `powershell -ExecutionPolicy Bypass -File .\scripts\dia-zh.ps1 -Action restore`
-- SideBYSide 模式不要从 Windows 设置里卸载「Dia ZH」，会连 Profile 一起删；
-  回滚用 `-Action restore -Mode SideBYSide`。
+- SideBySide 模式不要从 Windows 设置里卸载「Dia ZH」，会连 Profile 一起删；
+  回滚用 `-Action restore -Mode SideBySide`。
 
 ## 官方更新后
 
-官方更新会整包覆盖汉化（Official 模式）或让并排版落后于新版（SideBYSide 模式）。
+官方更新会整包覆盖汉化（Official 模式）或让并排版落后于新版（SideBySide 模式）。
 更新完、官方 Dia 能正常打开后，完全退出 Dia，重跑同一条 `apply` 命令即可：
 脚本会识别新版本、重新备份新版原文件（旧版备份不会被误用到新版），
 文案已变的条目自动跳过并在输出中报告。应用后点验：能启动、设置页中文、
